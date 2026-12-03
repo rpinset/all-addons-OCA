@@ -1012,9 +1012,7 @@ msgstr ""
 
 #. module: l10n_br_account
 #: model:ir.model,name:l10n_br_account.model_l10n_br_fiscal_operation
-#: model:ir.model.fields,field_description:l10n_br_account.field_account_bank_statement_line__fiscal_operation_id
 #: model:ir.model.fields,field_description:l10n_br_account.field_account_invoice_report__fiscal_operation_id
-#: model:ir.model.fields,field_description:l10n_br_account.field_account_move__fiscal_operation_id
 msgid "Fiscal Operation"
 msgstr ""
 
@@ -1992,6 +1990,8 @@ msgid "Open Fiscal Document"
 msgstr ""
 
 #. module: l10n_br_account
+#: model:ir.model.fields,field_description:l10n_br_account.field_account_bank_statement_line__fiscal_operation_id
+#: model:ir.model.fields,field_description:l10n_br_account.field_account_move__fiscal_operation_id
 #: model:ir.model.fields,field_description:l10n_br_account.field_account_move_line__fiscal_operation_id
 msgid "Operation"
 msgstr ""
@@ -2598,6 +2598,18 @@ msgstr ""
 msgid ""
 "The optional quantity expressed by this line, eg: number of product sold. "
 "The quantity is not a legal requirement but is very useful for some reports."
+msgstr ""
+
+#. module: l10n_br_account
+#. odoo-python
+#: code:addons/l10n_br_account/models/document.py:0
+msgid "This document is already linked to %(invoice)s."
+msgstr ""
+
+#. module: l10n_br_account
+#. odoo-python
+#: code:addons/l10n_br_account/models/document.py:0
+msgid "This document is already posted on %(invoice)s."
 msgstr ""
 
 #. module: l10n_br_account

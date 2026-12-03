@@ -702,9 +702,8 @@ class HrExpenseSheet(models.Model):
             if expense_report.state == "submitted":
                 expense_report.activity_schedule(
                     "hr_expense_sheet.mail_act_expense_approval",
-                    user_id=expense_report.sudo()
-                    ._get_default_responsible_for_approval()
-                    .id
+                    user_id=expense_report.manager_id.id
+                    or expense_report.sudo()._get_default_responsible_for_approval().id
                     or self.env.user.id,
                 )
             elif expense_report.state == "approved":
@@ -789,6 +788,9 @@ class HrExpenseSheet(models.Model):
         ):
             sheet.accounting_date = sheet._geet_default_accounting_date()
         sheets._do_create_moves()
+
+    def action_register_payment(self):
+        return self.expense_line_ids.action_pay()
 
     def action_reset(self):
         self.expense_line_ids.action_reset()

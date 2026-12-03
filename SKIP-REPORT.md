@@ -1,12 +1,12 @@
 # Skipped repos — branch `19.0`
 
-Generated 2026-11-24 05:25 UTC
+Generated 2026-12-03 00:20 UTC
 
 Total skipped: **135**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **31**
+Count: **32**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -22,6 +22,7 @@ Count: **31**
 | [oca-demo](https://github.com/OCA/oca-demo) | [19.0](https://github.com/OCA/oca-demo/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [oca-github-bot](https://github.com/OCA/oca-github-bot) | [19.0](https://github.com/OCA/oca-github-bot/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [oca-port](https://github.com/OCA/oca-port) | [19.0](https://github.com/OCA/oca-port/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
+| [oca-skills](https://github.com/OCA/oca-skills) | [19.0](https://github.com/OCA/oca-skills/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [oca-weblate-deployment](https://github.com/OCA/oca-weblate-deployment) | [19.0](https://github.com/OCA/oca-weblate-deployment/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [oca.recipe.odoo](https://github.com/OCA/oca.recipe.odoo) | [19.0](https://github.com/OCA/oca.recipe.odoo/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [odoo-community.org](https://github.com/OCA/odoo-community.org) | [19.0](https://github.com/OCA/odoo-community.org/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
@@ -44,7 +45,7 @@ Count: **31**
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
-Count: **104**
+Count: **103**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -52,7 +53,6 @@ Count: **104**
 | [apps-store](https://github.com/OCA/apps-store) | [19.0](https://github.com/OCA/apps-store/tree/19.0) | No directory with __manifest__.py at repo root |
 | [automation](https://github.com/OCA/automation) | [19.0](https://github.com/OCA/automation/tree/19.0) | No directory with __manifest__.py at repo root |
 | [barcode-interface](https://github.com/OCA/barcode-interface) | [19.0](https://github.com/OCA/barcode-interface/tree/19.0) | No directory with __manifest__.py at repo root |
-| [business-requirement](https://github.com/OCA/business-requirement) | [19.0](https://github.com/OCA/business-requirement/tree/19.0) | No directory with __manifest__.py at repo root |
 | [cim](https://github.com/OCA/cim) | [19.0](https://github.com/OCA/cim/tree/19.0) | No directory with __manifest__.py at repo root |
 | [connector-accountedge](https://github.com/OCA/connector-accountedge) | [19.0](https://github.com/OCA/connector-accountedge/tree/19.0) | No directory with __manifest__.py at repo root |
 | [connector-cmis](https://github.com/OCA/connector-cmis) | [19.0](https://github.com/OCA/connector-cmis/tree/19.0) | No directory with __manifest__.py at repo root |

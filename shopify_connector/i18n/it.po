@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-08 15:18+0000\n"
+"PO-Revision-Date: 2026-12-02 12:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: shopify_connector
 #. odoo-python
@@ -188,6 +188,11 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_dashboard_kanban
 msgid "<strong>Drift crons</strong>"
 msgstr "<strong>Cron di riconciliazione scostamenti</strong>"
+
+#. module: shopify_connector
+#: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_dashboard_kanban
+msgid "<strong>Failed jobs:</strong>"
+msgstr "<strong>Job non riusciti:</strong>"
 
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_dashboard_kanban
@@ -464,7 +469,7 @@ msgstr "Un'altra attività sta importando l'ordine Shopify %s."
 #. odoo-python
 #: code:addons/shopify_connector/models/customer_sync.py:0
 msgid "Another job is matching a contact for Shopify customer %s."
-msgstr ""
+msgstr "Un altro job sta associando un contatto per il cliente Shopify %s."
 
 #. module: shopify_connector
 #. odoo-python
@@ -484,10 +489,12 @@ msgstr "Credenziali dell'app"
 #. module: shopify_connector
 #. odoo-python
 #: code:addons/shopify_connector/models/inventory_sync.py:0
-msgid "Applied Shopify inventory %(quantity)s for %(variant)s at %(location)s."
+msgid ""
+"Applied Shopify inventory change %(delta)+d for %(variant)s at %(location)s "
+"(available %(quantity)s)."
 msgstr ""
-"Applicata in Shopify la quantità di magazzino %(quantity)s per %(variant)s "
-"presso %(location)s."
+"Applicata modifica inventario Shopify %(delta)+d per %(variant)s presso %"
+"(location)s (disponibile %(quantity)s)."
 
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_wizard_view_form
@@ -1229,6 +1236,11 @@ msgid "Dashboard Drift Crons"
 msgstr "Dashboard cron scostamenti"
 
 #. module: shopify_connector
+#: model:ir.model.fields,field_description:shopify_connector.field_shopify_instance__dashboard_failed_jobs
+msgid "Dashboard Failed Jobs"
+msgstr "Bacheca job non riusciti"
+
+#. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_instance__dashboard_financial
 msgid "Dashboard Financial"
 msgstr "Dashboard Finanziario"
@@ -1677,6 +1689,12 @@ msgstr ""
 
 #. module: shopify_connector
 #. odoo-python
+#: code:addons/shopify_connector/models/operability.py:0
+msgid "Failed Shopify Jobs"
+msgstr "Job Shopify non riusciti"
+
+#. module: shopify_connector
+#. odoo-python
 #: code:addons/shopify_connector/models/fulfillment_sync.py:0
 msgid "Failed to fulfill %(picking)s: %(error)s"
 msgstr "Impossibile evadere %(picking)s: %(error)s"
@@ -1836,17 +1854,17 @@ msgstr "Identificativo"
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_order__handled_uid
 msgid "Handled By"
-msgstr ""
+msgstr "Gestito da"
 
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_order__handled_date
 msgid "Handled On"
-msgstr ""
+msgstr "Gestito il"
 
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_order__handled_state
 msgid "Handled Shopify State"
-msgstr ""
+msgstr "Stato Shopify gestito"
 
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_view_form
@@ -2394,6 +2412,11 @@ msgid "Last Pushed Quantity"
 msgstr "Ultima quantità inviata"
 
 #. module: shopify_connector
+#: model:ir.model.fields,field_description:shopify_connector.field_shopify_inventory_state__last_shopify_on_hand
+msgid "Last Shopify On Hand"
+msgstr "Ultima giacenza Shopify"
+
+#. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_inventory_state__last_shopify_quantity
 msgid "Last Shopify Quantity"
 msgstr "Ultima quantità Shopify"
@@ -2606,12 +2629,12 @@ msgstr "Mappato"
 #. module: shopify_connector
 #: model:ir.actions.server,name:shopify_connector.action_mark_handled_shopify_orders
 msgid "Mark Shopify Orders as Handled"
-msgstr ""
+msgstr "Segna ordini Shopify come gestiti"
 
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_order_view_form
 msgid "Mark as Handled"
-msgstr ""
+msgstr "Segna come gestito"
 
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_order_view_form
@@ -2619,11 +2642,14 @@ msgid ""
 "Mark this Shopify change as handled by hand in Odoo? Later imports keep the "
 "current Odoo order lines and apply only new changes."
 msgstr ""
+"Segnare questa modifica Shopify come gestita manualmente in Odoo? Le "
+"importazioni successive manterranno le righe ordine Odoo attuali e "
+"applicheranno solo le nuove modifiche."
 
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_instance__webhook_max_payload_bytes
 msgid "Maximum Webhook Payload"
-msgstr "Dimensione massima del payload webhook"
+msgstr "Dimensione massima del contenuto webhook"
 
 #. module: shopify_connector
 #: model:ir.model.fields.selection,name:shopify_connector.selection__sale_order__shopify_risk_level__medium
@@ -2705,6 +2731,10 @@ msgid ""
 "shipping methods gets this carrier on the order and its delivery. Upper and "
 "lower case do not matter."
 msgstr ""
+"Nomi dei metodi di spedizione Shopify gestiti da questo vettore, separati da "
+"virgole (es. Standard, Express). Un ordine importato con uno di questi "
+"metodi di spedizione riceve questo vettore sull'ordine e sulla relativa "
+"consegna. Maiuscole e minuscole non fanno differenza."
 
 #. module: shopify_connector
 #. odoo-python
@@ -3022,6 +3052,8 @@ msgid ""
 "Only a Shopify order in error with a delivered sales order can be marked as "
 "handled."
 msgstr ""
+"Solo un ordine Shopify in errore con un ordine di vendita consegnato può "
+"essere segnato come gestito."
 
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_log_view_list
@@ -3032,6 +3064,11 @@ msgstr "Apri"
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_dashboard_kanban
 msgid "Open Errors"
 msgstr "Apri errori"
+
+#. module: shopify_connector
+#: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_dashboard_kanban
+msgid "Open Failed Jobs"
+msgstr "Apri job non riusciti"
 
 #. module: shopify_connector
 #: model:ir.ui.menu,name:shopify_connector.shopify_menu_operations
@@ -3194,7 +3231,7 @@ msgstr "Tag del contatto"
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_order__payload_digest
 msgid "Payload Digest"
-msgstr "Impronta del payload"
+msgstr "Impronta del contenuto"
 
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_gateway_payment__payment_id
@@ -3454,12 +3491,12 @@ msgstr "Aliquota"
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_order_view_form
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_webhook_event_view_form
 msgid "Raw Payload"
-msgstr "Payload grezzo"
+msgstr "Contenuto grezzo"
 
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_order__raw_payload
 msgid "Raw Shopify Payload"
-msgstr "Payload Shopify grezzo"
+msgstr "Contenuto Shopify grezzo"
 
 #. module: shopify_connector
 #. odoo-python
@@ -4387,7 +4424,7 @@ msgstr "Collegamento della variante del prodotto Shopify"
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_stock_picking__shopify_push_pending
 msgid "Shopify Push Pending"
-msgstr ""
+msgstr "Invio a Shopify in sospeso"
 
 #. module: shopify_connector
 #: model:ir.model,name:shopify_connector.model_shopify_refund
@@ -4433,12 +4470,17 @@ msgstr "SKU Shopify"
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_carrier_mapping__shipping_method_names
 msgid "Shopify Shipping Methods"
-msgstr ""
+msgstr "Metodi di spedizione Shopify"
 
 #. module: shopify_connector
 #: model:ir.model.fields,field_description:shopify_connector.field_shopify_instance__shop_currency_id
 msgid "Shopify Shop Currency"
 msgstr "Valuta del negozio Shopify"
+
+#. module: shopify_connector
+#: model:ir.model.fields,field_description:shopify_connector.field_shopify_inventory_state__shopify_snapshot_at
+msgid "Shopify Snapshot At"
+msgstr "Istantanea Shopify alle"
 
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_product_template_view_search
@@ -4666,6 +4708,38 @@ msgstr "Le giacenze Shopify devono essere associate a un'ubicazione interna."
 #. odoo-python
 #: code:addons/shopify_connector/models/inventory_sync.py:0
 msgid ""
+"Shopify inventory of %(variant)s at %(location)s changed through its orders "
+"(available %(quantity)s); Odoo records them with the order and its delivery."
+msgstr ""
+"L'inventario Shopify di %(variant)s presso %(location)s è cambiato tramite i "
+"suoi ordini (disponibile %(quantity)s); Odoo li registra con l'ordine e la "
+"relativa consegna."
+
+#. module: shopify_connector
+#. odoo-python
+#: code:addons/shopify_connector/models/inventory_sync.py:0
+msgid ""
+"Shopify inventory of %(variant)s at %(location)s waited %(minutes)s minutes "
+"for its fulfillments still being recorded, and is applied without them."
+msgstr ""
+"L'inventario Shopify di %(variant)s presso %(location)s ha atteso %(minutes)"
+"s minuti per le sue evasioni ancora in registrazione ed è applicato senza di "
+"esse."
+
+#. module: shopify_connector
+#. odoo-python
+#: code:addons/shopify_connector/models/inventory_sync.py:0
+msgid ""
+"Shopify inventory of %(variant)s at %(location)s waits for its fulfillments "
+"still being recorded."
+msgstr ""
+"L'inventario Shopify di %(variant)s presso %(location)s è in attesa delle "
+"sue evasioni ancora in registrazione."
+
+#. module: shopify_connector
+#. odoo-python
+#: code:addons/shopify_connector/models/inventory_sync.py:0
+msgid ""
 "Shopify location %(name)s is not mapped; inventory writes are disabled for "
 "it."
 msgstr ""
@@ -4830,6 +4904,15 @@ msgstr "Rettifica delle imposte/degli arrotondamenti Shopify"
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_log_view_search
 msgid "Shopify to Odoo"
 msgstr "Da Shopify a Odoo"
+
+#. module: shopify_connector
+#: model:ir.model.fields,help:shopify_connector.field_shopify_inventory_state__last_shopify_on_hand
+msgid ""
+"Shopify's on-hand quantity as Odoo has recorded it: the last one read, less "
+"what the connector has fulfilled since."
+msgstr ""
+"La quantità disponibile su Shopify come registrata da Odoo: l'ultima letta, "
+"meno quanto evaso dal connettore da allora."
 
 #. module: shopify_connector
 #: model:ir.actions.server,name:shopify_connector.ir_cron_prune_shopify_webhook_events_ir_actions_server
@@ -5177,6 +5260,9 @@ msgid ""
 "The Shopify line quantities and cancellation that a person handled by hand "
 "after delivery. Later imports only apply new changes."
 msgstr ""
+"Le quantità di riga e l'annullamento Shopify gestiti manualmente da una "
+"persona dopo la consegna. Le importazioni successive applicano solo le nuove "
+"modifiche."
 
 #. module: shopify_connector
 #. odoo-python
@@ -5230,6 +5316,9 @@ msgid ""
 "not sent to Shopify yet. It is sent after the next successful import of the "
 "order."
 msgstr ""
+"La consegna è stata validata mentre il relativo ordine Shopify non era "
+"sincronizzato, quindi non è stata ancora inviata a Shopify. Verrà inviata "
+"dopo la prossima importazione riuscita dell'ordine."
 
 #. module: shopify_connector
 #. odoo-python
@@ -5328,7 +5417,7 @@ msgstr ""
 #: code:addons/shopify_connector/models/instance.py:0
 msgid "The maximum webhook payload must be greater than zero."
 msgstr ""
-"La dimensione massima del payload webhook deve essere maggiore di zero."
+"La dimensione massima del contenuto webhook deve essere maggiore di zero."
 
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_wizard_view_form
@@ -5772,6 +5861,15 @@ msgstr ""
 "essere convalidate manualmente."
 
 #. module: shopify_connector
+#: model:ir.model.fields,help:shopify_connector.field_shopify_inventory_state__shopify_snapshot_at
+msgid ""
+"When Shopify's on-hand quantity was last read. Empty until the first "
+"inventory webhook reads it."
+msgstr ""
+"Quando è stata letta l'ultima volta la quantità disponibile di Shopify. "
+"Vuoto fino alla prima lettura tramite webhook di inventario."
+
+#. module: shopify_connector
 #: model:ir.model.fields,help:shopify_connector.field_shopify_instance__fulfillment_validate_unreserved
 msgid ""
 "When validating a delivery from a Shopify fulfillment, ship the fulfilled "
@@ -5803,7 +5901,7 @@ msgstr ""
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_fulfillment_view_form
 msgid "e.g. Standard, Express"
-msgstr ""
+msgstr "es. Standard, Express"
 
 #. module: shopify_connector
 #: model_terms:ir.ui.view,arch_db:shopify_connector.shopify_instance_view_form
@@ -5819,6 +5917,7 @@ msgstr "gateway-"
 
 #. module: shopify_connector
 #. odoo-python
+#: code:addons/shopify_connector/models/operability.py:0
 #: code:addons/shopify_connector/models/order_sync.py:0
 msgid "id"
 msgstr "id"
@@ -5846,6 +5945,12 @@ msgstr "nessun registro dei risultati"
 #: code:addons/shopify_connector/models/operability.py:0
 msgid "not run yet"
 msgstr "non ancora eseguito"
+
+#~ msgid ""
+#~ "Applied Shopify inventory %(quantity)s for %(variant)s at %(location)s."
+#~ msgstr ""
+#~ "Applicata in Shopify la quantità di magazzino %(quantity)s per %"
+#~ "(variant)s presso %(location)s."
 
 #~ msgid "Daily order drift reconciliation queued with a two-day overlap."
 #~ msgstr ""

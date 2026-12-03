@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-09 15:46+0000\n"
+"PO-Revision-Date: 2026-12-02 12:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: connector_mercadolibre
 #: model:ir.model.fields,field_description:connector_mercadolibre.field_mercadolibre_backend__access_token
@@ -457,7 +457,7 @@ msgstr "Operatori che consultano i backend e le notifiche"
 #. module: connector_mercadolibre
 #: model:ir.model.fields,field_description:connector_mercadolibre.field_mercadolibre_notification__payload
 msgid "Payload"
-msgstr "Carico"
+msgstr "Contenuto"
 
 #. module: connector_mercadolibre
 #: model:ir.model.fields.selection,name:connector_mercadolibre.selection__mercadolibre_binding__state__pending
@@ -608,7 +608,7 @@ msgstr "Utente"
 #. module: connector_mercadolibre
 #: model:ir.model.fields,field_description:connector_mercadolibre.field_mercadolibre_backend__user_payload
 msgid "User Payload"
-msgstr "Payload utente"
+msgstr "Contenuto utente"
 
 #. module: connector_mercadolibre
 #: model:ir.model.fields,field_description:connector_mercadolibre.field_mercadolibre_backend__versions
