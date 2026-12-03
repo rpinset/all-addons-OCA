@@ -1,11 +1,11 @@
 # all-addons-OCA — branch `13.0`
 
-Last build: **2026-11-24 05:17 UTC** (elapsed 88s)
+Last build: **2026-12-03 00:12 UTC** (elapsed 92s)
 
 - Repos integrated: **117**
 - Canonical modules: **1995**
 - Duplicate module names: **0**
-- Skipped repos (no branch / no module): **151**
+- Skipped repos (no branch / no module): **152**
 
 ## Integrated repos
 
@@ -35,7 +35,7 @@ Last build: **2026-11-24 05:17 UTC** (elapsed 88s)
 | [connector-interfaces](https://github.com/OCA/connector-interfaces) | 3 | efe3601 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [connector-jira](https://github.com/OCA/connector-jira) | 5 | 161b1d7 2025-02-01 oca-git-bot [IMP] update dotfiles |
 | [connector-telephony](https://github.com/OCA/connector-telephony) | 1 | e475f16 2023-10-10 Weblate Update translation files |
-| [contract](https://github.com/OCA/contract) | 16 | 60e67bd 2025-07-01 mymage Translated using Weblate (Italian) |
+| [contract](https://github.com/OCA/contract) | 16 | dc974d4 2026-11-25 mymage Translated using Weblate (Italian) |
 | [credit-control](https://github.com/OCA/credit-control) | 13 | 705fd95 2026-09-16 mymage Translated using Weblate (Italian) |
 | [crm](https://github.com/OCA/crm) | 21 | 6bee05c 2025-09-15 Tamer Sezgin Translated using Weblate (Turkish) |
 | [currency](https://github.com/OCA/currency) | 3 | 775b826 2023-10-09 Weblate Update translation files |
@@ -47,7 +47,7 @@ Last build: **2026-11-24 05:17 UTC** (elapsed 88s)
 | [e-commerce](https://github.com/OCA/e-commerce) | 49 | 47edbfe 2026-07-01 Laura V Translated using Weblate (Swedish) |
 | [edi](https://github.com/OCA/edi) | 41 | 736f768 2026-01-19 EvaS595 Translated using Weblate (French) |
 | [event](https://github.com/OCA/event) | 24 | 531b76c 2026-11-15 mymage Translated using Weblate (Italian) |
-| [field-service](https://github.com/OCA/field-service) | 19 | 7dd5a0e 2026-11-15 mymage Translated using Weblate (Italian) |
+| [field-service](https://github.com/OCA/field-service) | 19 | c2d7f63 2026-11-25 mymage Translated using Weblate (Italian) |
 | [fleet](https://github.com/OCA/fleet) | 13 | 5982b92 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [geospatial](https://github.com/OCA/geospatial) | 5 | f5783f7 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [helpdesk](https://github.com/OCA/helpdesk) | 12 | 94ad1d9 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
@@ -80,12 +80,12 @@ Last build: **2026-11-24 05:17 UTC** (elapsed 88s)
 | [margin-analysis](https://github.com/OCA/margin-analysis) | 9 | 6a79436 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [mis-builder](https://github.com/OCA/mis-builder) | 3 | d4baf6b 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [mis-builder-contrib](https://github.com/OCA/mis-builder-contrib) | 1 | 6fff31e 2023-09-03 OCA-git-bot [UPD] README.rst |
-| [multi-company](https://github.com/OCA/multi-company) | 12 | 3726e49 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
+| [multi-company](https://github.com/OCA/multi-company) | 12 | eab9a0f 2026-11-25 mymage Translated using Weblate (Italian) |
 | [oca-custom](https://github.com/OCA/oca-custom) | 6 | 382e946 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [odoo-pim](https://github.com/OCA/odoo-pim) | 7 | e6e0eeb 2025-02-01 oca-git-bot [IMP] update dotfiles |
 | [operating-unit](https://github.com/OCA/operating-unit) | 17 | db3d30f 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [partner-contact](https://github.com/OCA/partner-contact) | 62 | b8c7c6d 2026-02-01 Matjaz Mozetic Translated using Weblate (Slovenian) |
-| [payroll](https://github.com/OCA/payroll) | 2 | a36983b 2026-07-28 mymage Translated using Weblate (Italian) |
+| [payroll](https://github.com/OCA/payroll) | 2 | 336a725 2026-11-25 mymage Translated using Weblate (Italian) |
 | [pos](https://github.com/OCA/pos) | 22 | bc7d005 2026-11-09 mymage Translated using Weblate (Italian) |
 | [product-attribute](https://github.com/OCA/product-attribute) | 59 | 8991c7d 2026-05-26 mymage Translated using Weblate (Italian) |
 | [product-pack](https://github.com/OCA/product-pack) | 6 | 1fb032c 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
