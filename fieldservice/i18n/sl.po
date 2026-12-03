@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-16 13:46+0000\n"
+"PO-Revision-Date: 2026-11-25 12:56+0000\n"
 "Last-Translator: Matjaz Mozetic <matjaz@luxim.si>\n"
 "Language-Team: none\n"
 "Language: sl\n"
@@ -48,6 +48,12 @@ msgid "# of Owned Locations"
 msgstr "Št. lastnih lokacij"
 
 #. module: fieldservice
+#. odoo-python
+#: code:addons/fieldservice/models/fsm_order.py:0
+msgid "%(date)s is a holiday: %(holidays)s"
+msgstr ""
+
+#. module: fieldservice
 #: model:ir.actions.report,print_report_name:fieldservice.action_report_fsm_order
 msgid "'Service Order - %s' % (object.name)"
 msgstr "'Operativni nalog - %s' % (object.name)"
@@ -80,7 +86,7 @@ msgstr "<strong>ETA:</strong>"
 #. module: fieldservice
 #: model_terms:ir.ui.view,arch_db:fieldservice.report_fsm_order_document
 msgid "<strong>Signature</strong>"
-msgstr ""
+msgstr "<strong>Podpis</strong>"
 
 #. module: fieldservice
 #: model_terms:ir.ui.view,arch_db:fieldservice.fsm_person_form
@@ -268,6 +274,12 @@ msgid ""
 msgstr ""
 "Vsa e-poštna sporočila in dokumenti, poslani tej kontaktni osebi, bodo "
 "prevedeni v ta jezik."
+
+#. module: fieldservice
+#: model:ir.model.fields,field_description:fieldservice.field_res_company__fsm_order_allow_schedule_on_leave
+#: model:ir.model.fields,field_description:fieldservice.field_res_config_settings__fsm_order_allow_schedule_on_leave
+msgid "Allow FSM Orders to be scheduled during holidays"
+msgstr ""
 
 #. module: fieldservice
 #: model:ir.model.fields,field_description:fieldservice.field_res_config_settings__module_fieldservice_google_map

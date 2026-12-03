@@ -91,6 +91,7 @@ class EDIExchangeRecord(models.Model):
             # Common states
             ("new", "New"),
             ("validate_error", "Error on validation"),
+            ("cancelled", "Cancelled"),
             # output exchange states
             ("output_pending", "Waiting to be sent"),
             ("output_error_on_send", "error on send"),
@@ -197,7 +198,7 @@ class EDIExchangeRecord(models.Model):
     @api.constrains("edi_exchange_state")
     def _constrain_edi_exchange_state(self):
         for rec in self:
-            if rec.edi_exchange_state in ("new", "validate_error"):
+            if rec.edi_exchange_state in ("new", "validate_error", "cancelled"):
                 continue
             if not rec.edi_exchange_state.startswith(rec.direction):
                 raise exceptions.ValidationError(
@@ -619,6 +620,10 @@ class EDIExchangeRecord(models.Model):
                 self.env[model].check_access("read")
             except AccessError:  # no read access rights
                 continue
+            # Never linked to a record (eg: processing failed before creating it):
+            # nothing was deleted, the model access rights are enough.
+            # Must be handled before ``missing``, as ``missing.ids`` drops the 0 id.
+            allowed_ids.update(targets.pop(0, ()))
             recs = self.env[model].browse(list(targets))
             missing = recs - recs.exists()
             if missing:

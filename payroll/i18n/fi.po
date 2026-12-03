@@ -23,14 +23,15 @@ msgstr ""
 "Project-Id-Version: Odoo Server 12.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2020-10-08 23:24+0000\n"
-"PO-Revision-Date: 2018-08-24 09:19+0000\n"
-"Last-Translator: Kari Lindgren <kari.lindgren@emsystems.fi>, 2019\n"
+"PO-Revision-Date: 2026-11-26 11:46+0000\n"
+"Last-Translator: painkin <pasi.inkinen@iodo.fi>\n"
 "Language-Team: Finnish (https://www.transifex.com/odoo/teams/41243/fi/)\n"
 "Language: fi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: payroll
 #: model:ir.actions.report,print_report_name:payroll.action_report_payslip
@@ -39,6 +40,9 @@ msgid ""
 "            'Payslip - %s' % (object.employee_id.name)\n"
 "        "
 msgstr ""
+"\n"
+"            'Palkkallaskelma - %s' % (object.employee_id.name)\n"
+"        "
 
 #. module: payroll
 #: model:ir.actions.report,print_report_name:payroll.payslip_details_report
@@ -47,6 +51,9 @@ msgid ""
 "            'Payslip Details - %s' % (object.employee_id.name)\n"
 "        "
 msgstr ""
+"\n"
+"            'Palkkalaskelman tiedot- %s' % (object.employee_id.name)\n"
+"        "
 
 #. module: payroll
 #. odoo-python
@@ -59,6 +66,12 @@ msgid ""
 "\n"
 "%(err)s\n"
 msgstr ""
+"\n"
+"Väärä Python-koodi määritelty palkkasäännölle %(nm) (%(code)) työntekijälle %"
+"(ee).\n"
+"Tässä on vastaanotettu virhe:\n"
+"\n"
+"%(err)s\n"
 
 #. module: payroll
 #. odoo-python
@@ -71,6 +84,12 @@ msgid ""
 "\n"
 "%(err)s\n"
 msgstr ""
+"\n"
+"Väärä Python-ehto määritelty palkkasäännölle %(nm) (%(code)) työntekijälle %"
+"(ee).\n"
+"Tässä on vastaanotettu virhe:\n"
+"\n"
+"%(err)\n"
 
 #. module: payroll
 #. odoo-python
@@ -89,6 +108,13 @@ msgid ""
 "        \n"
 "* When user cancel payslip the status is 'Rejected'."
 msgstr ""
+"* Kun palkkalaskelma luodaan, sen tilana on ”Luonnos”.\n"
+"\n"
+"* Jos palkkalaskelma on tarkistettavana, sen tilana on ”Odottaa”.\n"
+"\n"
+"* Kun palkkalaskelma vahvistetaan, sen tilaksi asetetaan ”Valmis”.\n"
+"\n"
+"* Kun käyttäjä peruuttaa palkkalaskelman, sen tilana on ”Hylätty”."
 
 #. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_payslip_change_state__state
@@ -99,127 +125,10 @@ msgid ""
 "* If the payslip is confirmed then status is set to 'Done'.             \n"
 "* When user cancel payslip the status is 'Rejected'."
 msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>\n"
-"                                            result = contract.wage\n"
-"                                            result_qty = "
-"worked_days.WORK100.number_of_days\n"
-"                                        </code>"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>\n"
-"                                            result = contract.wage\n"
-"                                            result_rate = 10.0\n"
-"                                        </code>"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>categories:</code> contains the sum of amount of all rules belonging "
-"to that category"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>contract:</code> contains current contract object data (hr.contract)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>current_contract:</code> contains values related/calculated for "
-"current contract"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>employee:</code> contains current employee object data (hr.employee)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>inputs:</code> contains the computed input data"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>payroll:</code> contains miscellaneous values related to payroll"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>payslip:</code> contains current payslip object data (hr.payslip)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>payslips:</code> contains payslips data (Payslips - Browsable Object)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>result = contract.wage * 0.10</code>"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result:</code> the returned value should be in this variable. It "
-"matches with \"amount\" column."
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result_name:</code> overrides the current name of the rule and allows "
-"to make dynamic names"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result_qty:</code> the quantity of units that will be multiplied to "
-"\"result\""
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>result_rate:</code> the rate that should be applied to \"result\""
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result_rules:</code> contains the values of previusly computed lines "
-"(qty, rate, amount, total)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>rules:</code> contains the rules code (previusly computed)"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>tools:</code> contains tools and libraries which help with "
-"mathematical operations"
-msgstr ""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>worked_days:</code> contains the computed worked days data"
-msgstr ""
+"* Kun palkkalaskelma luodaan, sen tilana on ”Luonnos”.\n"
+"* Jos palkkalaskelma on tarkistettavana, sen tilana on ”Laskentalomake”.\n"
+"* Kun palkkalaskelma vahvistetaan, sen tilaksi asetetaan ”Valmis”.\n"
+"* Kun käyttäjä peruuttaa palkkalaskelman, sen tilana on ”Hylätty”."
 
 #. module: payroll
 #: model:mail.template,body_html:payroll.mail_template_hr_payslip
@@ -255,7 +164,7 @@ msgstr ""
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
 msgid "<strong> and </strong>"
-msgstr ""
+msgstr "<strong> ja </strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
@@ -267,7 +176,7 @@ msgstr "<strong>Osoite</strong>"
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslipdetails
 msgid "<strong>Authorized signature</strong>"
-msgstr ""
+msgstr "<strong>Valtuutettu allekirjoitus</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
@@ -278,35 +187,35 @@ msgstr "<strong>Pankkitili</strong>"
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
 msgid "<strong>Between </strong>"
-msgstr ""
+msgstr "<strong>Välillä</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_contributionregister
 msgid "<strong>Date From:</strong>"
-msgstr ""
+msgstr "<strong>Alkupäivämäärä:</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslipdetails
 msgid "<strong>Date From</strong>"
-msgstr ""
+msgstr "<strong>Alkupäivämäärä</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_contributionregister
 msgid "<strong>Date To:</strong>"
-msgstr ""
+msgstr "<strong>Päivämäärään:</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslipdetails
 msgid "<strong>Date To</strong>"
-msgstr ""
+msgstr "<strong>Päivämäärään</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslipdetails
 msgid "<strong>Designation</strong>"
-msgstr ""
+msgstr "<strong>Tehvävänimike</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
@@ -318,7 +227,7 @@ msgstr "<strong>Sähköposti</strong>"
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslipdetails
 msgid "<strong>Identification No</strong>"
-msgstr ""
+msgstr "<strong>Tunnistenumero</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
@@ -335,12 +244,19 @@ msgstr "<strong>Viite</strong>"
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_contributionregister
 msgid "<strong>Register Name:</strong>"
-msgstr ""
+msgstr "<strong>Rekisteröinti nimi:</strong>"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.report_contributionregister
 msgid "<strong>Total</strong>"
 msgstr "<strong>Yhteensä</strong>"
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payslip_run_action
+msgid ""
+"A batch groups the payslips of a period so they can be generated,\n"
+"                computed and closed together."
+msgstr ""
 
 #. module: payroll
 #: model_terms:ir.actions.act_window,help:payroll.hr_contribution_register_action
@@ -349,6 +265,28 @@ msgid ""
 "                payment of the employees. It can be the social security, "
 "the\n"
 "                state or anyone that collect or inject money on payslips."
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payslip_action
+msgid ""
+"A payslip applies the salary rules of the employee's structure to\n"
+"                a period. Payslips are usually generated from a payslip "
+"batch."
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.action_salary_rule_form
+msgid ""
+"A salary rule computes one line of a payslip, either from a fixed\n"
+"                amount, a percentage or Python code."
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payroll_structure_action
+msgid ""
+"A salary structure is the set of salary rules applied to the\n"
+"                contracts that refer to it."
 msgstr ""
 
 #. module: payroll
@@ -365,13 +303,13 @@ msgstr "Kirjanpitotiedot"
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_change_state__state
 msgid "Action"
-msgstr ""
+msgstr "Toimenpide"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__message_needaction
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "Toimenpidettä tarvitaan"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__active
@@ -383,30 +321,30 @@ msgstr "Aktiivinen"
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__activity_ids
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__activity_ids
 msgid "Activities"
-msgstr ""
+msgstr "Toimenpiteet"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__activity_exception_decoration
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__activity_exception_decoration
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Toimenpiteen poikkeuskoriste"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__activity_state
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__activity_state
 msgid "Activity State"
-msgstr ""
+msgstr "Toimenpiteen tila"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__activity_type_icon
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Toimenpiteentyypin kuvake"
 
 #. module: payroll
 #: model_terms:ir.actions.act_window,help:payroll.hr_contribution_register_action
 msgid "Add a new contribution register"
-msgstr ""
+msgstr "Lisää uusi maksurekisteri"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
@@ -416,7 +354,7 @@ msgstr "Lisää sisäinen ilmoitus..."
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_category_view_form
 msgid "Add your notes or category explanation here..."
-msgstr ""
+msgstr "Lisää tähän muistiinpanosi tai selitys kategoriasta..."
 
 #. module: payroll
 #: model:ir.actions.act_window,name:payroll.act_children_salary_rules
@@ -426,45 +364,46 @@ msgstr "Kaikki alasäännöt"
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__allow_cancel_payslips
 msgid "Allow Canceling Payslips"
-msgstr ""
+msgstr "Salli palkkalaskelmien peruuttaminen"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_res_config_settings__allow_cancel_payslips
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
 msgid "Allow canceling confirmed payslips"
-msgstr ""
+msgstr "Salli vahvistettujen palkkalaskelmien peruuttaminen"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__allow_edit_payslip_lines
 msgid "Allow editing"
-msgstr ""
+msgstr "Salli muokkaus"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_res_config_settings__allow_edit_payslip_lines
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
 msgid "Allow editing payslip lines"
-msgstr ""
+msgstr "Salli palkkalaskelman rivien muokkaaminen"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
 msgid "Allow users to cancel confirmed payslips"
-msgstr ""
+msgstr "Salli käyttäjien peruuttaa vahvistetut palkkalaskelmat"
 
 #. module: payroll
 #: model:ir.model.fields,help:payroll.field_res_config_settings__allow_cancel_payslips
 msgid "Allow users to cancel confirmed payslips."
-msgstr ""
+msgstr "Salli käyttäjien peruuttaa vahvistetut palkkalaskelmat."
 
 #. module: payroll
 #: model:ir.model.fields,help:payroll.field_res_config_settings__allow_edit_payslip_lines
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
 msgid "Allow users to edit some payslip line fields manually"
 msgstr ""
+"Salli käyttäjien muokata tiettyjä palkkalaskelman rivikenttiä manuaalisesti"
 
 #. module: payroll
 #: model:hr.salary.rule.category,name:payroll.ALW
 msgid "Allowance"
-msgstr ""
+msgstr "Lisä"
 
 #. module: payroll
 #: model:ir.model.fields.selection,name:payroll.selection__hr_payslip_line__condition_select__none
@@ -484,7 +423,7 @@ msgstr "Määrä"
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_input__amount_qty
 msgid "Amount Quantity"
-msgstr ""
+msgstr "Määrä"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__amount_select
@@ -517,13 +456,13 @@ msgstr ""
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_category_view_form
 msgid "Associated Salary Rules"
-msgstr ""
+msgstr "Liittyvät palkkasäännöt"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__message_attachment_count
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "Liitteiden määrä"
 
 #. module: payroll
 #: model:hr.salary.rule.category,name:payroll.BASIC
@@ -533,12 +472,12 @@ msgstr "Perus"
 #. module: payroll
 #: model:hr.salary.rule,name:payroll.hr_rule_basic
 msgid "Basic Salary"
-msgstr ""
+msgstr "Peruspalkka"
 
 #. module: payroll
 #: model:ir.actions.act_window,name:payroll.action_get_batch_payslip_lines
 msgid "Batch Payslip Lines"
-msgstr ""
+msgstr "Palkkalaskelman rivit eränä"
 
 #. module: payroll
 #: model:ir.model.fields.selection,name:payroll.selection__hr_contract__schedule_pay__bi-monthly
@@ -553,7 +492,7 @@ msgstr "Joka toinen viikko"
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
 msgid "Calculation Settings"
-msgstr ""
+msgstr "Laskenta-asetukset"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_form
@@ -577,7 +516,7 @@ msgstr "Peru palkkalaskelma"
 #. odoo-python
 #: code:addons/payroll/models/hr_payslip.py:0
 msgid "Cannot cancel a payslip that is done."
-msgstr ""
+msgstr "Valmista palkkalaskelmaa ei voi peruuttaa."
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__category_id
@@ -590,22 +529,22 @@ msgstr "Ryhmä"
 #: model:ir.actions.act_window,name:payroll.action_hr_payslip_change_state_form
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_change_state_form
 msgid "Change state"
-msgstr ""
+msgstr "Muuta tilaa"
 
 #. module: payroll
 #: model:ir.model,name:payroll.model_hr_payslip_change_state
 msgid "Change state of a payslip"
-msgstr ""
+msgstr "Muuta palkkalaskelman tilaa"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_form
 msgid "Child Line Details"
-msgstr ""
+msgstr "Alirivien tiedot"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__child_ids
 msgid "Child Payslip Lines"
-msgstr ""
+msgstr "Alipalkkalaskelman rivit"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
@@ -667,7 +606,7 @@ msgstr "Koodi"
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payroll_structure_view_kanban
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_kanban
 msgid "Code:"
-msgstr ""
+msgstr "Koodi:"
 
 #. module: payroll
 #: model:ir.model,name:payroll.model_res_company
@@ -683,6 +622,7 @@ msgstr "Yritykset"
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__company_id
 #: model:ir.model.fields,field_description:payroll.field_hr_salary_rule__company_id
 #: model:ir.model.fields,field_description:payroll.field_hr_salary_rule_category__company_id
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
 msgid "Company"
 msgstr "Yritys"
 
@@ -699,13 +639,19 @@ msgstr "Laskenta"
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__compute_date
 msgid "Compute Date"
-msgstr ""
+msgstr "Laskentapäivä"
 
 #. module: payroll
 #: model:ir.model.fields.selection,name:payroll.selection__hr_payslip_change_state__state__verify
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "Compute Sheet"
 msgstr "Laske lomake"
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "Compute variables"
+msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__condition_select
@@ -716,7 +662,7 @@ msgstr "Edellytykset perustuvat"
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
 msgid "Condition Range"
-msgstr ""
+msgstr "Ehtoväli"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
@@ -743,7 +689,7 @@ msgstr "Vahvista"
 #: model:ir.model.fields,field_description:payroll.field_res_config_settings__prevent_compute_on_confirm
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
 msgid "Confirm payslips without recomputing"
-msgstr ""
+msgstr "Vahvista palkkalaskelmat ilman uudelleenlaskentaa"
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__contract_id
@@ -756,17 +702,17 @@ msgstr "Sopimus"
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_employee_view_form
 msgid "Contract Defaults"
-msgstr ""
+msgstr "Sopimuksen oletukset"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
 msgid "Contracts"
-msgstr ""
+msgstr "Sopimukset"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_contribution_register_view_form
 msgid "Contribution"
-msgstr ""
+msgstr "Osuus"
 
 #. module: payroll
 #: model:ir.model,name:payroll.model_hr_contribution_register
@@ -779,7 +725,7 @@ msgstr "Lisärekisteri"
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.view_payslip_lines_contribution_register
 msgid "Contribution Register's Payslip Lines"
-msgstr ""
+msgstr "Maksurekisteriin kuuluvat palkkalaskelmarivit"
 
 #. module: payroll
 #: model:ir.actions.act_window,name:payroll.hr_contribution_register_action
@@ -796,6 +742,26 @@ msgstr ""
 #. module: payroll
 #: model:hr.salary.rule,name:payroll.hr_salary_rule_ca_demo
 msgid "Conveyance Allowance For Marc Demo"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payslip_action
+msgid "Create a payslip"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payslip_run_action
+msgid "Create a payslip batch"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.action_salary_rule_form
+msgid "Create a salary rule"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payroll_structure_action
+msgid "Create a salary structure"
 msgstr ""
 
 #. module: payroll
@@ -987,11 +953,6 @@ msgid "Employee Contract"
 msgstr "Työsopimus"
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_payroll_structure_view_form
-msgid "Employee Function"
-msgstr "Työtekijän toimenkuva"
-
-#. module: payroll
 #: model:ir.actions.act_window,name:payroll.hr_payslip_action
 #: model:ir.ui.menu,name:payroll.hr_payslip_menu
 msgid "Employee Payslips"
@@ -1029,7 +990,8 @@ msgid "Eventual third party involved in the salary payment of the employees."
 msgstr "Työntekijöiden palkanmaksuun mahdollisesti liittyvä kolmas osapuoli."
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "Examples"
 msgstr ""
 
@@ -1077,6 +1039,17 @@ msgid "Form content is missing, this report cannot be printed."
 msgstr "Lomakkeen sisältö puuttuu, tätä raporttia ei voi tulostaa."
 
 #. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__formula_help
+#: model:ir.model.fields,field_description:payroll.field_hr_salary_rule__formula_help
+msgid "Formula Help"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
+msgid "Future Activities"
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
 msgid ""
 "General default structure for new contracts, used unless the employee has a "
@@ -1118,7 +1091,9 @@ msgstr ""
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_search
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
+#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_category_view_search
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_search
 msgid "Group By"
 msgstr "Ryhmittely"
@@ -1253,11 +1228,6 @@ msgid "Is Follower"
 msgstr ""
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_kanban
-msgid "Is a Blocking Reason?"
-msgstr ""
-
-#. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_payslip_input__amount_qty
 msgid "It can be used in computation for other inputs"
 msgstr ""
@@ -1311,6 +1281,11 @@ msgstr "Viimeksi päivittänyt"
 #: model:ir.model.fields,field_description:payroll.field_payslip_lines_contribution_register__write_date
 msgid "Last Updated on"
 msgstr "Viimeksi päivitetty"
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
+msgid "Late Activities"
+msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_res_config_settings__leaves_positive
@@ -1383,6 +1358,11 @@ msgstr "Kuukausittain"
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__my_activity_date_deadline
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__my_activity_date_deadline
 msgid "My Activity Deadline"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
+msgid "My Payslips"
 msgstr ""
 
 #. module: payroll
@@ -1461,6 +1441,11 @@ msgid "Number of Hours"
 msgstr "Tuntimäärä"
 
 #. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__slip_count
+msgid "Number of Payslips"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__message_has_error_counter
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__message_has_error_counter
 msgid "Number of errors"
@@ -1476,6 +1461,12 @@ msgstr ""
 #: model:ir.model.fields,help:payroll.field_hr_payslip__message_has_error_counter
 #: model:ir.model.fields,help:payroll.field_hr_payslip_run__message_has_error_counter
 msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "Objects and variables available in a formula"
 msgstr ""
 
 #. module: payroll
@@ -1516,6 +1507,11 @@ msgstr "Muut syötteet"
 #: model:ir.model.fields,field_description:payroll.field_hr_salary_rule_category__parent_id
 msgid "Parent"
 msgstr "Ylätaso"
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_category_view_search
+msgid "Parent Category"
+msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__parent_line_id
@@ -1670,6 +1666,7 @@ msgstr ""
 #: model:ir.actions.report,name:payroll.action_contribution_register
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__line_ids
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_search
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "Payslip Lines"
 msgstr "Palkkalaskelman rivit"
@@ -1858,6 +1855,7 @@ msgid "Refetch Payslip Data"
 msgstr ""
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_kanban
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "Refund"
 msgstr "Hyvitys"
@@ -2001,6 +1999,8 @@ msgstr ""
 #. module: payroll
 #: model:ir.model,name:payroll.model_hr_payroll_structure
 #: model:ir.model.fields,field_description:payroll.field_hr_contract__struct_id
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payroll_structure_view_form
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 msgid "Salary Structure"
 msgstr "Palkkarakenne"
 
@@ -2049,6 +2049,11 @@ msgid "Semi-annually"
 msgstr "Puolivuosittain"
 
 #. module: payroll
+#: model:ir.model.fields.selection,name:payroll.selection__hr_contract__schedule_pay__semi-monthly
+msgid "Semi-monthly"
+msgstr ""
+
+#. module: payroll
 #: model:ir.actions.act_window,name:payroll.action_partner_mass_mail
 msgid "Send email with payslip"
 msgstr ""
@@ -2092,6 +2097,11 @@ msgid "Show only lines that appear on payslip"
 msgstr ""
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
+msgid "Start Date"
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 msgid "States"
 msgstr "Tilat"
@@ -2099,6 +2109,7 @@ msgstr "Tilat"
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__state
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__state
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
 msgid "Status"
 msgstr "Tila"
 
@@ -2117,15 +2128,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__struct_id
 msgid "Structure"
 msgstr "Estructura"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"The calculations should be performed using the objects and variables below.\n"
-"                                    Then, you have to use specific compute "
-"variables which will store the data\n"
-"                                    for salary rule computation."
-msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_payslip_line__code
@@ -2158,7 +2160,11 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
 msgid ""
 "The following objects and variables are available to you to use it in salary "
-"rules calculations."
+"rules calculations.\n"
+"                                    The calculations should be performed "
+"using them. Then, you have to use specific\n"
+"                                    compute variables which will store the "
+"data for salary rule computation."
 msgstr ""
 
 #. module: payroll
@@ -2197,7 +2203,15 @@ msgid ""
 msgstr ""
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
+msgid "Today Activities"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__total
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_form
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_tree
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 #: model_terms:ir.ui.view,arch_db:payroll.report_contributionregister
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslipdetails
@@ -2249,6 +2263,13 @@ msgstr ""
 #: model:ir.model.fields.selection,name:payroll.selection__hr_contract__schedule_pay__weekly
 msgid "Weekly"
 msgstr "Viikottainen"
+
+#. module: payroll
+#: model:ir.model.fields,help:payroll.field_hr_payslip_line__formula_help
+#: model:ir.model.fields,help:payroll.field_hr_salary_rule__formula_help
+msgid ""
+"What a salary rule formula may use, including what other modules add to it."
+msgstr ""
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
@@ -2323,6 +2344,42 @@ msgid "You must set a contract to create a payslip line."
 msgstr ""
 
 #. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "current contract object data (hr.contract)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "current employee object data (hr.employee)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "current payslip object data (hr.payslip)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "miscellaneous values related to payroll"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "overrides the current name of the rule and allows to make dynamic names"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "payslips data (Payslips - Browsable Object)"
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "period"
 msgstr ""
@@ -2334,6 +2391,121 @@ msgid "result will be affected to a variable"
 msgstr ""
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_form
-msgid "total_net"
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the computed input data"
 msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the computed worked days data"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the quantity of units that will be multiplied to \"result\""
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the rate that should be applied to \"result\""
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid ""
+"the returned value should be in this variable. It matches with the "
+"\"amount\" column"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the rules code (previously computed)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the sum of amount of all rules belonging to that category"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the values of previously computed lines (qty, rate, amount, total)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "tools and libraries which help with mathematical operations"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "values related/calculated for the current contract"
+msgstr ""
+
+#~ msgid ""
+#~ "<code>categories:</code> contains the sum of amount of all rules "
+#~ "belonging to that category"
+#~ msgstr ""
+#~ "<code>Kategoriat:</code> sisältää kyseiseen kategoriaan kuuluvien "
+#~ "sääntöjen määrien summan"
+
+#~ msgid ""
+#~ "<code>contract:</code> contains current contract object data (hr.contract)"
+#~ msgstr ""
+#~ "<code>yhteystieto:</code> sisältää sopimuskohteen nykyiset tiedot "
+#~ "(hr.contract)"
+
+#~ msgid ""
+#~ "<code>current_contract:</code> contains values related/calculated for "
+#~ "current contract"
+#~ msgstr ""
+#~ "<code>current_contract:</code> sisältää nykyiseen sopimukseen liittyviä "
+#~ "tai sille laskettuja arvoja"
+
+#~ msgid ""
+#~ "<code>employee:</code> contains current employee object data (hr.employee)"
+#~ msgstr ""
+#~ "<code>työntekijä:</code> sisältää nykyisen työntekijäobjektin tiedot "
+#~ "(hr.employee)"
+
+#~ msgid "<code>inputs:</code> contains the computed input data"
+#~ msgstr "<code>Syötteet:</code> sisältää lasketut syöttötiedot"
+
+#~ msgid ""
+#~ "<code>payroll:</code> contains miscellaneous values related to payroll"
+#~ msgstr ""
+#~ "<code>palkanmaksu</code> sisältää palkanmaksuun liittyviä sekalaisia "
+#~ "arvoja"
+
+#~ msgid ""
+#~ "<code>payslip:</code> contains current payslip object data (hr.payslip)"
+#~ msgstr ""
+#~ "<code>palkkalaskelma:</code> sisältää nykyisen palkkalaskelmaobjektin "
+#~ "tiedot (hr.payslip)"
+
+#~ msgid ""
+#~ "<code>payslips:</code> contains payslips data (Payslips - Browsable "
+#~ "Object)"
+#~ msgstr ""
+#~ "<code>palkkalaskelmat:</code> sisältää palkkalaskelmatiedot (Payslips – "
+#~ "selattava objekti)"
+
+#~ msgid ""
+#~ "<code>result:</code> the returned value should be in this variable. It "
+#~ "matches with \"amount\" column."
+#~ msgstr ""
+#~ "<code>result:</code> palautettavan arvon tulee olla tässä muuttujassa. Se "
+#~ "vastaa ”amount”-saraketta."
+
+#~ msgid "Employee Function"
+#~ msgstr "Työtekijän toimenkuva"

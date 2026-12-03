@@ -1,5 +1,8 @@
+import importlib.util
+
 from odoo.exceptions import ValidationError
 from odoo.tests import TransactionCase
+from odoo.tools import file_path
 
 
 class TestL10nBr(TransactionCase):
@@ -32,10 +35,13 @@ class TestL10nBr(TransactionCase):
 
         self.assertFalse(result, "Error on update invalid employee cpf")
 
-    def test_onchange_cpf(self):
-        self.employee.write({"vat": "780.048.630-35"})
-        self.employee.onchange_vat()
+    def test_cpf_formatted(self):
+        """The masked CPF is exposed by vat_formatted_cnpj while vat keeps
+        the plain digits (l10n_br_base convention, eSocial ready)."""
+        self.employee.write({"vat_formatted_cnpj": "780.048.630-35"})
         self.assertEqual(self.employee.vat, "78004863035")
+        self.assertEqual(self.employee.vat_formatted_cnpj, "780.048.630-35")
+        self.assertEqual(self.employee.work_contact_id.vat, "78004863035")
 
     def test_cpf_stored_unformatted(self):
         """The employee vat (CPF) is stored as plain digits and lands on
@@ -74,11 +80,51 @@ class TestL10nBr(TransactionCase):
 
         self.assertFalse(result, "Error on update invalid employee pis_pasep")
 
+    def test_ctps_sanitized(self):
+        """The CTPS number is stored as plain digits (eSocial nrCtps)."""
+        self.employee.write({"ctps": "123.456.789-01"})
+        self.assertEqual(self.employee.ctps, "12345678901")
+
+    def test_invalid_employee_ctps(self):
+        for value in ("123456789012", "1234567890A"):
+            with self.subTest(value=value), self.assertRaises(ValidationError):
+                self.employee.write({"ctps": value})
+
+    def test_document_fields_stored_as_digits(self):
+        """Every fiscal identification document of the employee is stored
+        as plain digits: this is the contract private modules and the
+        eSocial payloads rely on, whatever the input format."""
+        for fname, value in (
+            ("vat", "780.048.630-35"),
+            ("pis_pasep", "496.85994.95-6"),
+            ("ctps", "123.456.789-01"),
+        ):
+            with self.subTest(field=fname):
+                self.employee.write({fname: value})
+                stored = self.employee[fname]
+                self.assertTrue(
+                    stored.isdigit(), f"{fname} stored as {stored!r}, not digits"
+                )
+
+    def test_formatted_companions_store_digits(self):
+        """Editing through a formatted companion (the mask shown in the
+        view) always writes the unformatted value in the database."""
+        for fname, formatted, digits in (
+            ("vat", "vat_formatted_cnpj", "78004863035"),
+            ("pis_pasep", "pis_pasep_formatted", "49685994956"),
+        ):
+            with self.subTest(field=fname):
+                self.employee.write({fname: digits})
+                masked = self.employee[formatted]
+                self.assertNotEqual(masked, digits, f"{formatted} shows no mask")
+                self.employee.write({formatted: masked})
+                self.assertEqual(self.employee[fname], digits)
+
     def test_l10n_br_hr_cbo(self):
         cbo = self.env.ref("l10n_br_hr.1")
         self.assertTrue(
-            cbo.display_name == "010105 - Oficial general da " "aeronáutica",
-            "The CBO name by display_name is not valid, expected " "'code - name'",
+            cbo.display_name == "010105 - Oficial general da aeronáutica",
+            "The CBO name by display_name is not valid, expected 'code - name'",
         )
 
     def test_hr_deficiency(self):
@@ -86,7 +132,7 @@ class TestL10nBr(TransactionCase):
         self.assertEqual(
             deficiency_name,
             "Física",
-            "The deficiency name get is not valid, expected " "'Física'",
+            "The deficiency name get is not valid, expected 'Física'",
         )
 
     def test_hr_ethnicity(self):
@@ -94,5 +140,21 @@ class TestL10nBr(TransactionCase):
         self.assertEqual(
             ethnicity,
             "1 - Branca",
-            "The ethnicity get is not valid, expectded" " '1 - Branca'",
+            "The ethnicity get is not valid, expectded '1 - Branca'",
         )
+
+    def test_l10n_br_hr_cbo_obsolete(self):
+        obsolete = self.env.ref("l10n_br_hr.912")  # 322105
+        successor = self.env.ref("l10n_br_hr.2637")  # 322705
+        self.assertFalse(obsolete.active)
+        self.assertTrue(successor.active)
+        job = self.env["hr.job"].create(
+            {"name": "Acupuncturist", "cbo_id": obsolete.id}
+        )
+        path = file_path("l10n_br_hr/migrations/18.0.1.9.0/post-migration.py")
+        spec = importlib.util.spec_from_file_location("cbo_post_migration", path)
+        migration = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(migration)
+        migration.migrate(self.env.cr, "18.0.1.8.1")
+        self.env.invalidate_all()
+        self.assertEqual(job.cbo_id, successor)

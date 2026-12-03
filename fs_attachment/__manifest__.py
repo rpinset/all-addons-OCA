@@ -5,7 +5,7 @@
 {
     "name": "Base Attachment Object Store",
     "summary": "Store attachments on external object store",
-    "version": "18.0.2.2.4",
+    "version": "18.0.2.2.5",
     "author": "Camptocamp, ACSONE SA/NV, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "development_status": "Beta",
@@ -14,6 +14,7 @@
     "website": "https://github.com/OCA/storage",
     "data": [
         "security/fs_file_gc.xml",
+        "data/ir_cron.xml",
         "views/fs_storage.xml",
     ],
     "external_dependencies": {"python": ["python_slugify", "fsspec>=2025.3.0"]},

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-11-30 03:53+0000\n"
-"PO-Revision-Date: 2024-04-15 17:35+0000\n"
+"PO-Revision-Date: 2026-11-28 17:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: Italian (https://www.transifex.com/oca/teams/23907/it/)\n"
 "Language: it\n"
@@ -18,7 +18,44 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.17\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: stock_reserve
+#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__picking_state
+msgid ""
+" * Draft: The transfer is not confirmed yet. Reservation doesn't apply.\n"
+" * Waiting another operation: This transfer is waiting for another operation "
+"before being ready.\n"
+" * Waiting: The transfer is waiting for the availability of some products.\n"
+"(a) The shipping policy is \"As soon as possible\": no product could be "
+"reserved.\n"
+"(b) The shipping policy is \"When all products are ready\": not all the "
+"products could be reserved.\n"
+" * Ready: The transfer is ready to be processed.\n"
+"(a) The shipping policy is \"As soon as possible\": at least one product has "
+"been reserved.\n"
+"(b) The shipping policy is \"When all products are ready\": all product have "
+"been reserved.\n"
+" * Done: The transfer has been processed.\n"
+" * Cancelled: The transfer has been cancelled."
+msgstr ""
+" * Bozza: il trasferimento non è ancora confermato. La prenotazione non si "
+"applica.\n"
+" * In attesa di altra operazione: questo trasferimento è in attesa di "
+"un'altra operazione prima di essere pronto.\n"
+" * In attesa: il trasferimento è in attesa della disponibilità di alcuni "
+"prodotti.\n"
+"(a) La politica di spedizione è \"Appena possibile\": non è stato possibile "
+"prenotare alcun prodotto.\n"
+"(b) La politica di spedizione è \"Quando tutti i prodotti sono pronti\": non "
+"è stato possibile prenotare tutti i prodotti.\n"
+" * Pronto: il trasferimento è pronto per essere elaborato.\n"
+"(a) La politica di spedizione è \"Appena possibile\": almeno un prodotto è "
+"stato prenotato.\n"
+"(b) La politica di spedizione è \"Quando tutti i prodotti sono pronti\": "
+"tutti i prodotti sono stati prenotati.\n"
+" * Completato: il trasferimento è stato elaborato.\n"
+" * Annullato: il trasferimento è stato annullato."
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_product_product__reservation_count
@@ -82,18 +119,10 @@ msgstr ""
 "utilizzata nelle operazioni inter-company o tra magazzini"
 
 #. module: stock_reserve
-#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__product_type
-msgid ""
-"A storable product is a product for which you manage stock. The Inventory "
-"app has to be installed.\n"
-"A consumable product is a product for which stock is not managed.\n"
-"A service is a non-material product you provide."
+#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__is_storable
+msgid "A storable product is a product for which you manage stock."
 msgstr ""
-"Un prodotto stoccabile è un prodotto per il quale si gestiscono le giacenze. "
-"Deve essere installata l'app Magazzino.\n"
-"Un prodotto consumabile è un prodotto per il quale non sono gestite le "
-"giacenze.\n"
-"Un servizio è un prodotto non materiale che viene fornito."
+"Un prodotto stoccabile è un prodotto per il quale si gestisce la giacenza."
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__account_move_ids
@@ -170,6 +199,11 @@ msgstr ""
 "proporzioni."
 
 #. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__created_purchase_line_ids
+msgid "Created Purchase Order Lines"
+msgstr "Righe ordine di acquisto create"
+
+#. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__create_uid
 msgid "Created by"
 msgstr "Creato da"
@@ -178,11 +212,6 @@ msgstr "Creato da"
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__create_date
 msgid "Created on"
 msgstr "Creato il"
-
-#. module: stock_reserve
-#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__date_deadline
-msgid "Date Promise to the customer on the top level document (SO/PO)"
-msgstr "Dapa promessa al cliente nel documento principale (OV/OP)"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__date
@@ -223,11 +252,6 @@ msgstr "Descrizione del prelievo"
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__partner_id
 msgid "Destination Address "
 msgstr "Indirizzo destinazione "
-
-#. module: stock_reserve
-#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__location_dest_id
-msgid "Destination Location"
-msgstr "Ubicazione di destinazione"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__location_dest_usage
@@ -285,9 +309,14 @@ msgid "Ensure the traceability of a storable product in your warehouse."
 msgstr "Assicura la tracciabilità di un prodotto stoccabile nel magazzino."
 
 #. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__location_final_id
+msgid "Final Location"
+msgstr "Ubicazione finale"
+
+#. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__next_serial
-msgid "First SN"
-msgstr "Primo NS"
+msgid "First SN/Lot"
+msgstr "Primo n° di serie/lotto"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__forecast_availability
@@ -338,6 +367,25 @@ msgid "If ticked, you will be able to select entire packages to move"
 msgstr "Se selezionata, si potranno selezionare interi colli da movimentare"
 
 #. module: stock_reserve
+#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__date_deadline
+msgid ""
+"In case of outgoing flow, validate the transfer before this date to allow to "
+"deliver at promised date to the customer.\n"
+"        In case of incoming flow, validate the transfer before this date in "
+"order to have these products in stock at the date promised by the supplier"
+msgstr ""
+"In caso di flusso in uscita, validare il trasferimento prima di questa data "
+"per consentire la consegna al cliente alla data promessa.\n"
+"        In caso di flusso in entrata, validare il trasferimento prima di "
+"questa data per avere questi prodotti in giacenza alla data promessa dal "
+"fornitore"
+
+#. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__location_dest_id
+msgid "Intermediate Location"
+msgstr "Ubicazione intermedia"
+
+#. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__is_inventory
 msgid "Inventory"
 msgstr "Inventario"
@@ -366,11 +414,6 @@ msgstr "Ultimo aggiornamento di"
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__write_date
 msgid "Last Updated on"
 msgstr "Ultimo aggiornamento il"
-
-#. module: stock_reserve
-#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__location_dest_id
-msgid "Location where the system will stock the finished products."
-msgstr "Ubicazione dove il sistema posizionerà i prodotti finiti."
 
 #. module: stock_reserve
 #: model_terms:ir.ui.view,arch_db:stock_reserve.view_stock_reservation_form
@@ -408,6 +451,11 @@ msgid "Moves are reserved."
 msgstr "I movimenti sono prenotati."
 
 #. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__never_product_template_attribute_value_ids
+msgid "Never attribute Values"
+msgstr "Valori attributo mai"
+
+#. module: stock_reserve
 #: model_terms:ir.ui.view,arch_db:stock_reserve.view_stock_reservation_search
 msgid "Not already reserved"
 msgstr "Non ancora prenotato"
@@ -419,8 +467,8 @@ msgstr "Note"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__next_serial_count
-msgid "Number of SN"
-msgstr "Numero di NS"
+msgid "Number of SN/Lots"
+msgstr "Numero di n° di serie/lotti"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__picking_type_id
@@ -487,6 +535,11 @@ msgid "Picked"
 msgstr "Prelevato"
 
 #. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__picking_state
+msgid "Picking Status"
+msgstr "Stato prelievo"
+
+#. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__route_ids
 msgid "Preferred route"
 msgstr "Rotta preferita"
@@ -519,11 +572,6 @@ msgid "Product Template"
 msgstr "Modello prodotto"
 
 #. module: stock_reserve
-#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_type
-msgid "Product Type"
-msgstr "Tipologia prodotto"
-
-#. module: stock_reserve
 #: model_terms:ir.ui.view,arch_db:stock_reserve.view_stock_reservation_search
 msgid "Product UoM"
 msgstr "UdM prodotto"
@@ -542,6 +590,16 @@ msgstr "Prodotto con tracciamento"
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__propagate_cancel
 msgid "Propagate cancel and split"
 msgstr "Propaga annullamento e suddivisione"
+
+#. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__purchase_line_id
+msgid "Purchase Order Line"
+msgstr "Riga ordine di acquisto"
+
+#. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__qty_in_stock
+msgid "Qty In Stock"
+msgstr "Qtà in giacenza"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__quantity
@@ -563,11 +621,6 @@ msgstr "Quantità nell'UdM predefinita del prodotto"
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_qty
 msgid "Real Quantity"
 msgstr "Quantità reale"
-
-#. module: stock_reserve
-#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__reason_code_id
-msgid "Reason Code"
-msgstr "Codice causale"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__reference
@@ -596,7 +649,6 @@ msgstr "Rilasciato"
 #. odoo-python
 #: code:addons/stock_reserve/model/stock_reserve.py:0
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__move_id
-#, python-format
 msgid "Reservation Move"
 msgstr "Movimento di prenotazione"
 
@@ -620,6 +672,11 @@ msgstr "Prenotate"
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__product_packaging_qty
 msgid "Reserved Packaging Quantity"
 msgstr "Quantità imballo prenotata"
+
+#. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__sale_line_id
+msgid "Sale Line"
+msgstr "Riga di vendita"
 
 #. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__date
@@ -649,29 +706,19 @@ msgid "Serial Numbers"
 msgstr "Numeri seriali"
 
 #. module: stock_reserve
-#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__location_id
-msgid ""
-"Sets a location if you produce at a fixed location. This can be a partner "
-"location if you subcontract the manufacturing operations."
-msgstr ""
-"Imposta una ubicazione se si produce in una ubicazione fissa. Questa può "
-"essere una ubicazione di un partner se si subappaltano le operazioni di "
-"lavorazione."
-
-#. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__show_operations
 msgid "Show Detailed Operations"
 msgstr "Visualizza operazioni dettagliate"
 
 #. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__show_force_quantity
+msgid "Show Force Quantity"
+msgstr "Mostra forza quantità"
+
+#. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__show_quant
 msgid "Show Quant"
 msgstr "Visualizza quanto"
-
-#. module: stock_reserve
-#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__show_reserved
-msgid "Show Reserved"
-msgstr "Visualizza prenotati"
 
 #. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__show_lots_m2o
@@ -742,6 +789,25 @@ msgid "Supply Method"
 msgstr "Metodo fornitura"
 
 #. module: stock_reserve
+#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__location_final_id
+msgid ""
+"The operation brings the products to the intermediate location.But this "
+"operation is part of a chain of operations targeting the final location."
+msgstr ""
+"L'operazione porta i prodotti all'ubicazione intermedia, ma fa parte di una "
+"catena di operazioni destinate all'ubicazione finale."
+
+#. module: stock_reserve
+#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__location_id
+msgid "The operation takes and suggests products from this location."
+msgstr "L'operazione preleva e suggerisce prodotti da questa ubicazione."
+
+#. module: stock_reserve
+#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__location_dest_id
+msgid "The operations brings product to this location"
+msgstr "L'operazione porta il prodotto in questa ubicazione"
+
+#. module: stock_reserve
 #: model:ir.model.fields,help:stock_reserve.field_stock_reservation__rule_id
 msgid "The stock rule that created this stock move"
 msgstr "La regola giacenza che ha creato questo movimento di magazzino"
@@ -782,6 +848,11 @@ msgid "Total"
 msgstr "Totale"
 
 #. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__is_storable
+msgid "Track Inventory"
+msgstr "Traccia inventario"
+
+#. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__picking_id
 msgid "Transfer"
 msgstr "Trasferimento"
@@ -816,6 +887,11 @@ msgid "Update quantities on SO/PO"
 msgstr "Aggiorna quantità in OV/OP"
 
 #. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__use_expiration_date
+msgid "Use Expiration Date"
+msgstr "Usa data di scadenza"
+
+#. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__date_validity
 msgid "Validity Date"
 msgstr "Data validità"
@@ -841,6 +917,22 @@ msgid "Warehouse"
 msgstr "Magazzino"
 
 #. module: stock_reserve
+#: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__weight
+msgid "Weight"
+msgstr "Peso"
+
+#. module: stock_reserve
+#: model:ir.model.fields,help:stock_reserve.field_stock_reservation__use_expiration_date
+msgid ""
+"When this box is ticked, you have the possibility to specify dates to manage "
+"product expiration, on the product and on the corresponding lot/serial "
+"numbers"
+msgstr ""
+"Quando questa casella è selezionata, è possibile specificare le date per "
+"gestire la scadenza del prodotto, sul prodotto e sui relativi numeri di "
+"lotto/serie"
+
+#. module: stock_reserve
 #: model:ir.model.fields,field_description:stock_reserve.field_stock_reservation__additional
 msgid "Whether the move was added after the picking's confirmation"
 msgstr "Se il movimento è stato aggiunto sopo la conferma del prelievo"
@@ -853,6 +945,50 @@ msgid ""
 msgstr ""
 "il magazzino da considerare per la selezione della rotta nel prossimo "
 "approvvigionamento (ce c'è)."
+
+#~ msgid ""
+#~ "A storable product is a product for which you manage stock. The Inventory "
+#~ "app has to be installed.\n"
+#~ "A consumable product is a product for which stock is not managed.\n"
+#~ "A service is a non-material product you provide."
+#~ msgstr ""
+#~ "Un prodotto stoccabile è un prodotto per il quale si gestiscono le "
+#~ "giacenze. Deve essere installata l'app Magazzino.\n"
+#~ "Un prodotto consumabile è un prodotto per il quale non sono gestite le "
+#~ "giacenze.\n"
+#~ "Un servizio è un prodotto non materiale che viene fornito."
+
+#~ msgid "Date Promise to the customer on the top level document (SO/PO)"
+#~ msgstr "Dapa promessa al cliente nel documento principale (OV/OP)"
+
+#~ msgid "Destination Location"
+#~ msgstr "Ubicazione di destinazione"
+
+#~ msgid "First SN"
+#~ msgstr "Primo NS"
+
+#~ msgid "Location where the system will stock the finished products."
+#~ msgstr "Ubicazione dove il sistema posizionerà i prodotti finiti."
+
+#~ msgid "Number of SN"
+#~ msgstr "Numero di NS"
+
+#~ msgid "Product Type"
+#~ msgstr "Tipologia prodotto"
+
+#~ msgid "Reason Code"
+#~ msgstr "Codice causale"
+
+#~ msgid ""
+#~ "Sets a location if you produce at a fixed location. This can be a partner "
+#~ "location if you subcontract the manufacturing operations."
+#~ msgstr ""
+#~ "Imposta una ubicazione se si produce in una ubicazione fissa. Questa può "
+#~ "essere una ubicazione di un partner se si subappaltano le operazioni di "
+#~ "lavorazione."
+
+#~ msgid "Show Reserved"
+#~ msgstr "Visualizza prenotati"
 
 #~ msgid ""
 #~ "* New: When the stock move is created and not yet confirmed.\n"

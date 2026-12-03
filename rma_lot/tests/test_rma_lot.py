@@ -182,9 +182,12 @@ class TestRMALot(BaseCommon):
         reception_picking = rma_lot_1.reception_move_id.picking_id
         reception_picking.button_validate()
         self.assertEqual(reception_picking.state, "done")
+        self.assertEqual(rma_lot_1.product_uom_qty, 1)
         self.assertEqual(rma_lot_1.state, "received")
+        self.assertEqual(rma_lot_2.product_uom_qty, 2)
         self.assertEqual(rma_lot_2.state, "received")
         rma_lot_1.lot_id = self.lot_2
+        self.assertEqual(rma_lot_1.product_uom_qty, 1)
         rma_lot_1.create_return(
             fields.Datetime.now(),
             rma_lot_1.product_uom_qty,
@@ -443,7 +446,9 @@ class TestRMALot(BaseCommon):
         reception_picking.button_validate()
         self.assertEqual(reception_picking.state, "done")
         self.assertEqual(rma_lot_a.state, "received")
+        self.assertEqual(rma_lot_a.product_uom_qty, 1)
         self.assertEqual(rma_lot_b.state, "received")
+        self.assertEqual(rma_lot_b.product_uom_qty, 1)
         # return rma_a
         res = rma_lot_a.action_return()
         wizard_form = Form(self.env[res["res_model"]].with_context(**res["context"]))
@@ -467,3 +472,35 @@ class TestRMALot(BaseCommon):
         rma_lot_b.lot_id = lot_b
         wizard.action_deliver()
         self.assertEqual(rma_lot_b.state, "waiting_return")
+
+    def test_change_lot_befere_reception(self):
+        self.product.tracking = "serial"
+        self.operation.action_create_delivery = "manual_after_receipt"
+        lot_a = self.env["stock.lot"].create(
+            {"name": "lot-a", "product_id": self.product.id}
+        )
+        self.env["stock.quant"]._update_available_quantity(
+            self.product, self.stock_location, 1, lot_id=lot_a
+        )
+        lot_b = self.env["stock.lot"].create(
+            {"name": "lot-b", "product_id": self.product.id}
+        )
+        # create picking
+        picking = self._create_picking([(self.product.id, 1, lot_a.id)])
+        picking.action_confirm()
+        picking.action_assign()
+        picking.button_validate()
+        # create rma
+        return_wizard = self.create_return_wiz(picking)
+        return_wizard.create_rma = True
+        return_wizard.rma_operation_id = self.operation
+        return_wizard.action_create_returns()
+        rma = picking.move_ids.rma_ids
+        self.assertEqual(rma.lot_id, lot_a)
+        self.assertEqual(rma.product_uom_qty, 1)
+        self.assertEqual(rma.reception_move_id.restrict_lot_id, lot_a)
+        reception_picking_rma = rma.reception_move_id.picking_id
+        self.assertEqual(reception_picking_rma.state, "assigned")
+        rma.lot_id = lot_b
+        self.assertEqual(rma.product_uom_qty, 1)
+        self.assertEqual(rma.reception_move_id.restrict_lot_id, lot_a)

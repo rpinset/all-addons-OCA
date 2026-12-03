@@ -129,158 +129,6 @@ msgstr ""
 "* Če uporabnik prekliče plačilni list, je ta v stanju 'Zavrnjeno'."
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>\n"
-"                                            result = contract.wage\n"
-"                                            result_qty = "
-"worked_days.WORK100.number_of_days\n"
-"                                        </code>"
-msgstr ""
-"<code>\n"
-"                                            result = contract.wage\n"
-"                                            result_qty = "
-"worked_days.WORK100.number_of_days\n"
-"                                        </code>"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>\n"
-"                                            result = contract.wage\n"
-"                                            result_rate = 10.0\n"
-"                                        </code>"
-msgstr ""
-"<code>\n"
-"                                            result = contract.wage\n"
-"                                            result_rate = 10.0\n"
-"                                        </code>"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>categories:</code> contains the sum of amount of all rules belonging "
-"to that category"
-msgstr ""
-"<code>categories:</code> vsebuje vsoto zneskov vseh pravil, ki pripadajo "
-"tejkategoriji"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>contract:</code> contains current contract object data (hr.contract)"
-msgstr ""
-"<code>contract:</code> vsebuje podatke trenutnega objekta "
-"pogodbe(hr.contract)"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>current_contract:</code> contains values related/calculated for "
-"current contract"
-msgstr ""
-"<code>current_contract:</code> vsebuje vrednosti, povezane/izračunane "
-"zatrenutno pogodbo"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>employee:</code> contains current employee object data (hr.employee)"
-msgstr ""
-"<code>employee:</code> vsebuje podatke trenutnega objekta "
-"zaposlenega(hr.employee)"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>inputs:</code> contains the computed input data"
-msgstr "<code>inputs:</code> vsebuje izračunane vhodne podatke"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>payroll:</code> contains miscellaneous values related to payroll"
-msgstr ""
-"<code>payroll:</code> vsebuje razne vrednosti, povezane s plačnim seznamom"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>payslip:</code> contains current payslip object data (hr.payslip)"
-msgstr ""
-"<code>payslip:</code> vsebuje podatke trenutnega objekta plačilne "
-"liste(hr.payslip)"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>payslips:</code> contains payslips data (Payslips - Browsable Object)"
-msgstr ""
-"<code>payslips:</code> vsebuje podatke plačilnih list (Payslips - objekt "
-"zabrskanje)"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>result = contract.wage * 0.10</code>"
-msgstr "<code>result = contract.wage * 0.10</code>"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result:</code> the returned value should be in this variable. It "
-"matches with \"amount\" column."
-msgstr ""
-"<code>result:</code> vrnjena vrednost naj bo v tej spremenljivki. Ujema se "
-"sstolpcem \"amount\"."
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result_name:</code> overrides the current name of the rule and allows "
-"to make dynamic names"
-msgstr ""
-"<code>result_name:</code> prepiše trenutno ime pravila in omogoča "
-"dinamičnaimena"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result_qty:</code> the quantity of units that will be multiplied to "
-"\"result\""
-msgstr ""
-"<code>result_qty:</code> količina enot, ki se bo pomnožila z \"result\""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>result_rate:</code> the rate that should be applied to \"result\""
-msgstr "<code>result_rate:</code> stopnja, ki se uporabi za \"result\""
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>result_rules:</code> contains the values of previusly computed lines "
-"(qty, rate, amount, total)"
-msgstr ""
-"<code>result_rules:</code> vsebuje vrednosti prej izračunanih vrstic "
-"(qty,rate, amount, total)"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>rules:</code> contains the rules code (previusly computed)"
-msgstr "<code>rules:</code> vsebuje kode pravil (prej izračunane)"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"<code>tools:</code> contains tools and libraries which help with "
-"mathematical operations"
-msgstr ""
-"<code>tools:</code> vsebuje orodja in knjižnice, ki pomagajo primatematičnih "
-"operacijah"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid "<code>worked_days:</code> contains the computed worked days data"
-msgstr "<code>worked_days:</code> vsebuje izračunane podatke o delovnih dneh"
-
-#. module: payroll
 #: model:mail.template,body_html:payroll.mail_template_hr_payslip
 msgid ""
 "<div style=\"margin: 0px; padding: 0px;\">\n"
@@ -424,6 +272,13 @@ msgid "<strong>Total</strong>"
 msgstr "<strong>Skupaj</strong>"
 
 #. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payslip_run_action
+msgid ""
+"A batch groups the payslips of a period so they can be generated,\n"
+"                computed and closed together."
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.actions.act_window,help:payroll.hr_contribution_register_action
 msgid ""
 "A contribution register is a third party involved in the salary\n"
@@ -435,6 +290,28 @@ msgstr ""
 "                zaposlenih.Lahko je to socialna varnost, država ali "
 "kdorkoli, ki pobira\n"
 "                ali vplačuje sredstva na plačilne liste."
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payslip_action
+msgid ""
+"A payslip applies the salary rules of the employee's structure to\n"
+"                a period. Payslips are usually generated from a payslip "
+"batch."
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.action_salary_rule_form
+msgid ""
+"A salary rule computes one line of a payslip, either from a fixed\n"
+"                amount, a percentage or Python code."
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payroll_structure_action
+msgid ""
+"A salary structure is the set of salary rules applied to the\n"
+"                contracts that refer to it."
+msgstr ""
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
@@ -781,6 +658,7 @@ msgstr "Družbe"
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__company_id
 #: model:ir.model.fields,field_description:payroll.field_hr_salary_rule__company_id
 #: model:ir.model.fields,field_description:payroll.field_hr_salary_rule_category__company_id
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
 msgid "Company"
 msgstr "Družba"
 
@@ -804,6 +682,12 @@ msgstr "Datum obračuna"
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "Compute Sheet"
 msgstr "Obdelava lista"
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "Compute variables"
+msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__condition_select
@@ -895,6 +779,26 @@ msgstr "Dodatek za prevoz"
 #: model:hr.salary.rule,name:payroll.hr_salary_rule_ca_demo
 msgid "Conveyance Allowance For Marc Demo"
 msgstr "Dodatek za prevoz za Marc Demo"
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payslip_action
+msgid "Create a payslip"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payslip_run_action
+msgid "Create a payslip batch"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.action_salary_rule_form
+msgid "Create a salary rule"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.actions.act_window,help:payroll.hr_payroll_structure_action
+msgid "Create a salary structure"
+msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_contribution_register__create_uid
@@ -1091,11 +995,6 @@ msgid "Employee Contract"
 msgstr "Pogodba o zaposlitvi"
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_payroll_structure_view_form
-msgid "Employee Function"
-msgstr "Funkcija delojemalca"
-
-#. module: payroll
 #: model:ir.actions.act_window,name:payroll.hr_payslip_action
 #: model:ir.ui.menu,name:payroll.hr_payslip_menu
 msgid "Employee Payslips"
@@ -1134,7 +1033,8 @@ msgid "Eventual third party involved in the salary payment of the employees."
 msgstr "Eventualna tretja oseba vključena v izplačila plač kadrom."
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
 msgid "Examples"
 msgstr "Primeri"
 
@@ -1182,6 +1082,17 @@ msgid "Form content is missing, this report cannot be printed."
 msgstr "Vsebina obrazca manjka, tega poročila ni mogoče natisniti."
 
 #. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__formula_help
+#: model:ir.model.fields,field_description:payroll.field_hr_salary_rule__formula_help
+msgid "Formula Help"
+msgstr ""
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
+msgid "Future Activities"
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.res_config_settings_view_form
 msgid ""
 "General default structure for new contracts, used unless the employee has a "
@@ -1225,7 +1136,9 @@ msgstr "Bruto"
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_search
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
+#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_category_view_search
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_search
 msgid "Group By"
 msgstr "Združi po"
@@ -1371,11 +1284,6 @@ msgid "Is Follower"
 msgstr "Je sledilec"
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_kanban
-msgid "Is a Blocking Reason?"
-msgstr "Je razlog za blokado?"
-
-#. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_payslip_input__amount_qty
 msgid "It can be used in computation for other inputs"
 msgstr "Lahko se uporabi pri izračunu za druge vnose"
@@ -1435,6 +1343,11 @@ msgstr "Zadnji posodobil"
 #: model:ir.model.fields,field_description:payroll.field_payslip_lines_contribution_register__write_date
 msgid "Last Updated on"
 msgstr "Zadnjič posodobljeno"
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
+msgid "Late Activities"
+msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_res_config_settings__leaves_positive
@@ -1512,6 +1425,11 @@ msgid "My Activity Deadline"
 msgstr "Rok mojih aktivnosti"
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
+msgid "My Payslips"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_contribution_register__name
 #: model:ir.model.fields,field_description:payroll.field_hr_payroll_structure__name
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__name
@@ -1587,6 +1505,11 @@ msgid "Number of Hours"
 msgstr "Število ur"
 
 #. module: payroll
+#: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__slip_count
+msgid "Number of Payslips"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__message_has_error_counter
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__message_has_error_counter
 msgid "Number of errors"
@@ -1603,6 +1526,12 @@ msgstr "Število sporočil, ki zahtevajo ukrepanje"
 #: model:ir.model.fields,help:payroll.field_hr_payslip_run__message_has_error_counter
 msgid "Number of messages with delivery error"
 msgstr "Število sporočil, ki niso bila pravilno dostavljena"
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "Objects and variables available in a formula"
+msgstr ""
 
 #. module: payroll
 #: model:res.groups,name:payroll.group_payroll_user
@@ -1648,6 +1577,11 @@ msgstr "Drugi vnosi"
 #: model:ir.model.fields,field_description:payroll.field_hr_salary_rule_category__parent_id
 msgid "Parent"
 msgstr "Nadrejeni"
+
+#. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_category_view_search
+msgid "Parent Category"
+msgstr ""
 
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__parent_line_id
@@ -1802,6 +1736,7 @@ msgstr "Podrobnosti postavke plačilne liste"
 #: model:ir.actions.report,name:payroll.action_contribution_register
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__line_ids
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_search
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_form
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "Payslip Lines"
 msgstr "Postavke plačilne liste"
@@ -1992,6 +1927,7 @@ msgid "Refetch Payslip Data"
 msgstr "Ponovno pridobi podatke plačilne liste"
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_kanban
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "Refund"
 msgstr "Dobropis"
@@ -2135,6 +2071,8 @@ msgstr "Plačilna lista %(name)s za %(dt)s"
 #. module: payroll
 #: model:ir.model,name:payroll.model_hr_payroll_structure
 #: model:ir.model.fields,field_description:payroll.field_hr_contract__struct_id
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payroll_structure_view_form
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 msgid "Salary Structure"
 msgstr "Struktura plače"
 
@@ -2183,6 +2121,11 @@ msgid "Semi-annually"
 msgstr "Polletno"
 
 #. module: payroll
+#: model:ir.model.fields.selection,name:payroll.selection__hr_contract__schedule_pay__semi-monthly
+msgid "Semi-monthly"
+msgstr ""
+
+#. module: payroll
 #: model:ir.actions.act_window,name:payroll.action_partner_mass_mail
 msgid "Send email with payslip"
 msgstr "Pošlji e-pošto s plačilno listo"
@@ -2226,6 +2169,11 @@ msgid "Show only lines that appear on payslip"
 msgstr "Prikaži samo postavke, ki se pojavijo na plačilni listi"
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
+msgid "Start Date"
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
 msgid "States"
 msgstr "Pokrajine"
@@ -2233,6 +2181,7 @@ msgstr "Pokrajine"
 #. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip__state
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__state
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_run_view_search
 msgid "Status"
 msgstr "Status"
 
@@ -2255,19 +2204,6 @@ msgstr ""
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_run__struct_id
 msgid "Structure"
 msgstr "Structure"
-
-#. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
-msgid ""
-"The calculations should be performed using the objects and variables below.\n"
-"                                    Then, you have to use specific compute "
-"variables which will store the data\n"
-"                                    for salary rule computation."
-msgstr ""
-"Izračune je treba izvajati z uporabo spodnjih objektov in spremenljivk.\n"
-"                                    Nato morate uporabiti posebne izračunske "
-"spremenljivke, ki bodo shranile podatke\n"
-"                                    za izračun plačnega pravila."
 
 #. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_payslip_line__code
@@ -2302,10 +2238,12 @@ msgstr "Pogodba vezana na ta vnos"
 #: model_terms:ir.ui.view,arch_db:payroll.hr_salary_rule_view_form
 msgid ""
 "The following objects and variables are available to you to use it in salary "
-"rules calculations."
+"rules calculations.\n"
+"                                    The calculations should be performed "
+"using them. Then, you have to use specific\n"
+"                                    compute variables which will store the "
+"data for salary rule computation."
 msgstr ""
-"Naslednji objekti in spremenljivke so vam na voljo za uporabo pri "
-"izračunihplačnih pravil."
 
 #. module: payroll
 #: model:ir.model.fields,help:payroll.field_hr_payslip_line__condition_range_max
@@ -2348,7 +2286,15 @@ msgstr ""
 "                        stornirano plačilno listo!"
 
 #. module: payroll
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_search
+msgid "Today Activities"
+msgstr ""
+
+#. module: payroll
 #: model:ir.model.fields,field_description:payroll.field_hr_payslip_line__total
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_form
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_tree
+#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 #: model_terms:ir.ui.view,arch_db:payroll.report_contributionregister
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslip
 #: model_terms:ir.ui.view,arch_db:payroll.report_payslipdetails
@@ -2400,6 +2346,13 @@ msgstr "Kronologija komunikacij spletne strani"
 #: model:ir.model.fields.selection,name:payroll.selection__hr_contract__schedule_pay__weekly
 msgid "Weekly"
 msgstr "Tedensko"
+
+#. module: payroll
+#: model:ir.model.fields,help:payroll.field_hr_payslip_line__formula_help
+#: model:ir.model.fields,help:payroll.field_hr_salary_rule__formula_help
+msgid ""
+"What a salary rule formula may use, including what other modules add to it."
+msgstr ""
 
 #. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
@@ -2480,6 +2433,42 @@ msgid "You must set a contract to create a payslip line."
 msgstr "Za ustvarjanje postavke plačilne liste morate nastaviti pogodbo."
 
 #. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "current contract object data (hr.contract)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "current employee object data (hr.employee)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "current payslip object data (hr.payslip)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "miscellaneous values related to payroll"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "overrides the current name of the rule and allows to make dynamic names"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "payslips data (Payslips - Browsable Object)"
+msgstr ""
+
+#. module: payroll
 #: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_view_form
 msgid "period"
 msgstr "obdobje"
@@ -2491,6 +2480,210 @@ msgid "result will be affected to a variable"
 msgstr "koeficient vpliva na rezultat"
 
 #. module: payroll
-#: model_terms:ir.ui.view,arch_db:payroll.hr_payslip_line_view_form
-msgid "total_net"
-msgstr "total_net"
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the computed input data"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the computed worked days data"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the quantity of units that will be multiplied to \"result\""
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the rate that should be applied to \"result\""
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid ""
+"the returned value should be in this variable. It matches with the "
+"\"amount\" column"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the rules code (previously computed)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the sum of amount of all rules belonging to that category"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "the values of previously computed lines (qty, rate, amount, total)"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "tools and libraries which help with mathematical operations"
+msgstr ""
+
+#. module: payroll
+#. odoo-python
+#: code:addons/payroll/models/hr_salary_rule.py:0
+msgid "values related/calculated for the current contract"
+msgstr ""
+
+#~ msgid ""
+#~ "<code>\n"
+#~ "                                            result = contract.wage\n"
+#~ "                                            result_qty = "
+#~ "worked_days.WORK100.number_of_days\n"
+#~ "                                        </code>"
+#~ msgstr ""
+#~ "<code>\n"
+#~ "                                            result = contract.wage\n"
+#~ "                                            result_qty = "
+#~ "worked_days.WORK100.number_of_days\n"
+#~ "                                        </code>"
+
+#~ msgid ""
+#~ "<code>\n"
+#~ "                                            result = contract.wage\n"
+#~ "                                            result_rate = 10.0\n"
+#~ "                                        </code>"
+#~ msgstr ""
+#~ "<code>\n"
+#~ "                                            result = contract.wage\n"
+#~ "                                            result_rate = 10.0\n"
+#~ "                                        </code>"
+
+#~ msgid ""
+#~ "<code>categories:</code> contains the sum of amount of all rules "
+#~ "belonging to that category"
+#~ msgstr ""
+#~ "<code>categories:</code> vsebuje vsoto zneskov vseh pravil, ki pripadajo "
+#~ "tejkategoriji"
+
+#~ msgid ""
+#~ "<code>contract:</code> contains current contract object data (hr.contract)"
+#~ msgstr ""
+#~ "<code>contract:</code> vsebuje podatke trenutnega objekta "
+#~ "pogodbe(hr.contract)"
+
+#~ msgid ""
+#~ "<code>current_contract:</code> contains values related/calculated for "
+#~ "current contract"
+#~ msgstr ""
+#~ "<code>current_contract:</code> vsebuje vrednosti, povezane/izračunane "
+#~ "zatrenutno pogodbo"
+
+#~ msgid ""
+#~ "<code>employee:</code> contains current employee object data (hr.employee)"
+#~ msgstr ""
+#~ "<code>employee:</code> vsebuje podatke trenutnega objekta "
+#~ "zaposlenega(hr.employee)"
+
+#~ msgid "<code>inputs:</code> contains the computed input data"
+#~ msgstr "<code>inputs:</code> vsebuje izračunane vhodne podatke"
+
+#~ msgid ""
+#~ "<code>payroll:</code> contains miscellaneous values related to payroll"
+#~ msgstr ""
+#~ "<code>payroll:</code> vsebuje razne vrednosti, povezane s plačnim seznamom"
+
+#~ msgid ""
+#~ "<code>payslip:</code> contains current payslip object data (hr.payslip)"
+#~ msgstr ""
+#~ "<code>payslip:</code> vsebuje podatke trenutnega objekta plačilne "
+#~ "liste(hr.payslip)"
+
+#~ msgid ""
+#~ "<code>payslips:</code> contains payslips data (Payslips - Browsable "
+#~ "Object)"
+#~ msgstr ""
+#~ "<code>payslips:</code> vsebuje podatke plačilnih list (Payslips - objekt "
+#~ "zabrskanje)"
+
+#~ msgid "<code>result = contract.wage * 0.10</code>"
+#~ msgstr "<code>result = contract.wage * 0.10</code>"
+
+#~ msgid ""
+#~ "<code>result:</code> the returned value should be in this variable. It "
+#~ "matches with \"amount\" column."
+#~ msgstr ""
+#~ "<code>result:</code> vrnjena vrednost naj bo v tej spremenljivki. Ujema "
+#~ "se sstolpcem \"amount\"."
+
+#~ msgid ""
+#~ "<code>result_name:</code> overrides the current name of the rule and "
+#~ "allows to make dynamic names"
+#~ msgstr ""
+#~ "<code>result_name:</code> prepiše trenutno ime pravila in omogoča "
+#~ "dinamičnaimena"
+
+#~ msgid ""
+#~ "<code>result_qty:</code> the quantity of units that will be multiplied to "
+#~ "\"result\""
+#~ msgstr ""
+#~ "<code>result_qty:</code> količina enot, ki se bo pomnožila z \"result\""
+
+#~ msgid ""
+#~ "<code>result_rate:</code> the rate that should be applied to \"result\""
+#~ msgstr "<code>result_rate:</code> stopnja, ki se uporabi za \"result\""
+
+#~ msgid ""
+#~ "<code>result_rules:</code> contains the values of previusly computed "
+#~ "lines (qty, rate, amount, total)"
+#~ msgstr ""
+#~ "<code>result_rules:</code> vsebuje vrednosti prej izračunanih vrstic "
+#~ "(qty,rate, amount, total)"
+
+#~ msgid "<code>rules:</code> contains the rules code (previusly computed)"
+#~ msgstr "<code>rules:</code> vsebuje kode pravil (prej izračunane)"
+
+#~ msgid ""
+#~ "<code>tools:</code> contains tools and libraries which help with "
+#~ "mathematical operations"
+#~ msgstr ""
+#~ "<code>tools:</code> vsebuje orodja in knjižnice, ki pomagajo "
+#~ "primatematičnih operacijah"
+
+#~ msgid "<code>worked_days:</code> contains the computed worked days data"
+#~ msgstr ""
+#~ "<code>worked_days:</code> vsebuje izračunane podatke o delovnih dneh"
+
+#~ msgid ""
+#~ "The calculations should be performed using the objects and variables "
+#~ "below.\n"
+#~ "                                    Then, you have to use specific "
+#~ "compute variables which will store the data\n"
+#~ "                                    for salary rule computation."
+#~ msgstr ""
+#~ "Izračune je treba izvajati z uporabo spodnjih objektov in spremenljivk.\n"
+#~ "                                    Nato morate uporabiti posebne "
+#~ "izračunske spremenljivke, ki bodo shranile podatke\n"
+#~ "                                    za izračun plačnega pravila."
+
+#~ msgid ""
+#~ "The following objects and variables are available to you to use it in "
+#~ "salary rules calculations."
+#~ msgstr ""
+#~ "Naslednji objekti in spremenljivke so vam na voljo za uporabo pri "
+#~ "izračunihplačnih pravil."
+
+#~ msgid "Employee Function"
+#~ msgstr "Funkcija delojemalca"
+
+#~ msgid "Is a Blocking Reason?"
+#~ msgstr "Je razlog za blokado?"
+
+#~ msgid "total_net"
+#~ msgstr "total_net"

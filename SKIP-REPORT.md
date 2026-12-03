@@ -1,12 +1,12 @@
 # Skipped repos — branch `18.0`
 
-Generated 2026-11-24 05:24 UTC
+Generated 2026-12-03 00:19 UTC
 
-Total skipped: **108**
+Total skipped: **109**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **31**
+Count: **32**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -21,6 +21,7 @@ Count: **31**
 | [oca-ci](https://github.com/OCA/oca-ci) | [18.0](https://github.com/OCA/oca-ci/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |
 | [oca-github-bot](https://github.com/OCA/oca-github-bot) | [18.0](https://github.com/OCA/oca-github-bot/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |
 | [oca-port](https://github.com/OCA/oca-port) | [18.0](https://github.com/OCA/oca-port/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |
+| [oca-skills](https://github.com/OCA/oca-skills) | [18.0](https://github.com/OCA/oca-skills/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |
 | [oca-weblate-deployment](https://github.com/OCA/oca-weblate-deployment) | [18.0](https://github.com/OCA/oca-weblate-deployment/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |
 | [oca.recipe.odoo](https://github.com/OCA/oca.recipe.odoo) | [18.0](https://github.com/OCA/oca.recipe.odoo/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |
 | [odoo-community.org](https://github.com/OCA/odoo-community.org) | [18.0](https://github.com/OCA/odoo-community.org/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |

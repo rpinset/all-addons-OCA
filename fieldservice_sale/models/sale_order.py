@@ -46,7 +46,8 @@ class SaleOrder(models.Model):
         """
         Autofill the Sale Order's FS location with the partner_id,
         the partner_shipping_id or the partner_id.commercial_partner_id if
-        they are FS locations.
+        they are FS locations. As a last resort, fall back to the customer's
+        primary service location (res.partner.service_location_id).
         """
         for so in self:
             if so.partner_id.fsm_location:
@@ -59,7 +60,8 @@ class SaleOrder(models.Model):
                     ("partner_id", "=", so.partner_shipping_id.id),
                     ("partner_id", "=", so.partner_id.commercial_partner_id.id),
                 ]
-            so.fsm_location_id = self.env["fsm.location"].search(domain, limit=1)
+            location = self.env["fsm.location"].search(domain, limit=1)
+            so.fsm_location_id = location or so.partner_id.service_location_id
 
     def _prepare_line_fsm_values(self, line):
         """
@@ -111,7 +113,11 @@ class SaleOrder(models.Model):
 
         if new_fsm_sol:
             fsm_by_sale = self.env["fsm.order"].search(
-                [("sale_id", "=", self.id), ("sale_line_id", "=", False)]
+                [
+                    ("sale_id", "=", self.id),
+                    ("sale_line_id", "=", False),
+                    ("is_closed", "=", False),
+                ]
             )
             if not fsm_by_sale:
                 templates = new_fsm_sol.product_id.fsm_order_template_id
@@ -150,15 +156,15 @@ class SaleOrder(models.Model):
 
         # Process lines set to FSM Sale
         new_fsm_sale_sol = self.order_line.filtered(
-            lambda L: L.product_id.field_service_tracking == "sale"
-            and not L.fsm_order_id
+            lambda x: x.product_id.field_service_tracking == "sale"
+            and (not x.fsm_order_id or x.fsm_order_id.is_closed)
         )
         new_fsm_orders |= self._field_service_generate_sale_fsm_orders(new_fsm_sale_sol)
 
         # Create new FSM Order for lines set to FSM Line
         new_fsm_line_sol = self.order_line.filtered(
-            lambda L: L.product_id.field_service_tracking == "line"
-            and not L.fsm_order_id
+            lambda x: x.product_id.field_service_tracking == "line"
+            and (not x.fsm_order_id or x.fsm_order_id.is_closed)
         )
 
         new_fsm_orders |= self._field_service_generate_line_fsm_orders(new_fsm_line_sol)
@@ -236,4 +242,14 @@ class SaleOrder(models.Model):
                     fsm_order.scheduled_date_start = (
                         scheduled_date_start or order.expected_date
                     )
+        return res
+
+    def _action_cancel(self):
+        res = super()._action_cancel()
+        # Use the same rights as the FSM order creation (sudo), so a
+        # salesperson without field service access can cancel the sale.
+        # Completed (or already cancelled) FSM orders keep their stage.
+        self.sudo().mapped("fsm_order_ids").filtered(
+            lambda fsm_order: not fsm_order.is_closed
+        ).action_cancel()
         return res

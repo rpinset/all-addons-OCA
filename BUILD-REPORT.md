@@ -1,6 +1,6 @@
 # Build report — `18.0`
 
-Generated 2026-11-24 05:24 UTC
+Generated 2026-12-03 00:19 UTC
 
 ## Skipped repos
 
@@ -71,6 +71,7 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [oca-ci](https://github.com/OCA/oca-ci) | `no_branch` | fatal: Remote branch 18.0 not found in upstream origin |
 | [oca-github-bot](https://github.com/OCA/oca-github-bot) | `no_branch` | fatal: Remote branch 18.0 not found in upstream origin |
 | [oca-port](https://github.com/OCA/oca-port) | `no_branch` | fatal: Remote branch 18.0 not found in upstream origin |
+| [oca-skills](https://github.com/OCA/oca-skills) | `no_branch` | fatal: Remote branch 18.0 not found in upstream origin |
 | [oca-weblate-deployment](https://github.com/OCA/oca-weblate-deployment) | `no_branch` | fatal: Remote branch 18.0 not found in upstream origin |
 | [oca.recipe.odoo](https://github.com/OCA/oca.recipe.odoo) | `no_branch` | fatal: Remote branch 18.0 not found in upstream origin |
 | [odoo-community.org](https://github.com/OCA/odoo-community.org) | `no_branch` | fatal: Remote branch 18.0 not found in upstream origin |
