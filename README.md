@@ -1,11 +1,11 @@
 # all-addons-OCA — branch `12.0`
 
-Last build: **2026-11-24 05:18 UTC** (elapsed 119s)
+Last build: **2026-12-03 00:12 UTC** (elapsed 126s)
 
 - Repos integrated: **116**
 - Canonical modules: **2222**
 - Duplicate module names: **0**
-- Skipped repos (no branch / no module): **152**
+- Skipped repos (no branch / no module): **153**
 
 ## Integrated repos
 
@@ -13,10 +13,10 @@ Last build: **2026-11-24 05:18 UTC** (elapsed 119s)
 | ---- | ------: | ----------- |
 | [account-analytic](https://github.com/OCA/account-analytic) | 24 | 47c2733 2026-05-22 OCA-git-bot [BOT] post-merge updates |
 | [account-budgeting](https://github.com/OCA/account-budgeting) | 2 | eff7e5b 2024-09-11 mymage Translated using Weblate (Italian) |
-| [account-closing](https://github.com/OCA/account-closing) | 9 | 3b629dc 2025-05-06 mymage Translated using Weblate (Italian) |
+| [account-closing](https://github.com/OCA/account-closing) | 9 | 4561195 2026-11-25 mymage Translated using Weblate (Italian) |
 | [account-consolidation](https://github.com/OCA/account-consolidation) | 1 | 8d9c0ab 2023-10-09 Weblate Update translation files |
 | [account-financial-reporting](https://github.com/OCA/account-financial-reporting) | 5 | 3ee858f 2026-06-25 Matjaz Mozetic Translated using Weblate (Slovenian) |
-| [account-financial-tools](https://github.com/OCA/account-financial-tools) | 46 | 3d174bf 2026-11-15 mymage Translated using Weblate (Italian) |
+| [account-financial-tools](https://github.com/OCA/account-financial-tools) | 46 | 0cf4880 2026-11-25 mymage Translated using Weblate (Italian) |
 | [account-fiscal-rule](https://github.com/OCA/account-fiscal-rule) | 8 | 8521dbd 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [account-invoice-reporting](https://github.com/OCA/account-invoice-reporting) | 12 | be1e37e 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [account-invoicing](https://github.com/OCA/account-invoicing) | 66 | a9378e7 2026-11-15 mymage Translated using Weblate (Italian) |
@@ -37,9 +37,9 @@ Last build: **2026-11-24 05:18 UTC** (elapsed 119s)
 | [connector-jira](https://github.com/OCA/connector-jira) | 4 | e2a57d5 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [connector-magento](https://github.com/OCA/connector-magento) | 1 | c496d4c 2025-02-20 mymage Translated using Weblate (Italian) |
 | [connector-telephony](https://github.com/OCA/connector-telephony) | 14 | a964366 2024-07-22 mymage Translated using Weblate (Italian) |
-| [contract](https://github.com/OCA/contract) | 35 | efd000e 2026-11-23 mymage Translated using Weblate (Italian) |
+| [contract](https://github.com/OCA/contract) | 35 | 38356f4 2026-11-25 mymage Translated using Weblate (Italian) |
 | [cooperative](https://github.com/OCA/cooperative) | 9 | bebb28f 2026-11-09 mymage Translated using Weblate (Italian) |
-| [credit-control](https://github.com/OCA/credit-control) | 10 | 67f333f 2026-09-16 mymage Translated using Weblate (Italian) |
+| [credit-control](https://github.com/OCA/credit-control) | 10 | cc9ab02 2026-11-25 mymage Translated using Weblate (Italian) |
 | [crm](https://github.com/OCA/crm) | 23 | fa12f23 2026-11-15 mymage Translated using Weblate (Italian) |
 | [currency](https://github.com/OCA/currency) | 7 | 921cf10 2025-02-01 oca-git-bot [IMP] update dotfiles |
 | [data-protection](https://github.com/OCA/data-protection) | 3 | 9c7f288 2024-10-03 mymage Translated using Weblate (Italian) |
@@ -49,7 +49,7 @@ Last build: **2026-11-24 05:18 UTC** (elapsed 119s)
 | [e-commerce](https://github.com/OCA/e-commerce) | 44 | f19f439 2026-09-21 mymage Translated using Weblate (Italian) |
 | [edi](https://github.com/OCA/edi) | 23 | 57b731e 2025-09-02 Weblate Update translation files |
 | [event](https://github.com/OCA/event) | 30 | 0d76d4d 2026-11-15 mymage Translated using Weblate (Italian) |
-| [field-service](https://github.com/OCA/field-service) | 46 | 8a64e8a 2026-11-15 mymage Translated using Weblate (Italian) |
+| [field-service](https://github.com/OCA/field-service) | 46 | f19304c 2026-11-25 mymage Translated using Weblate (Italian) |
 | [fleet](https://github.com/OCA/fleet) | 16 | b4b1fbd 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [geospatial](https://github.com/OCA/geospatial) | 15 | 83a10be 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [helpdesk](https://github.com/OCA/helpdesk) | 9 | 96c76ff 2026-10-01 mymage Translated using Weblate (Italian) |
@@ -65,13 +65,13 @@ Last build: **2026-11-24 05:18 UTC** (elapsed 119s)
 | [l10n-finland](https://github.com/OCA/l10n-finland) | 3 | 1143570 2021-10-17 OCA-git-bot [ADD] setup.py |
 | [l10n-france](https://github.com/OCA/l10n-france) | 20 | 4066626 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [l10n-germany](https://github.com/OCA/l10n-germany) | 7 | e0eb893 2023-10-09 Weblate Update translation files |
-| [l10n-italy](https://github.com/OCA/l10n-italy) | 87 | d50952f 2026-11-15 mymage Translated using Weblate (Italian) |
+| [l10n-italy](https://github.com/OCA/l10n-italy) | 87 | e0e773a 2026-11-25 mymage Translated using Weblate (Italian) |
 | [l10n-japan](https://github.com/OCA/l10n-japan) | 3 | d631e83 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [l10n-netherlands](https://github.com/OCA/l10n-netherlands) | 17 | aa4c98b 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [l10n-peru](https://github.com/OCA/l10n-peru) | 1 | bcca2e7 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [l10n-portugal](https://github.com/OCA/l10n-portugal) | 1 | 6e5bf9b 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [l10n-spain](https://github.com/OCA/l10n-spain) | 59 | 12a65a6 2026-03-22 Eugeni Chafer Translated using Weblate (Catalan) |
-| [l10n-switzerland](https://github.com/OCA/l10n-switzerland) | 14 | 3d0bdd8 2024-06-14 OCA-git-bot [UPD] README.rst |
+| [l10n-switzerland](https://github.com/OCA/l10n-switzerland) | 14 | 4bbbed6 2026-12-02 mymage Translated using Weblate (Italian) |
 | [l10n-thailand](https://github.com/OCA/l10n-thailand) | 8 | 3bfef85 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [l10n-ukraine](https://github.com/OCA/l10n-ukraine) | 1 | 9ccd94e 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [l10n-usa](https://github.com/OCA/l10n-usa) | 7 | a570350 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
@@ -82,7 +82,7 @@ Last build: **2026-11-24 05:18 UTC** (elapsed 119s)
 | [margin-analysis](https://github.com/OCA/margin-analysis) | 12 | d285ed3 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [mis-builder](https://github.com/OCA/mis-builder) | 3 | f2725c2 2025-10-15 mymage Translated using Weblate (Italian) |
 | [mis-builder-contrib](https://github.com/OCA/mis-builder-contrib) | 1 | f071d53 2023-10-09 Weblate Update translation files |
-| [multi-company](https://github.com/OCA/multi-company) | 33 | ebb47e5 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
+| [multi-company](https://github.com/OCA/multi-company) | 33 | a46aa6f 2026-11-25 mymage Translated using Weblate (Italian) |
 | [oca-custom](https://github.com/OCA/oca-custom) | 6 | 3b20f07 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [odoo-pim](https://github.com/OCA/odoo-pim) | 7 | e3a7de4 2025-02-01 oca-ci [UPD] Update pim.pot |
 | [operating-unit](https://github.com/OCA/operating-unit) | 26 | 63d82bc 2024-10-03 mymage Translated using Weblate (Italian) |
@@ -91,7 +91,7 @@ Last build: **2026-11-24 05:18 UTC** (elapsed 119s)
 | [product-attribute](https://github.com/OCA/product-attribute) | 56 | d0b2171 2026-05-12 mymage Translated using Weblate (Italian) |
 | [product-pack](https://github.com/OCA/product-pack) | 3 | fa25c0b 2025-02-12 mymage Translated using Weblate (Italian) |
 | [product-variant](https://github.com/OCA/product-variant) | 5 | de26874 2026-11-06 mymage Translated using Weblate (Italian) |
-| [project](https://github.com/OCA/project) | 40 | 7eec788 2026-09-28 mymage Translated using Weblate (Italian) |
+| [project](https://github.com/OCA/project) | 40 | 1f5a258 2026-11-25 mymage Translated using Weblate (Italian) |
 | [project-agile](https://github.com/OCA/project-agile) | 1 | 0e81de6 2023-10-10 Weblate Update translation files |
 | [project-reporting](https://github.com/OCA/project-reporting) | 2 | 5077fcd 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [purchase-reporting](https://github.com/OCA/purchase-reporting) | 3 | 8be9f39 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
@@ -102,7 +102,7 @@ Last build: **2026-11-24 05:18 UTC** (elapsed 119s)
 | [rest-framework](https://github.com/OCA/rest-framework) | 6 | ce695b4 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [rma](https://github.com/OCA/rma) | 6 | 17c1b2c 2026-10-01 mymage Translated using Weblate (Italian) |
 | [sale-reporting](https://github.com/OCA/sale-reporting) | 6 | b18afd3 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
-| [sale-workflow](https://github.com/OCA/sale-workflow) | 98 | 348eb39 2026-11-19 mymage Translated using Weblate (Italian) |
+| [sale-workflow](https://github.com/OCA/sale-workflow) | 98 | acedcc7 2026-11-25 mymage Translated using Weblate (Italian) |
 | [search-engine](https://github.com/OCA/search-engine) | 3 | 1197df9 2023-09-03 OCA-git-bot [UPD] README.rst |
 | [server-auth](https://github.com/OCA/server-auth) | 21 | 4f19d40 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [server-backend](https://github.com/OCA/server-backend) | 16 | e63658d 2025-09-18 mymage Translated using Weblate (Italian) |
@@ -114,7 +114,7 @@ Last build: **2026-11-24 05:18 UTC** (elapsed 119s)
 | [stock-logistics-barcode](https://github.com/OCA/stock-logistics-barcode) | 15 | 69cefbd 2026-11-06 mymage Translated using Weblate (Italian) |
 | [stock-logistics-reporting](https://github.com/OCA/stock-logistics-reporting) | 19 | 682e5e6 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [stock-logistics-transport](https://github.com/OCA/stock-logistics-transport) | 2 | 3fe4f6e 2023-10-09 Weblate Update translation files |
-| [stock-logistics-warehouse](https://github.com/OCA/stock-logistics-warehouse) | 74 | 7a213d0 2026-06-30 mymage Translated using Weblate (Italian) |
+| [stock-logistics-warehouse](https://github.com/OCA/stock-logistics-warehouse) | 74 | 5e02497 2026-11-25 mymage Translated using Weblate (Italian) |
 | [stock-logistics-workflow](https://github.com/OCA/stock-logistics-workflow) | 52 | 119dbfc 2026-02-28 mymage Translated using Weblate (Italian) |
 | [storage](https://github.com/OCA/storage) | 11 | a0e4ca5 2025-02-01 oca-git-bot [IMP] update dotfiles |
 | [survey](https://github.com/OCA/survey) | 3 | 523a7e9 2023-10-29 mymage Translated using Weblate (Italian) |
@@ -125,6 +125,6 @@ Last build: **2026-11-24 05:18 UTC** (elapsed 119s)
 | [vertical-rental](https://github.com/OCA/vertical-rental) | 7 | a3f861b 2025-03-19 Weblate Update translation files |
 | [web](https://github.com/OCA/web) | 81 | 3dcfdaa 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [web-api](https://github.com/OCA/web-api) | 1 | a389c44 2025-06-16 mymage Translated using Weblate (Italian) |
-| [website](https://github.com/OCA/website) | 28 | 0b4393b 2026-10-06 mymage Translated using Weblate (Italian) |
+| [website](https://github.com/OCA/website) | 28 | 86266e4 2026-11-25 mymage Translated using Weblate (Italian) |
 | [wms](https://github.com/OCA/wms) | 3 | eebb160 2026-10-11 mymage Translated using Weblate (Italian) |
 
