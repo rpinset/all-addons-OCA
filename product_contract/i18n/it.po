@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-04-27 02:40+0000\n"
-"PO-Revision-Date: 2025-07-01 13:25+0000\n"
+"PO-Revision-Date: 2026-11-28 17:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: Italian (https://www.transifex.com/oca/teams/23907/it/)\n"
 "Language: it\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10.4\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: product_contract
 #: model_terms:ir.ui.view,arch_db:product_contract.contract_contract_customer_form_view
@@ -25,6 +25,7 @@ msgid "<span class=\"o_stat_text\">Sale Orders</span>"
 msgstr "<span class=\"o_stat_text\">Ordini di vendita</span>"
 
 #. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__is_auto_renew
 #: model:ir.model.fields,field_description:product_contract.field_product_product__is_auto_renew
 #: model:ir.model.fields,field_description:product_contract.field_product_template__is_auto_renew
 #: model:ir.model.fields,field_description:product_contract.field_sale_order_line__is_auto_renew
@@ -39,18 +40,35 @@ msgid "Automatically Create Contracts At Sale Order Confirmation"
 msgstr "Crea automaticamente contratti alla conferma dell'ordine di vendita"
 
 #. module: product_contract
+#: model_terms:ir.ui.view,arch_db:product_contract.product_contract_configurator_form
+msgid "Cancel"
+msgstr "Annulla"
+
+#. module: product_contract
 #: model:ir.model,name:product_contract.model_res_company
 msgid "Companies"
 msgstr "Aziende"
 
 #. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__company_id
+msgid "Company"
+msgstr "Azienda"
+
+#. module: product_contract
 #: model:ir.model,name:product_contract.model_res_config_settings
 msgid "Config Settings"
-msgstr "Impostazioni di configurazione"
+msgstr "Impostazioni configurazione"
+
+#. module: product_contract
+#: model:ir.actions.act_window,name:product_contract.product_contract_configurator_action
+msgid "Configure a contract"
+msgstr "Configura un contratto"
 
 #. module: product_contract
 #: model:ir.model,name:product_contract.model_contract_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__contract_id
 #: model:ir.model.fields,field_description:product_contract.field_sale_order_line__contract_id
+#: model_terms:ir.ui.view,arch_db:product_contract.product_contract_configurator_form
 #: model_terms:ir.ui.view,arch_db:product_contract.product_template_form_contract_view
 msgid "Contract"
 msgstr "Contratto"
@@ -67,6 +85,12 @@ msgid "Contract Line"
 msgstr "Riga contratto"
 
 #. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__contract_line_id
+msgid "Contract Line to replace"
+msgstr "Riga di contratto da sostituire"
+
+#. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__contract_template_id
 #: model:ir.model.fields,field_description:product_contract.field_product_product__property_contract_template_id
 #: model:ir.model.fields,field_description:product_contract.field_product_template__property_contract_template_id
 #: model:ir.model.fields,field_description:product_contract.field_sale_order_line__contract_template_id
@@ -98,16 +122,30 @@ msgid "Create Contracts"
 msgstr "Crea Contratti"
 
 #. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__create_uid
+msgid "Created by"
+msgstr "Creato da"
+
+#. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__create_date
+msgid "Created on"
+msgstr "Creato il"
+
+#. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__date_end
 #: model:ir.model.fields,field_description:product_contract.field_sale_order_line__date_end
 msgid "Date End"
 msgstr "Data fine"
 
 #. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__date_start
 #: model:ir.model.fields,field_description:product_contract.field_sale_order_line__date_start
 msgid "Date Start"
 msgstr "Data inizio"
 
 #. module: product_contract
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__auto_renew_rule_type__daily
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__recurring_rule_type__daily
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__auto_renew_rule_type__daily
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__recurring_rule_type__daily
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__termination_notice_rule_type__daily
@@ -123,6 +161,17 @@ msgid "Default Quantity"
 msgstr "Quantità standard"
 
 #. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__id
+msgid "ID"
+msgstr "ID"
+
+#. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__recurring_rule_type
 #: model:ir.model.fields,field_description:product_contract.field_product_product__recurring_rule_type
 #: model:ir.model.fields,field_description:product_contract.field_product_template__recurring_rule_type
 #: model:ir.model.fields,field_description:product_contract.field_sale_order_line__recurring_rule_type
@@ -130,6 +179,7 @@ msgid "Invoice Every"
 msgstr "Fattura ogni"
 
 #. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__recurring_invoicing_type
 #: model:ir.model.fields,field_description:product_contract.field_product_product__recurring_invoicing_type
 #: model:ir.model.fields,field_description:product_contract.field_product_template__recurring_invoicing_type
 #: model:ir.model.fields,field_description:product_contract.field_sale_order_line__recurring_invoicing_type
@@ -142,9 +192,26 @@ msgstr "Tipo di fatturazione"
 #: model:ir.model.fields,field_description:product_contract.field_sale_order__is_contract
 #: model:ir.model.fields,field_description:product_contract.field_sale_order_line__is_contract
 msgid "Is a contract"
-msgstr "è un contratto"
+msgstr "È un contratto"
 
 #. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator____last_update
+msgid "Last Modified on"
+msgstr "Ultima modifica il"
+
+#. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__write_uid
+msgid "Last Updated by"
+msgstr "Ultimo aggiornamento di"
+
+#. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__write_date
+msgid "Last Updated on"
+msgstr "Ultimo aggiornamento il"
+
+#. module: product_contract
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__auto_renew_rule_type__monthly
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__recurring_rule_type__monthly
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__auto_renew_rule_type__monthly
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__recurring_rule_type__monthly
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__termination_notice_rule_type__monthly
@@ -154,6 +221,7 @@ msgid "Month(s)"
 msgstr "Mese(i)"
 
 #. module: product_contract
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__recurring_rule_type__monthlylastday
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__recurring_rule_type__monthlylastday
 #: model:ir.model.fields.selection,name:product_contract.selection__sale_order_line__recurring_rule_type__monthlylastday
 msgid "Month(s) last day"
@@ -165,12 +233,24 @@ msgid "Need Contract Creation"
 msgstr "Necessita creazione contratto"
 
 #. module: product_contract
+#: model_terms:ir.ui.view,arch_db:product_contract.product_contract_configurator_form
+msgid "Ok"
+msgstr "OK"
+
+#. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__partner_id
+msgid "Partner"
+msgstr "Partner"
+
+#. module: product_contract
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__recurring_invoicing_type__post-paid
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__recurring_invoicing_type__post-paid
 #: model:ir.model.fields.selection,name:product_contract.selection__sale_order_line__recurring_invoicing_type__post-paid
 msgid "Post-paid"
 msgstr "Post pagato"
 
 #. module: product_contract
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__recurring_invoicing_type__pre-paid
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__recurring_invoicing_type__pre-paid
 #: model:ir.model.fields.selection,name:product_contract.selection__sale_order_line__recurring_invoicing_type__pre-paid
 msgid "Pre-paid"
@@ -178,21 +258,35 @@ msgstr "Pre pagato"
 
 #. module: product_contract
 #: model:ir.model,name:product_contract.model_product_template
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__product_id
 msgid "Product"
 msgstr "Prodotto"
 
 #. module: product_contract
+#: model:ir.model,name:product_contract.model_product_contract_configurator
+msgid "Product Contract Configurator Wizard"
+msgstr "Procedura guidata configurazione contratto prodotto"
+
+#. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__product_uom_qty
+msgid "Quantity"
+msgstr "Quantità"
+
+#. module: product_contract
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__recurring_rule_type__quarterly
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__recurring_rule_type__quarterly
 #: model:ir.model.fields.selection,name:product_contract.selection__sale_order_line__recurring_rule_type__quarterly
 msgid "Quarter(s)"
 msgstr "Trimestre/i"
 
 #. module: product_contract
+#: model_terms:ir.ui.view,arch_db:product_contract.product_contract_configurator_form
 #: model_terms:ir.ui.view,arch_db:product_contract.view_order_form
 msgid "Recurrence Invoicing"
 msgstr "Fatturazione ricorrente"
 
 #. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__auto_renew_interval
 #: model:ir.model.fields,field_description:product_contract.field_product_product__auto_renew_interval
 #: model:ir.model.fields,field_description:product_contract.field_product_template__auto_renew_interval
 #: model:ir.model.fields,field_description:product_contract.field_sale_order_line__auto_renew_interval
@@ -200,6 +294,7 @@ msgid "Renew Every"
 msgstr "Rinnovare ogni"
 
 #. module: product_contract
+#: model:ir.model.fields,help:product_contract.field_product_contract_configurator__auto_renew_interval
 #: model:ir.model.fields,help:product_contract.field_product_product__auto_renew_interval
 #: model:ir.model.fields,help:product_contract.field_product_template__auto_renew_interval
 #: model:ir.model.fields,help:product_contract.field_sale_order_line__auto_renew_interval
@@ -207,6 +302,7 @@ msgid "Renew every (Days/Week/Month/Year)"
 msgstr "Rinnovare ogni (giorno/settimana/mese/anno)"
 
 #. module: product_contract
+#: model:ir.model.fields,field_description:product_contract.field_product_contract_configurator__auto_renew_rule_type
 #: model:ir.model.fields,field_description:product_contract.field_product_product__auto_renew_rule_type
 #: model:ir.model.fields,field_description:product_contract.field_product_template__auto_renew_rule_type
 #: model:ir.model.fields,field_description:product_contract.field_sale_order_line__auto_renew_rule_type
@@ -250,6 +346,7 @@ msgid "Sales Orders"
 msgstr "Ordini di vendita"
 
 #. module: product_contract
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__recurring_rule_type__semesterly
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__recurring_rule_type__semesterly
 #: model:ir.model.fields.selection,name:product_contract.selection__sale_order_line__recurring_rule_type__semesterly
 msgid "Semester(s)"
@@ -262,6 +359,7 @@ msgid "Specify Interval for automatic invoice generation."
 msgstr "Specifica un intervallo per la generazione automatica della fattura."
 
 #. module: product_contract
+#: model:ir.model.fields,help:product_contract.field_product_contract_configurator__auto_renew_rule_type
 #: model:ir.model.fields,help:product_contract.field_product_product__auto_renew_rule_type
 #: model:ir.model.fields,help:product_contract.field_product_template__auto_renew_rule_type
 #: model:ir.model.fields,help:product_contract.field_sale_order_line__auto_renew_rule_type
@@ -269,6 +367,7 @@ msgid "Specify Interval for automatic renewal."
 msgstr "Specificare l'intervallo per il rinnovo automatico."
 
 #. module: product_contract
+#: model:ir.model.fields,help:product_contract.field_product_contract_configurator__recurring_invoicing_type
 #: model:ir.model.fields,help:product_contract.field_product_product__recurring_invoicing_type
 #: model:ir.model.fields,help:product_contract.field_product_template__recurring_invoicing_type
 #: model:ir.model.fields,help:product_contract.field_sale_order_line__recurring_invoicing_type
@@ -289,6 +388,8 @@ msgid "Termination Notice type"
 msgstr "Tipo notifica termine"
 
 #. module: product_contract
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__auto_renew_rule_type__weekly
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__recurring_rule_type__weekly
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__auto_renew_rule_type__weekly
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__recurring_rule_type__weekly
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__termination_notice_rule_type__weekly
@@ -298,6 +399,8 @@ msgid "Week(s)"
 msgstr "Settimana(e)"
 
 #. module: product_contract
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__auto_renew_rule_type__yearly
+#: model:ir.model.fields.selection,name:product_contract.selection__product_contract_configurator__recurring_rule_type__yearly
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__auto_renew_rule_type__yearly
 #: model:ir.model.fields.selection,name:product_contract.selection__product_template__recurring_rule_type__yearly
 #: model:ir.model.fields.selection,name:product_contract.selection__sale_order_line__auto_renew_rule_type__yearly
@@ -323,12 +426,6 @@ msgid ""
 msgstr ""
 "Bisogna indicare un modello di contratto per il prodotto '%(product_name)s' "
 "nell'azienda '%(company_name)s'."
-
-#~ msgid "Contract Line to replace"
-#~ msgstr "Riga di contratto da sostituire"
-
-#~ msgid "Display Name"
-#~ msgstr "Nome visualizzato"
 
 #~ msgid "Product Template"
 #~ msgstr "Modello prodotto"

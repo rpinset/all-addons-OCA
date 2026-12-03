@@ -246,17 +246,17 @@ class FiscalDocumentLineMixin(models.AbstractModel):
             round_curr = record.currency_id or self.env.ref("base.BRL")
 
             # Total value of products or services
-            record.price_gross = round_curr.round(record.price_unit * record.quantity)
-            record.amount_fiscal = record.price_gross - record.discount_value
+            # not read back from the record: where another method computes
+            # price_gross (sale.order.line), the read would run it too early
+            price_gross = round_curr.round(record.price_unit * record.quantity)
+            record.price_gross = price_gross
+            record.amount_fiscal = price_gross - record.discount_value
             record.fiscal_amount_tax = record.amount_tax_not_included
 
             add_to_amount = sum(record[a] for a in record._add_fields_to_amount())
             rm_to_amount = sum(record[r] for r in record._rm_fields_to_amount())
             record.fiscal_amount_untaxed = (
-                record.price_gross
-                - record.discount_value
-                + add_to_amount
-                - rm_to_amount
+                price_gross - record.discount_value + add_to_amount - rm_to_amount
             )
 
             # Valor do documento (NF)
@@ -274,10 +274,9 @@ class FiscalDocumentLineMixin(models.AbstractModel):
 
             # Valor financeiro
             if (
-                record.fiscal_operation_line_id
-                and record.fiscal_operation_line_id.add_to_amount
-                and (not record.cfop_id or record.cfop_id.finance_move)
-            ):
+                not record.fiscal_operation_line_id
+                or record.fiscal_operation_line_id.add_to_amount
+            ) and (not record.cfop_id or record.cfop_id.finance_move):
                 record.financial_total = record.amount_taxed
                 record.financial_total_gross = (
                     record.financial_total + record.discount_value
@@ -558,6 +557,10 @@ class FiscalDocumentLineMixin(models.AbstractModel):
         amount_included = amount_not_included = amount_withholding = 0.0
         for tax_field in FISCAL_TAX_ID_FIELDS:
             tax_domain = tax_field[: -len("_tax_id")]
+            if tax_domain == TAX_DOMAIN_ICMS_SN:
+                # The Simples Nacional credit is informative only: it is not
+                # a tax charged on the document, so it never changes the totals.
+                continue
             tax_value = self[TAX_VALUE_FIELDS[tax_domain]]
             if not tax_value:
                 continue
