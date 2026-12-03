@@ -1,12 +1,12 @@
 # Skipped repos — branch `17.0`
 
-Generated 2026-11-24 05:22 UTC
+Generated 2026-12-03 00:16 UTC
 
 Total skipped: **139**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **42**
+Count: **43**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -28,6 +28,7 @@ Count: **42**
 | [oca-demo](https://github.com/OCA/oca-demo) | [17.0](https://github.com/OCA/oca-demo/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [oca-github-bot](https://github.com/OCA/oca-github-bot) | [17.0](https://github.com/OCA/oca-github-bot/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [oca-port](https://github.com/OCA/oca-port) | [17.0](https://github.com/OCA/oca-port/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
+| [oca-skills](https://github.com/OCA/oca-skills) | [17.0](https://github.com/OCA/oca-skills/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [oca-weblate-deployment](https://github.com/OCA/oca-weblate-deployment) | [17.0](https://github.com/OCA/oca-weblate-deployment/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [odoo-community.org](https://github.com/OCA/odoo-community.org) | [17.0](https://github.com/OCA/odoo-community.org/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [odoo-module-migrator](https://github.com/OCA/odoo-module-migrator) | [17.0](https://github.com/OCA/odoo-module-migrator/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
@@ -55,13 +56,12 @@ Count: **42**
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
-Count: **97**
+Count: **96**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
 | [account-consolidation](https://github.com/OCA/account-consolidation) | [17.0](https://github.com/OCA/account-consolidation/tree/17.0) | No directory with __manifest__.py at repo root |
 | [apps-store](https://github.com/OCA/apps-store) | [17.0](https://github.com/OCA/apps-store/tree/17.0) | No directory with __manifest__.py at repo root |
-| [barcode-interface](https://github.com/OCA/barcode-interface) | [17.0](https://github.com/OCA/barcode-interface/tree/17.0) | No directory with __manifest__.py at repo root |
 | [business-requirement](https://github.com/OCA/business-requirement) | [17.0](https://github.com/OCA/business-requirement/tree/17.0) | No directory with __manifest__.py at repo root |
 | [cim](https://github.com/OCA/cim) | [17.0](https://github.com/OCA/cim/tree/17.0) | No directory with __manifest__.py at repo root |
 | [connector-accountedge](https://github.com/OCA/connector-accountedge) | [17.0](https://github.com/OCA/connector-accountedge/tree/17.0) | No directory with __manifest__.py at repo root |
