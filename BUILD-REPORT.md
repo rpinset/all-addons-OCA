@@ -1,6 +1,6 @@
 # Build report — `20.0`
 
-Generated 2026-11-24 05:26 UTC
+Generated 2026-12-03 00:20 UTC
 
 ## Skipped repos
 
@@ -10,18 +10,14 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | ---- | ------ | ------ |
 | [.github](https://github.com/OCA/.github) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [account-budgeting](https://github.com/OCA/account-budgeting) | `no_module` | No directory with __manifest__.py at repo root |
-| [account-closing](https://github.com/OCA/account-closing) | `no_module` | No directory with __manifest__.py at repo root |
 | [account-consolidation](https://github.com/OCA/account-consolidation) | `no_module` | No directory with __manifest__.py at repo root |
-| [account-fiscal-rule](https://github.com/OCA/account-fiscal-rule) | `no_module` | No directory with __manifest__.py at repo root |
 | [account-invoice-reporting](https://github.com/OCA/account-invoice-reporting) | `no_module` | No directory with __manifest__.py at repo root |
-| [account-reconcile](https://github.com/OCA/account-reconcile) | `no_module` | No directory with __manifest__.py at repo root |
 | [agreement](https://github.com/OCA/agreement) | `no_module` | No directory with __manifest__.py at repo root |
 | [ai](https://github.com/OCA/ai) | `no_module` | No directory with __manifest__.py at repo root |
 | [ansible-odoo](https://github.com/OCA/ansible-odoo) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [apps-store](https://github.com/OCA/apps-store) | `no_module` | No directory with __manifest__.py at repo root |
 | [automation](https://github.com/OCA/automation) | `no_module` | No directory with __manifest__.py at repo root |
 | [bank-payment](https://github.com/OCA/bank-payment) | `no_module` | No directory with __manifest__.py at repo root |
-| [bank-payment-alternative](https://github.com/OCA/bank-payment-alternative) | `no_module` | No directory with __manifest__.py at repo root |
 | [bank-statement-import](https://github.com/OCA/bank-statement-import) | `no_module` | No directory with __manifest__.py at repo root |
 | [barcode-interface](https://github.com/OCA/barcode-interface) | `no_module` | No directory with __manifest__.py at repo root |
 | [brand](https://github.com/OCA/brand) | `no_module` | No directory with __manifest__.py at repo root |
@@ -66,7 +62,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [edi-framework-wms](https://github.com/OCA/edi-framework-wms) | `no_module` | No directory with __manifest__.py at repo root |
 | [edi-voxel](https://github.com/OCA/edi-voxel) | `no_module` | No directory with __manifest__.py at repo root |
 | [field-service](https://github.com/OCA/field-service) | `no_module` | No directory with __manifest__.py at repo root |
-| [fleet](https://github.com/OCA/fleet) | `no_module` | No directory with __manifest__.py at repo root |
 | [geospatial](https://github.com/OCA/geospatial) | `no_module` | No directory with __manifest__.py at repo root |
 | [helpdesk](https://github.com/OCA/helpdesk) | `no_module` | No directory with __manifest__.py at repo root |
 | [hr](https://github.com/OCA/hr) | `no_module` | No directory with __manifest__.py at repo root |
@@ -132,6 +127,7 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [oca-demo](https://github.com/OCA/oca-demo) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [oca-github-bot](https://github.com/OCA/oca-github-bot) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [oca-port](https://github.com/OCA/oca-port) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
+| [oca-skills](https://github.com/OCA/oca-skills) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [oca-weblate-deployment](https://github.com/OCA/oca-weblate-deployment) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [oca.recipe.odoo](https://github.com/OCA/oca.recipe.odoo) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [odoo-community.org](https://github.com/OCA/odoo-community.org) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
@@ -145,7 +141,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [operating-unit](https://github.com/OCA/operating-unit) | `no_module` | No directory with __manifest__.py at repo root |
 | [payroll](https://github.com/OCA/payroll) | `no_module` | No directory with __manifest__.py at repo root |
 | [pms](https://github.com/OCA/pms) | `no_module` | No directory with __manifest__.py at repo root |
-| [pos](https://github.com/OCA/pos) | `no_module` | No directory with __manifest__.py at repo root |
 | [product-configurator](https://github.com/OCA/product-configurator) | `no_module` | No directory with __manifest__.py at repo root |
 | [product-kitting](https://github.com/OCA/product-kitting) | `no_module` | No directory with __manifest__.py at repo root |
 | [product-pack](https://github.com/OCA/product-pack) | `no_module` | No directory with __manifest__.py at repo root |
@@ -161,7 +156,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [repair](https://github.com/OCA/repair) | `no_module` | No directory with __manifest__.py at repo root |
 | [repo-maintainer](https://github.com/OCA/repo-maintainer) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [repo-maintainer-conf](https://github.com/OCA/repo-maintainer-conf) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
-| [report-print-send](https://github.com/OCA/report-print-send) | `no_module` | No directory with __manifest__.py at repo root |
 | [resource](https://github.com/OCA/resource) | `no_module` | No directory with __manifest__.py at repo root |
 | [rest-api](https://github.com/OCA/rest-api) | `no_module` | No directory with __manifest__.py at repo root |
 | [rma](https://github.com/OCA/rma) | `no_module` | No directory with __manifest__.py at repo root |
@@ -173,11 +167,9 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [sale-financial](https://github.com/OCA/sale-financial) | `no_module` | No directory with __manifest__.py at repo root |
 | [sale-prebook](https://github.com/OCA/sale-prebook) | `no_module` | No directory with __manifest__.py at repo root |
 | [sale-promotion](https://github.com/OCA/sale-promotion) | `no_module` | No directory with __manifest__.py at repo root |
-| [sale-reporting](https://github.com/OCA/sale-reporting) | `no_module` | No directory with __manifest__.py at repo root |
 | [sale-stock-workflow](https://github.com/OCA/sale-stock-workflow) | `no_module` | No directory with __manifest__.py at repo root |
 | [search-engine](https://github.com/OCA/search-engine) | `no_module` | No directory with __manifest__.py at repo root |
 | [server-auth](https://github.com/OCA/server-auth) | `no_module` | No directory with __manifest__.py at repo root |
-| [server-backend](https://github.com/OCA/server-backend) | `no_module` | No directory with __manifest__.py at repo root |
 | [server-env](https://github.com/OCA/server-env) | `no_module` | No directory with __manifest__.py at repo root |
 | [shift-planning](https://github.com/OCA/shift-planning) | `no_module` | No directory with __manifest__.py at repo root |
 | [shopfloor-app](https://github.com/OCA/shopfloor-app) | `no_module` | No directory with __manifest__.py at repo root |

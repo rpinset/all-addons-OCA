@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo noupdate="0">
+    <record id="account_payment_privilege" model="res.groups.privilege">
+        <field name="name">Payment and Debit Orders</field>
+        <field name="sequence" eval="60" />
+        <field name="category_id" ref="base.module_category_accounting" />
+    </record>
+    <record id="group_account_payment" model="res.groups">
+        <field name="name">Manage</field>
+        <field
+            name="user_ids"
+            eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"
+        />
+        <field name="privilege_id" ref="account_payment_privilege" />
+    </record>
+</odoo>

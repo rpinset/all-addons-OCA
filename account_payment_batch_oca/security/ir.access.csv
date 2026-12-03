@@ -1,0 +1,12 @@
+id,name,model_id,group_id/id,operation,domain
+access_account_payment_order,Full access on account.payment.order to Payment Manager,account.payment.order,group_account_payment,crud,
+access_account_payment_order_read,Read access on account.payment.order to Auditor,account.payment.order,account.group_account_readonly,r,
+access_account_payment_order_multicompany,Multi-company rule for account.payment.order,account.payment.order,,crud,"[('company_id', 'in', company_ids)]"
+access_account_payment_line,Full access on account.payment.line to Payment Manager,account.payment.line,group_account_payment,crud,
+access_account_payment_line_read,Read access on account.payment.line to Auditor,account.payment.line,account.group_account_readonly,r,
+access_account_payment_line_multicompany,Multi-company rule for account.payment.line,account.payment.line,,crud,"[('company_id', 'in', company_ids)]"
+access_account_payment_lot,Full access on account.payment.lot to Payment Manager,account.payment.lot,group_account_payment,crud,
+access_account_payment_lot_read,Read access on account.payment.lot to Auditor,account.payment.lot,account.group_account_readonly,r,
+access_account_payment_lot_multicompany,Multi-company rule for account.payment.lot,account.payment.lot,,crud,"[('company_id', 'in', company_ids)]"
+access_bank_payment_line,Full access on account.payment to Payment Manager,account.payment,group_account_payment,crud,
+access_account_payment_line_create,Full access to account.payment.line.create wizard,account.payment.line.create,group_account_payment,crud,
