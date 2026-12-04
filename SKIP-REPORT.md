@@ -1,12 +1,12 @@
 # Skipped repos — branch `16.0`
 
-Generated 2026-12-03 00:16 UTC
+Generated 2026-12-04 22:17 UTC
 
-Total skipped: **125**
+Total skipped: **126**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **50**
+Count: **51**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -59,6 +59,7 @@ Count: **50**
 | [stock-logistics-reservation](https://github.com/OCA/stock-logistics-reservation) | [16.0](https://github.com/OCA/stock-logistics-reservation/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
 | [stock-logistics-shopfloor](https://github.com/OCA/stock-logistics-shopfloor) | [16.0](https://github.com/OCA/stock-logistics-shopfloor/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
 | [tier-validation](https://github.com/OCA/tier-validation) | [16.0](https://github.com/OCA/tier-validation/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
+| [triple-discount](https://github.com/OCA/triple-discount) | [16.0](https://github.com/OCA/triple-discount/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | [16.0](https://github.com/OCA/version-control-platform/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)

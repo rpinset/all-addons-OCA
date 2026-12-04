@@ -187,6 +187,13 @@ class Tax(models.Model):
         required=True,
     )
 
+    revenue_code = fields.Char(
+        string="Revenue Code (DARF)",
+        size=4,
+        help="Revenue code of the DARF that pays the tax. The ECF reports the "
+        "taxes withheld by the customers by this code (record Y570).",
+    )
+
     tax_domain = fields.Selection(
         related="tax_group_id.tax_domain",
         string="Tax Domain",
@@ -510,7 +517,15 @@ class Tax(models.Model):
             )
         ):
             icms_tax_difal, _ = company.icms_regulation_id.map_tax_def_icms_difal(
-                company, partner, product, ncm, nbm, cest, operation_line, ind_final
+                company,
+                partner,
+                product,
+                ncm,
+                nbm,
+                cest,
+                operation_line,
+                ind_final,
+                kwargs.get("reference_date"),
             )
             icmsfcp_tax_difal = taxes_dict.get("icmsfcp", {})
 

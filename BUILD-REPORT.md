@@ -1,6 +1,6 @@
 # Build report — `16.0`
 
-Generated 2026-12-03 00:16 UTC
+Generated 2026-12-04 22:17 UTC
 
 ## Skipped repos
 
@@ -117,6 +117,7 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [stock-logistics-shopfloor](https://github.com/OCA/stock-logistics-shopfloor) | `no_branch` | fatal: Remote branch 16.0 not found in upstream origin |
 | [stock-weighing](https://github.com/OCA/stock-weighing) | `no_module` | No directory with __manifest__.py at repo root |
 | [tier-validation](https://github.com/OCA/tier-validation) | `no_branch` | fatal: Remote branch 16.0 not found in upstream origin |
+| [triple-discount](https://github.com/OCA/triple-discount) | `no_branch` | fatal: Remote branch 16.0 not found in upstream origin |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | `no_branch` | fatal: Remote branch 16.0 not found in upstream origin |
 | [vertical-community](https://github.com/OCA/vertical-community) | `no_module` | No directory with __manifest__.py at repo root |
 | [vertical-cooperative-supermarket](https://github.com/OCA/vertical-cooperative-supermarket) | `no_module` | No directory with __manifest__.py at repo root |

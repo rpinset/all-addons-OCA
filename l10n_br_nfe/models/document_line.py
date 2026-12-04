@@ -389,6 +389,10 @@ class NFeLine(spec_models.StackedModel):
         if not self.tax_classification_id:
             xsd_fields.remove("nfe40_IBSCBS")
 
+        for tag in self.document_id._nfe_note_forbidden_tax_groups():
+            if tag in xsd_fields:
+                xsd_fields.remove(tag)
+
     ##################################################
     # NF-e tag: ICMS
     # Grupo N01. ICMS Normal e ST
@@ -469,6 +473,14 @@ class NFeLine(spec_models.StackedModel):
     # Inverse Methods
     ##########################
 
+    def _nfe40_has_vFCP(self):
+        self.ensure_one()
+        return bool(
+            self.icmsfcp_percent
+            and self.ind_final == FINAL_CUSTOMER_NO
+            and self.cfop_destination != CFOP_DESTINATION_EXTERNAL
+        )
+
     def _export_fields_icms(self):
         icms = {
             # ICMS
@@ -510,11 +522,7 @@ class NFeLine(spec_models.StackedModel):
                     "vFCPSTRet": f"{self.icmsfcp_value_wh:.2f}",
                 }
             )
-        if (
-            self.icmsfcp_percent
-            and self.ind_final == FINAL_CUSTOMER_NO
-            and self.cfop_destination != CFOP_DESTINATION_EXTERNAL
-        ):
+        if self._nfe40_has_vFCP():
             icms.update(
                 {
                     # FUNDO DE COMBATE À POBREZA
