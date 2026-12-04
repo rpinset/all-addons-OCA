@@ -1,0 +1,4 @@
+id,name,model_id,group_id/id,operation,domain
+access_account_banking_mandate,Full access on account.banking.mandate to invoicing group,account.banking.mandate,account.group_account_invoice,crud,
+access_account_banking_mandate_read,Read access on account.banking.mandate,account.banking.mandate,base.group_user,r,
+access_account_banking_mandate_multicompany,Multi-company rule for account.banking.mandate,account.banking.mandate,,crd,"[('company_id', 'in', company_ids)]"

@@ -1,8 +1,8 @@
 # Skipped repos — branch `20.0`
 
-Generated 2026-12-03 00:20 UTC
+Generated 2026-12-04 22:19 UTC
 
-Total skipped: **209**
+Total skipped: **205**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
@@ -41,7 +41,7 @@ Count: **28**
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
-Count: **181**
+Count: **177**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -55,7 +55,6 @@ Count: **181**
 | [bank-payment](https://github.com/OCA/bank-payment) | [20.0](https://github.com/OCA/bank-payment/tree/20.0) | No directory with __manifest__.py at repo root |
 | [bank-statement-import](https://github.com/OCA/bank-statement-import) | [20.0](https://github.com/OCA/bank-statement-import/tree/20.0) | No directory with __manifest__.py at repo root |
 | [barcode-interface](https://github.com/OCA/barcode-interface) | [20.0](https://github.com/OCA/barcode-interface/tree/20.0) | No directory with __manifest__.py at repo root |
-| [brand](https://github.com/OCA/brand) | [20.0](https://github.com/OCA/brand/tree/20.0) | No directory with __manifest__.py at repo root |
 | [business-requirement](https://github.com/OCA/business-requirement) | [20.0](https://github.com/OCA/business-requirement/tree/20.0) | No directory with __manifest__.py at repo root |
 | [calendar](https://github.com/OCA/calendar) | [20.0](https://github.com/OCA/calendar/tree/20.0) | No directory with __manifest__.py at repo root |
 | [cim](https://github.com/OCA/cim) | [20.0](https://github.com/OCA/cim/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -99,7 +98,6 @@ Count: **181**
 | [geospatial](https://github.com/OCA/geospatial) | [20.0](https://github.com/OCA/geospatial/tree/20.0) | No directory with __manifest__.py at repo root |
 | [helpdesk](https://github.com/OCA/helpdesk) | [20.0](https://github.com/OCA/helpdesk/tree/20.0) | No directory with __manifest__.py at repo root |
 | [hr](https://github.com/OCA/hr) | [20.0](https://github.com/OCA/hr/tree/20.0) | No directory with __manifest__.py at repo root |
-| [hr-attendance](https://github.com/OCA/hr-attendance) | [20.0](https://github.com/OCA/hr-attendance/tree/20.0) | No directory with __manifest__.py at repo root |
 | [hr-expense](https://github.com/OCA/hr-expense) | [20.0](https://github.com/OCA/hr-expense/tree/20.0) | No directory with __manifest__.py at repo root |
 | [hr-holidays](https://github.com/OCA/hr-holidays) | [20.0](https://github.com/OCA/hr-holidays/tree/20.0) | No directory with __manifest__.py at repo root |
 | [infrastructure](https://github.com/OCA/infrastructure) | [20.0](https://github.com/OCA/infrastructure/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -163,7 +161,6 @@ Count: **181**
 | [program](https://github.com/OCA/program) | [20.0](https://github.com/OCA/program/tree/20.0) | No directory with __manifest__.py at repo root |
 | [project-agile](https://github.com/OCA/project-agile) | [20.0](https://github.com/OCA/project-agile/tree/20.0) | No directory with __manifest__.py at repo root |
 | [project-reporting](https://github.com/OCA/project-reporting) | [20.0](https://github.com/OCA/project-reporting/tree/20.0) | No directory with __manifest__.py at repo root |
-| [purchase-reporting](https://github.com/OCA/purchase-reporting) | [20.0](https://github.com/OCA/purchase-reporting/tree/20.0) | No directory with __manifest__.py at repo root |
 | [repair](https://github.com/OCA/repair) | [20.0](https://github.com/OCA/repair/tree/20.0) | No directory with __manifest__.py at repo root |
 | [resource](https://github.com/OCA/resource) | [20.0](https://github.com/OCA/resource/tree/20.0) | No directory with __manifest__.py at repo root |
 | [rest-api](https://github.com/OCA/rest-api) | [20.0](https://github.com/OCA/rest-api/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -178,7 +175,6 @@ Count: **181**
 | [sale-promotion](https://github.com/OCA/sale-promotion) | [20.0](https://github.com/OCA/sale-promotion/tree/20.0) | No directory with __manifest__.py at repo root |
 | [sale-stock-workflow](https://github.com/OCA/sale-stock-workflow) | [20.0](https://github.com/OCA/sale-stock-workflow/tree/20.0) | No directory with __manifest__.py at repo root |
 | [search-engine](https://github.com/OCA/search-engine) | [20.0](https://github.com/OCA/search-engine/tree/20.0) | No directory with __manifest__.py at repo root |
-| [server-auth](https://github.com/OCA/server-auth) | [20.0](https://github.com/OCA/server-auth/tree/20.0) | No directory with __manifest__.py at repo root |
 | [server-env](https://github.com/OCA/server-env) | [20.0](https://github.com/OCA/server-env/tree/20.0) | No directory with __manifest__.py at repo root |
 | [shift-planning](https://github.com/OCA/shift-planning) | [20.0](https://github.com/OCA/shift-planning/tree/20.0) | No directory with __manifest__.py at repo root |
 | [shopfloor-app](https://github.com/OCA/shopfloor-app) | [20.0](https://github.com/OCA/shopfloor-app/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -192,7 +188,6 @@ Count: **181**
 | [stock-logistics-orderpoint](https://github.com/OCA/stock-logistics-orderpoint) | [20.0](https://github.com/OCA/stock-logistics-orderpoint/tree/20.0) | No directory with __manifest__.py at repo root |
 | [stock-logistics-putaway](https://github.com/OCA/stock-logistics-putaway) | [20.0](https://github.com/OCA/stock-logistics-putaway/tree/20.0) | No directory with __manifest__.py at repo root |
 | [stock-logistics-release-channel](https://github.com/OCA/stock-logistics-release-channel) | [20.0](https://github.com/OCA/stock-logistics-release-channel/tree/20.0) | No directory with __manifest__.py at repo root |
-| [stock-logistics-reservation](https://github.com/OCA/stock-logistics-reservation) | [20.0](https://github.com/OCA/stock-logistics-reservation/tree/20.0) | No directory with __manifest__.py at repo root |
 | [stock-logistics-shopfloor](https://github.com/OCA/stock-logistics-shopfloor) | [20.0](https://github.com/OCA/stock-logistics-shopfloor/tree/20.0) | No directory with __manifest__.py at repo root |
 | [stock-logistics-tracking](https://github.com/OCA/stock-logistics-tracking) | [20.0](https://github.com/OCA/stock-logistics-tracking/tree/20.0) | No directory with __manifest__.py at repo root |
 | [stock-logistics-transport](https://github.com/OCA/stock-logistics-transport) | [20.0](https://github.com/OCA/stock-logistics-transport/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -200,6 +195,7 @@ Count: **181**
 | [survey](https://github.com/OCA/survey) | [20.0](https://github.com/OCA/survey/tree/20.0) | No directory with __manifest__.py at repo root |
 | [sustainability](https://github.com/OCA/sustainability) | [20.0](https://github.com/OCA/sustainability/tree/20.0) | No directory with __manifest__.py at repo root |
 | [tier-validation](https://github.com/OCA/tier-validation) | [20.0](https://github.com/OCA/tier-validation/tree/20.0) | No directory with __manifest__.py at repo root |
+| [triple-discount](https://github.com/OCA/triple-discount) | [20.0](https://github.com/OCA/triple-discount/tree/20.0) | No directory with __manifest__.py at repo root |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | [20.0](https://github.com/OCA/version-control-platform/tree/20.0) | No directory with __manifest__.py at repo root |
 | [vertical-abbey](https://github.com/OCA/vertical-abbey) | [20.0](https://github.com/OCA/vertical-abbey/tree/20.0) | No directory with __manifest__.py at repo root |
 | [vertical-agriculture](https://github.com/OCA/vertical-agriculture) | [20.0](https://github.com/OCA/vertical-agriculture/tree/20.0) | No directory with __manifest__.py at repo root |

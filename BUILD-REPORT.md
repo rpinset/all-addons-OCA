@@ -1,6 +1,6 @@
 # Build report — `20.0`
 
-Generated 2026-12-03 00:20 UTC
+Generated 2026-12-04 22:19 UTC
 
 ## Skipped repos
 
@@ -20,7 +20,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [bank-payment](https://github.com/OCA/bank-payment) | `no_module` | No directory with __manifest__.py at repo root |
 | [bank-statement-import](https://github.com/OCA/bank-statement-import) | `no_module` | No directory with __manifest__.py at repo root |
 | [barcode-interface](https://github.com/OCA/barcode-interface) | `no_module` | No directory with __manifest__.py at repo root |
-| [brand](https://github.com/OCA/brand) | `no_module` | No directory with __manifest__.py at repo root |
 | [business-requirement](https://github.com/OCA/business-requirement) | `no_module` | No directory with __manifest__.py at repo root |
 | [calendar](https://github.com/OCA/calendar) | `no_module` | No directory with __manifest__.py at repo root |
 | [cim](https://github.com/OCA/cim) | `no_module` | No directory with __manifest__.py at repo root |
@@ -65,7 +64,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [geospatial](https://github.com/OCA/geospatial) | `no_module` | No directory with __manifest__.py at repo root |
 | [helpdesk](https://github.com/OCA/helpdesk) | `no_module` | No directory with __manifest__.py at repo root |
 | [hr](https://github.com/OCA/hr) | `no_module` | No directory with __manifest__.py at repo root |
-| [hr-attendance](https://github.com/OCA/hr-attendance) | `no_module` | No directory with __manifest__.py at repo root |
 | [hr-expense](https://github.com/OCA/hr-expense) | `no_module` | No directory with __manifest__.py at repo root |
 | [hr-holidays](https://github.com/OCA/hr-holidays) | `no_module` | No directory with __manifest__.py at repo root |
 | [infrastructure](https://github.com/OCA/infrastructure) | `no_module` | No directory with __manifest__.py at repo root |
@@ -149,7 +147,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [program](https://github.com/OCA/program) | `no_module` | No directory with __manifest__.py at repo root |
 | [project-agile](https://github.com/OCA/project-agile) | `no_module` | No directory with __manifest__.py at repo root |
 | [project-reporting](https://github.com/OCA/project-reporting) | `no_module` | No directory with __manifest__.py at repo root |
-| [purchase-reporting](https://github.com/OCA/purchase-reporting) | `no_module` | No directory with __manifest__.py at repo root |
 | [py3o.template](https://github.com/OCA/py3o.template) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [pylint-odoo](https://github.com/OCA/pylint-odoo) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [pytest-odoo](https://github.com/OCA/pytest-odoo) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
@@ -169,7 +166,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [sale-promotion](https://github.com/OCA/sale-promotion) | `no_module` | No directory with __manifest__.py at repo root |
 | [sale-stock-workflow](https://github.com/OCA/sale-stock-workflow) | `no_module` | No directory with __manifest__.py at repo root |
 | [search-engine](https://github.com/OCA/search-engine) | `no_module` | No directory with __manifest__.py at repo root |
-| [server-auth](https://github.com/OCA/server-auth) | `no_module` | No directory with __manifest__.py at repo root |
 | [server-env](https://github.com/OCA/server-env) | `no_module` | No directory with __manifest__.py at repo root |
 | [shift-planning](https://github.com/OCA/shift-planning) | `no_module` | No directory with __manifest__.py at repo root |
 | [shopfloor-app](https://github.com/OCA/shopfloor-app) | `no_module` | No directory with __manifest__.py at repo root |
@@ -183,7 +179,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [stock-logistics-orderpoint](https://github.com/OCA/stock-logistics-orderpoint) | `no_module` | No directory with __manifest__.py at repo root |
 | [stock-logistics-putaway](https://github.com/OCA/stock-logistics-putaway) | `no_module` | No directory with __manifest__.py at repo root |
 | [stock-logistics-release-channel](https://github.com/OCA/stock-logistics-release-channel) | `no_module` | No directory with __manifest__.py at repo root |
-| [stock-logistics-reservation](https://github.com/OCA/stock-logistics-reservation) | `no_module` | No directory with __manifest__.py at repo root |
 | [stock-logistics-shopfloor](https://github.com/OCA/stock-logistics-shopfloor) | `no_module` | No directory with __manifest__.py at repo root |
 | [stock-logistics-tracking](https://github.com/OCA/stock-logistics-tracking) | `no_module` | No directory with __manifest__.py at repo root |
 | [stock-logistics-transport](https://github.com/OCA/stock-logistics-transport) | `no_module` | No directory with __manifest__.py at repo root |
@@ -191,6 +186,7 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [survey](https://github.com/OCA/survey) | `no_module` | No directory with __manifest__.py at repo root |
 | [sustainability](https://github.com/OCA/sustainability) | `no_module` | No directory with __manifest__.py at repo root |
 | [tier-validation](https://github.com/OCA/tier-validation) | `no_module` | No directory with __manifest__.py at repo root |
+| [triple-discount](https://github.com/OCA/triple-discount) | `no_module` | No directory with __manifest__.py at repo root |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | `no_module` | No directory with __manifest__.py at repo root |
 | [vertical-abbey](https://github.com/OCA/vertical-abbey) | `no_module` | No directory with __manifest__.py at repo root |
 | [vertical-agriculture](https://github.com/OCA/vertical-agriculture) | `no_module` | No directory with __manifest__.py at repo root |
