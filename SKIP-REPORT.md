@@ -1,12 +1,12 @@
 # Skipped repos — branch `13.0`
 
-Generated 2026-12-03 00:12 UTC
+Generated 2026-12-04 22:13 UTC
 
-Total skipped: **152**
+Total skipped: **153**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **90**
+Count: **91**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -93,6 +93,7 @@ Count: **90**
 | [stock-weighing](https://github.com/OCA/stock-weighing) | [13.0](https://github.com/OCA/stock-weighing/tree/13.0) | fatal: Remote branch 13.0 not found in upstream origin |
 | [sustainability](https://github.com/OCA/sustainability) | [13.0](https://github.com/OCA/sustainability/tree/13.0) | fatal: Remote branch 13.0 not found in upstream origin |
 | [tier-validation](https://github.com/OCA/tier-validation) | [13.0](https://github.com/OCA/tier-validation/tree/13.0) | fatal: Remote branch 13.0 not found in upstream origin |
+| [triple-discount](https://github.com/OCA/triple-discount) | [13.0](https://github.com/OCA/triple-discount/tree/13.0) | fatal: Remote branch 13.0 not found in upstream origin |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | [13.0](https://github.com/OCA/version-control-platform/tree/13.0) | fatal: Remote branch 13.0 not found in upstream origin |
 | [vertical-cooperative-supermarket](https://github.com/OCA/vertical-cooperative-supermarket) | [13.0](https://github.com/OCA/vertical-cooperative-supermarket/tree/13.0) | fatal: Remote branch 13.0 not found in upstream origin |
 | [vertical-medical](https://github.com/OCA/vertical-medical) | [13.0](https://github.com/OCA/vertical-medical/tree/13.0) | fatal: Remote branch 13.0 not found in upstream origin |
