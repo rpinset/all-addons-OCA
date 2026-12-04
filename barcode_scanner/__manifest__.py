@@ -1,6 +1,6 @@
 {
     "name": "Barcode Scanner",
-    "version": "18.0.1.1.0",
+    "version": "18.0.1.2.0",
     "category": "Hidden",
     "summary": "Base scanning framework: client action, registries, scanner "
     "input and hooks",
@@ -18,7 +18,9 @@
     "assets": {
         "web.assets_backend": [
             "barcode_scanner/static/src/scss/barcode_scanner.scss",
+            "barcode_scanner/static/src/scss/debug_widget.scss",
             "barcode_scanner/static/src/xml/barcode_scanner_templates.xml",
+            "barcode_scanner/static/src/xml/debug_widget.xml",
             "barcode_scanner/static/src/js/registries.esm.js",
             "barcode_scanner/static/src/js/barcode_parser.esm.js",
             "barcode_scanner/static/src/js/utils/scan_match.esm.js",
@@ -27,6 +29,7 @@
             "barcode_scanner/static/src/js/router.esm.js",
             "barcode_scanner/static/src/js/store.esm.js",
             "barcode_scanner/static/src/js/app.esm.js",
+            "barcode_scanner/static/src/js/debug_widget.esm.js",
             "barcode_scanner/static/src/js/services/feedback_service.esm.js",
             "barcode_scanner/static/src/js/hooks/use_barcode.esm.js",
             "barcode_scanner/static/src/js/hooks/use_barcode_handler.esm.js",

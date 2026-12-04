@@ -66,9 +66,21 @@ msgstr "Avatar"
 
 #. module: barcode_scanner
 #. odoo-javascript
+#: code:addons/barcode_scanner/static/src/xml/debug_widget.xml:0
+msgid "Barcode"
+msgstr ""
+
+#. module: barcode_scanner
+#. odoo-javascript
 #: code:addons/barcode_scanner/static/src/js/hooks/use_barcode_dispatcher.esm.js:0
 msgid "Barcode not recognized"
 msgstr "Código de barras no reconocido"
+
+#. module: barcode_scanner
+#. odoo-javascript
+#: code:addons/barcode_scanner/static/src/xml/debug_widget.xml:0
+msgid "Debug"
+msgstr ""
 
 #. module: barcode_scanner
 #. odoo-javascript
@@ -93,6 +105,12 @@ msgstr "Buenos días"
 #: code:addons/barcode_scanner/static/src/xml/barcode_scanner_templates.xml:0
 msgid "Ready for today's distribution schedule."
 msgstr "Listo para la planificación de distribución de hoy."
+
+#. module: barcode_scanner
+#. odoo-javascript
+#: code:addons/barcode_scanner/static/src/xml/debug_widget.xml:0
+msgid "Scan"
+msgstr ""
 
 #. module: barcode_scanner
 #: model:ir.actions.client,name:barcode_scanner.action_barcode_scanner

@@ -67,3 +67,8 @@ import {useBarcodeHandler} from "@barcode_scanner/js/hooks/use_barcode_handler.e
 
 useBarcodeHandler({onScan: (barcode, parsed) => this.onScan(barcode, parsed)});
 ```
+
+To test without a scanner, open the app in debug mode (``?debug=1``). While a
+screen reads scans, a bug button appears in the corner: click it, type a
+barcode and press *Enter* or *Scan*. The barcode goes through the same parsers
+and scan handlers as a real scan, with ``source: "debug"``.

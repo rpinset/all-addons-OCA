@@ -276,10 +276,9 @@ class FiscalDocumentLineMixin(models.AbstractModel):
 
             # Valor financeiro
             if (
-                record.fiscal_operation_line_id
-                and record.fiscal_operation_line_id.add_to_amount
-                and (not record.cfop_id or record.cfop_id.finance_move)
-            ):
+                not record.fiscal_operation_line_id
+                or record.fiscal_operation_line_id.add_to_amount
+            ) and (not record.cfop_id or record.cfop_id.finance_move):
                 record.financial_total = record.amount_taxed
                 record.financial_total_gross = (
                     record.financial_total + record.discount_value
@@ -325,6 +324,8 @@ class FiscalDocumentLineMixin(models.AbstractModel):
                         company=line._get_company(),
                         partner=line.partner_id,
                         product=line.product_id,
+                        ind_final=line.ind_final,
+                        reference_date=line._get_fiscal_reference_date(),
                     )
                 )
 
@@ -380,6 +381,7 @@ class FiscalDocumentLineMixin(models.AbstractModel):
                     service_type=line.service_type_id,
                     ind_final=line.ind_final,
                     tax_classification=tax_classification,
+                    reference_date=line._get_fiscal_reference_date(),
                 )
                 line.cfop_id = mapping_result["cfop"]
                 line.ipi_guideline_id = mapping_result["ipi_guideline"]
@@ -548,6 +550,7 @@ class FiscalDocumentLineMixin(models.AbstractModel):
                     icms_cst_id=line.icms_cst_id,
                     ind_final=line.ind_final,
                     icms_relief_id=line.icms_relief_id,
+                    reference_date=line._get_fiscal_reference_date(),
                 )
                 to_update.update(line._prepare_tax_fields(compute_result))
             else:
@@ -638,6 +641,9 @@ class FiscalDocumentLineMixin(models.AbstractModel):
     def _get_document(self):
         self.ensure_one()
         return self.document_id
+
+    def _get_fiscal_reference_date(self):
+        return getattr(self._get_document(), "document_date", False)
 
     def _get_fiscal_partner(self):
         """

@@ -63,8 +63,20 @@ msgstr ""
 
 #. module: barcode_scanner
 #. odoo-javascript
+#: code:addons/barcode_scanner/static/src/xml/debug_widget.xml:0
+msgid "Barcode"
+msgstr ""
+
+#. module: barcode_scanner
+#. odoo-javascript
 #: code:addons/barcode_scanner/static/src/js/hooks/use_barcode_dispatcher.esm.js:0
 msgid "Barcode not recognized"
+msgstr ""
+
+#. module: barcode_scanner
+#. odoo-javascript
+#: code:addons/barcode_scanner/static/src/xml/debug_widget.xml:0
+msgid "Debug"
 msgstr ""
 
 #. module: barcode_scanner
@@ -89,6 +101,12 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/barcode_scanner/static/src/xml/barcode_scanner_templates.xml:0
 msgid "Ready for today's distribution schedule."
+msgstr ""
+
+#. module: barcode_scanner
+#. odoo-javascript
+#: code:addons/barcode_scanner/static/src/xml/debug_widget.xml:0
+msgid "Scan"
 msgstr ""
 
 #. module: barcode_scanner

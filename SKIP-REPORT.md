@@ -1,12 +1,12 @@
 # Skipped repos — branch `18.0`
 
-Generated 2026-12-03 00:19 UTC
+Generated 2026-12-04 22:21 UTC
 
 Total skipped: **109**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **32**
+Count: **33**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -42,10 +42,11 @@ Count: **32**
 | [sale-stock-workflow](https://github.com/OCA/sale-stock-workflow) | [18.0](https://github.com/OCA/sale-stock-workflow/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |
 | [stock-logistics-inventory](https://github.com/OCA/stock-logistics-inventory) | [18.0](https://github.com/OCA/stock-logistics-inventory/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |
 | [tier-validation](https://github.com/OCA/tier-validation) | [18.0](https://github.com/OCA/tier-validation/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |
+| [triple-discount](https://github.com/OCA/triple-discount) | [18.0](https://github.com/OCA/triple-discount/tree/18.0) | fatal: Remote branch 18.0 not found in upstream origin |
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
-Count: **77**
+Count: **76**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -110,7 +111,6 @@ Count: **77**
 | [shoppingfeed](https://github.com/OCA/shoppingfeed) | [18.0](https://github.com/OCA/shoppingfeed/tree/18.0) | No directory with __manifest__.py at repo root |
 | [vertical-agriculture](https://github.com/OCA/vertical-agriculture) | [18.0](https://github.com/OCA/vertical-agriculture/tree/18.0) | No directory with __manifest__.py at repo root |
 | [vertical-community](https://github.com/OCA/vertical-community) | [18.0](https://github.com/OCA/vertical-community/tree/18.0) | No directory with __manifest__.py at repo root |
-| [vertical-construction](https://github.com/OCA/vertical-construction) | [18.0](https://github.com/OCA/vertical-construction/tree/18.0) | No directory with __manifest__.py at repo root |
 | [vertical-cooperative-supermarket](https://github.com/OCA/vertical-cooperative-supermarket) | [18.0](https://github.com/OCA/vertical-cooperative-supermarket/tree/18.0) | No directory with __manifest__.py at repo root |
 | [vertical-edition](https://github.com/OCA/vertical-edition) | [18.0](https://github.com/OCA/vertical-edition/tree/18.0) | No directory with __manifest__.py at repo root |
 | [vertical-education](https://github.com/OCA/vertical-education) | [18.0](https://github.com/OCA/vertical-education/tree/18.0) | No directory with __manifest__.py at repo root |
