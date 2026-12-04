@@ -1,12 +1,12 @@
 # Skipped repos — branch `17.0`
 
-Generated 2026-12-03 00:16 UTC
+Generated 2026-12-04 22:16 UTC
 
-Total skipped: **139**
+Total skipped: **140**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **43**
+Count: **44**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -52,6 +52,7 @@ Count: **43**
 | [stock-logistics-reservation](https://github.com/OCA/stock-logistics-reservation) | [17.0](https://github.com/OCA/stock-logistics-reservation/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [stock-logistics-shopfloor](https://github.com/OCA/stock-logistics-shopfloor) | [17.0](https://github.com/OCA/stock-logistics-shopfloor/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [tier-validation](https://github.com/OCA/tier-validation) | [17.0](https://github.com/OCA/tier-validation/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
+| [triple-discount](https://github.com/OCA/triple-discount) | [17.0](https://github.com/OCA/triple-discount/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | [17.0](https://github.com/OCA/version-control-platform/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
