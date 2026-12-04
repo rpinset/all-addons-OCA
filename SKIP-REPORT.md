@@ -1,12 +1,12 @@
 # Skipped repos — branch `14.0`
 
-Generated 2026-12-03 00:13 UTC
+Generated 2026-12-04 22:13 UTC
 
-Total skipped: **129**
+Total skipped: **130**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **71**
+Count: **72**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -79,6 +79,7 @@ Count: **71**
 | [stock-weighing](https://github.com/OCA/stock-weighing) | [14.0](https://github.com/OCA/stock-weighing/tree/14.0) | fatal: Remote branch 14.0 not found in upstream origin |
 | [sustainability](https://github.com/OCA/sustainability) | [14.0](https://github.com/OCA/sustainability/tree/14.0) | fatal: Remote branch 14.0 not found in upstream origin |
 | [tier-validation](https://github.com/OCA/tier-validation) | [14.0](https://github.com/OCA/tier-validation/tree/14.0) | fatal: Remote branch 14.0 not found in upstream origin |
+| [triple-discount](https://github.com/OCA/triple-discount) | [14.0](https://github.com/OCA/triple-discount/tree/14.0) | fatal: Remote branch 14.0 not found in upstream origin |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | [14.0](https://github.com/OCA/version-control-platform/tree/14.0) | fatal: Remote branch 14.0 not found in upstream origin |
 | [web-app-shell](https://github.com/OCA/web-app-shell) | [14.0](https://github.com/OCA/web-app-shell/tree/14.0) | fatal: Remote branch 14.0 not found in upstream origin |
 
