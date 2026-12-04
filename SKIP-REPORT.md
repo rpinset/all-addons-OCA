@@ -1,12 +1,12 @@
 # Skipped repos — branch `15.0`
 
-Generated 2026-12-03 00:15 UTC
+Generated 2026-12-04 22:16 UTC
 
-Total skipped: **152**
+Total skipped: **153**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **73**
+Count: **74**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -79,6 +79,7 @@ Count: **73**
 | [stock-logistics-shopfloor](https://github.com/OCA/stock-logistics-shopfloor) | [15.0](https://github.com/OCA/stock-logistics-shopfloor/tree/15.0) | fatal: Remote branch 15.0 not found in upstream origin |
 | [sustainability](https://github.com/OCA/sustainability) | [15.0](https://github.com/OCA/sustainability/tree/15.0) | fatal: Remote branch 15.0 not found in upstream origin |
 | [tier-validation](https://github.com/OCA/tier-validation) | [15.0](https://github.com/OCA/tier-validation/tree/15.0) | fatal: Remote branch 15.0 not found in upstream origin |
+| [triple-discount](https://github.com/OCA/triple-discount) | [15.0](https://github.com/OCA/triple-discount/tree/15.0) | fatal: Remote branch 15.0 not found in upstream origin |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | [15.0](https://github.com/OCA/version-control-platform/tree/15.0) | fatal: Remote branch 15.0 not found in upstream origin |
 | [vertical-cooperative-supermarket](https://github.com/OCA/vertical-cooperative-supermarket) | [15.0](https://github.com/OCA/vertical-cooperative-supermarket/tree/15.0) | fatal: Remote branch 15.0 not found in upstream origin |
 | [wallet](https://github.com/OCA/wallet) | [15.0](https://github.com/OCA/wallet/tree/15.0) | fatal: Remote branch 15.0 not found in upstream origin |

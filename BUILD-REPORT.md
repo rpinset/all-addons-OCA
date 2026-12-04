@@ -1,6 +1,6 @@
 # Build report — `15.0`
 
-Generated 2026-12-03 00:15 UTC
+Generated 2026-12-04 22:16 UTC
 
 ## Skipped repos
 
@@ -141,6 +141,7 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [stock-logistics-tracking](https://github.com/OCA/stock-logistics-tracking) | `no_module` | No directory with __manifest__.py at repo root |
 | [sustainability](https://github.com/OCA/sustainability) | `no_branch` | fatal: Remote branch 15.0 not found in upstream origin |
 | [tier-validation](https://github.com/OCA/tier-validation) | `no_branch` | fatal: Remote branch 15.0 not found in upstream origin |
+| [triple-discount](https://github.com/OCA/triple-discount) | `no_branch` | fatal: Remote branch 15.0 not found in upstream origin |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | `no_branch` | fatal: Remote branch 15.0 not found in upstream origin |
 | [vertical-abbey](https://github.com/OCA/vertical-abbey) | `no_module` | No directory with __manifest__.py at repo root |
 | [vertical-agriculture](https://github.com/OCA/vertical-agriculture) | `no_module` | No directory with __manifest__.py at repo root |
