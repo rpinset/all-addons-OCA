@@ -1,5 +1,4 @@
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
-from contextlib import closing
 from unittest.mock import patch
 
 from odoo.tests.common import TransactionCase
@@ -39,17 +38,17 @@ class TestRunJobController(TransactionCase):
         function.on_fail_method = "_test_on_fail"
         job = self.env["queue.job"].with_delay()._test_job(failure_rate=1)
         with (
-            self.assertRaises(JobError),
             patch(
                 "odoo.addons.queue_job.models.queue_job.QueueJob._test_on_fail"
             ) as mocked_hook,
             patch("odoo.addons.queue_job.job.Job.in_temporary_env") as mocked_temp_env,
+            self.assertRaises(JobError),
             mute_logger("odoo.addons.queue_job.controllers.main"),
         ):
             mocked_temp_env.return_value.__enter__.return_value = self.env
             RunJobController._runjob(self.env, job)
-            self.assertEqual(job.state, "failed")
-            self.assertEqual(mocked_hook.call_count, 1)
+        self.assertEqual(job.state, "failed")
+        self.assertEqual(mocked_hook.call_count, 1)
 
     @mute_logger("odoo.addons.queue_job.controllers.main")
     def test_runjob_on_fail_no_deadlock(self):
@@ -74,7 +73,7 @@ class TestRunJobController(TransactionCase):
         # The hook writes on the same partner from another cursor. Its changes
         # are rolled back on close, and the lock timeout avoids waiting forever.
         def on_fail(**kwargs):
-            with closing(self.registry.cursor()) as other_cr:
+            with self.registry.cursor() as other_cr:
                 other_cr.execute("SET LOCAL lock_timeout = '2s'")
                 other_cr.execute(
                     "UPDATE res_partner SET name = 'Written by hook' WHERE id = %s",
@@ -100,8 +99,8 @@ class TestRunJobController(TransactionCase):
     def test_runjob_on_fail_not_configured(self):
         job = self.env["queue.job"].with_delay()._test_job(failure_rate=1)
         with (
-            self.assertRaises(JobError),
             patch("odoo.addons.queue_job.job.Job.in_temporary_env") as mocked_temp_env,
+            self.assertRaises(JobError),
             mute_logger("odoo.addons.queue_job.controllers.main"),
         ):
             mocked_temp_env.return_value.__enter__.return_value = self.env

@@ -1,12 +1,12 @@
 # Skipped repos — branch `19.0`
 
-Generated 2026-12-03 00:20 UTC
+Generated 2026-12-04 22:20 UTC
 
-Total skipped: **135**
+Total skipped: **136**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **32**
+Count: **33**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -42,6 +42,7 @@ Count: **32**
 | [sale-automatic-workflow](https://github.com/OCA/sale-automatic-workflow) | [19.0](https://github.com/OCA/sale-automatic-workflow/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [sale-stock-workflow](https://github.com/OCA/sale-stock-workflow) | [19.0](https://github.com/OCA/sale-stock-workflow/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [stock-logistics-inventory](https://github.com/OCA/stock-logistics-inventory) | [19.0](https://github.com/OCA/stock-logistics-inventory/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
+| [triple-discount](https://github.com/OCA/triple-discount) | [19.0](https://github.com/OCA/triple-discount/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
