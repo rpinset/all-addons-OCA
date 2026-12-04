@@ -1,12 +1,12 @@
 # Skipped repos — branch `12.0`
 
-Generated 2026-12-03 00:12 UTC
+Generated 2026-12-04 22:13 UTC
 
-Total skipped: **153**
+Total skipped: **154**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **92**
+Count: **93**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -97,6 +97,7 @@ Count: **92**
 | [stock-weighing](https://github.com/OCA/stock-weighing) | [12.0](https://github.com/OCA/stock-weighing/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
 | [sustainability](https://github.com/OCA/sustainability) | [12.0](https://github.com/OCA/sustainability/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
 | [tier-validation](https://github.com/OCA/tier-validation) | [12.0](https://github.com/OCA/tier-validation/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
+| [triple-discount](https://github.com/OCA/triple-discount) | [12.0](https://github.com/OCA/triple-discount/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | [12.0](https://github.com/OCA/version-control-platform/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
 | [vertical-medical](https://github.com/OCA/vertical-medical) | [12.0](https://github.com/OCA/vertical-medical/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
 | [vertical-realestate](https://github.com/OCA/vertical-realestate) | [12.0](https://github.com/OCA/vertical-realestate/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
