@@ -1643,6 +1643,11 @@ msgid "Error on validating event: %(code)s - %(msg)s"
 msgstr ""
 
 #. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_document_form_inherit
+msgid "Espécie"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_veicprod__nfe40_espVeic
 msgid "Espécie de veículo"
 msgstr ""
@@ -2098,6 +2103,11 @@ msgid "ICMS60"
 msgstr "ICMS60"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_fiscal_document_line__nfe40_choice_icms__nfe40_icms61
+msgid "ICMS61"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_fiscal_document_line__nfe40_choice_icms__nfe40_icms70
 #, fuzzy
 msgid "ICMS70"
@@ -2112,6 +2122,11 @@ msgstr "ICMS90"
 #. module: l10n_br_nfe
 #: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_fiscal_document_line__nfe40_choice_icms__nfe40_icmspart
 msgid "ICMSPart"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_fiscal_document_line__nfe40_choice_icms__nfe40_icmsprevistopagtoantecip
+msgid "ICMSPrevistoPagtoAntecip"
 msgstr ""
 
 #. module: l10n_br_nfe
@@ -2523,6 +2538,16 @@ msgid "Informações da Nota Fiscal eletrônica"
 msgstr ""
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_gPgtoVinc
+msgid "Informações da Vinculação"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_gPgtoVinc
+msgid "Informações da Vinculação com a Transação de Pagamento"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_compra
 msgid "Informações de compras"
 msgstr ""
@@ -2535,11 +2560,6 @@ msgstr ""
 #. module: l10n_br_nfe
 #: model:ir.model,name:l10n_br_nfe.model_nfe_40_compra
 msgid "Informações de compras (Nota de Empenho, Pedido e Contrato)"
-msgstr ""
-
-#. module: l10n_br_nfe
-#: model:ir.model,name:l10n_br_nfe.model_l10n_br_fiscal_document
-msgid "Informações de exportação"
 msgstr ""
 
 #. module: l10n_br_nfe
@@ -2752,6 +2772,11 @@ msgstr "Manifestação"
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_md_event__event_type
 msgid "Manifestation Type"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_document_form_inherit
+msgid "Marca"
 msgstr ""
 
 #. module: l10n_br_nfe
@@ -3254,6 +3279,11 @@ msgid "Number of decimal places used to print the unit prices."
 msgstr ""
 
 #. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_document_form_inherit
+msgid "Numeração"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_vol__nfe40_nVol
 msgid "Numeração dos volumes transportados"
 msgstr ""
@@ -3677,6 +3707,16 @@ msgid "Person Authorized to Download the NF-e XML"
 msgstr ""
 
 #. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_document_form_inherit
+msgid "Peso Bruto (kg)"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_document_form_inherit
+msgid "Peso Líquido (kg)"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_veicprod__nfe40_pesoB
 msgid "Peso bruto"
 msgstr ""
@@ -3877,6 +3917,7 @@ msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_exportind__nfe40_qExport
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_document_form_inherit
 msgid "Quantidade"
 msgstr ""
 
@@ -4201,6 +4242,11 @@ msgid "Série do Documento Fiscal"
 msgstr ""
 
 #. module: l10n_br_nfe
+#: model:ir.model,name:l10n_br_nfe.model_l10n_br_fiscal_document
+msgid "TCTribTotalPercent"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model_terms:ir.ui.view,arch_db:l10n_br_nfe.report_danfe_nfce
 msgid "TROCO"
 msgstr ""
@@ -4365,6 +4411,26 @@ msgstr ""
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_choice_prod
 msgid "Tipo de Produto"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_company__nfe40_tpRegimeIBSCBS
+msgid "Tipo de Regime de Apuração do IBS"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_res_company__nfe40_tpRegimeIBSCBS
+msgid ""
+"Tipo de Regime de Apuração do IBS e da CBS:\n"
+"1 - Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime "
+"regular do IBS e da CBS;\n"
+"2 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT='1-"
+"Simples Nacional' sem regime regular do IBS e da CBS;\n"
+"3 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT='2-"
+"Simples Nacional, excesso sublimite de receita bruta' sem regime regular do "
+"IBS e da CBS;\n"
+"4 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples "
+"Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS."
 msgstr ""
 
 #. module: l10n_br_nfe
@@ -4747,6 +4813,11 @@ msgstr ""
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vST
 msgid "Valor Total do ICMS ST"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vICMSDeson
+msgid "Valor Total do ICMS desonerado"
 msgstr ""
 
 #. module: l10n_br_nfe
@@ -5175,6 +5246,11 @@ msgstr ""
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_infprodemb__nfe40_qVolEmb
 msgid "Volume do produto na embalagem"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_document_form_inherit
+msgid "Volumes"
 msgstr ""
 
 #. module: l10n_br_nfe

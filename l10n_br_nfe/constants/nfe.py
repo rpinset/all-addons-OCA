@@ -92,7 +92,7 @@ FISCAL_PAYMENT_MODE = [
     ("11", "11 - Vale Refeição"),
     ("12", "12 - Vale Presente"),
     ("13", "13 - Vale Combustível"),
-    ("14", "14 - Duplicata Mercanti"),
+    ("14", "14 - Duplicata Mercantil"),
     ("15", "15 - Boleto Bancário"),
     ("16", "16 - Depósito Bancário"),
     ("17", "17 - Pagamento Instantâneo (PIX)"),
@@ -160,3 +160,6 @@ NFE_DEBIT_NOTE_ADVANCE_PAYMENT_TAX_GROUPS_2026 = (
     "nfe40_COFINS",
     "nfe40_COFINSST",
 )
+
+# cStat 128: event batch processed (the per event answers follow)
+LOTE_EVENTO_PROCESSADO = "128"
