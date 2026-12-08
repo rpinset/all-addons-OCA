@@ -10,7 +10,7 @@
     "maintainers": ["renatonlima", "rvalyi"],
     "website": "https://github.com/OCA/l10n-brazil",
     "development_status": "Production/Stable",
-    "version": "18.0.12.5.1",
+    "version": "18.0.12.7.0",
     "depends": [
         "product",
         "uom_alias",
@@ -34,6 +34,7 @@
         "data/l10n_br_fiscal.cst.csv",
         "data/l10n_br_fiscal.tax.csv",
         "data/l10n_br_fiscal_tax_withholding_data.xml",
+        "data/l10n_br_fiscal_tax_revenue_code.xml",
         "data/l10n_br_fiscal.tax.pis.cofins.csv",
         "data/l10n_br_fiscal_server_action.xml",
         "data/ir_cron.xml",

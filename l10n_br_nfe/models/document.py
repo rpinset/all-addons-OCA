@@ -79,6 +79,7 @@ from ..constants.nfe import (
     NFE_DEBIT_NOTE_TAX_CLASSIFICATION,
     NFE_DEBIT_NOTE_TYPES_WITH_TAXES,
     NFE_ENVIRONMENTS,
+    NFE_IBSCBS_GROUP_DEFAULT,
     NFE_PAYMENT_INDICATOR_CASH,
     NFE_PAYMENT_TYPE_NO_PAYMENT,
     NFE_TAX_GROUP_DOMAINS,
@@ -95,6 +96,14 @@ SITUACAO_EDOC_A_ENVIAR = DOCUMENT_STATE_OPEN
 
 PRODUCT_CODE_FISCAL_DOCUMENT_TYPES = ["55", "01"]
 NFE_XML_NAMESPACE = {"nfe": "http://www.portalfiscal.inf.br/nfe"}
+
+# MOC 7.0, Anexo I, rules 2B08-20 (204) and 2B08-10 (539)
+NFE_DUPLICATE_KEY = "204"
+NFE_DUPLICATE_DIFFERENT_KEY = "539"
+NFE_DUPLICATE_CODES = (NFE_DUPLICATE_KEY, NFE_DUPLICATE_DIFFERENT_KEY)
+# Access key informed in the 539 xMotivo, e.g. "[chNFe:3519...][nRec:...]".
+# Letters are accepted because of the alphanumeric CNPJ.
+NFE_XMOTIVO_KEY_RE = re.compile(r"chNFe\s*:?\s*([0-9A-Za-z]{44})")
 
 _logger = logging.getLogger(__name__)
 
@@ -632,7 +641,18 @@ class NFe(spec_models.StackedModel):
             record.nfe40_vICMSUFDest = sum(lines.mapped("icms_destination_value"))
             record.nfe40_vICMSUFRemet = sum(lines.mapped("icms_origin_value"))
 
-    # <vFCP>0.00</vFCP> TODO
+    nfe40_vFCP = fields.Monetary(compute="_compute_nfe40_vFCP")
+
+    @api.depends(
+        "fiscal_line_ids.icmsfcp_percent",
+        "fiscal_line_ids.icmsfcp_value",
+        "fiscal_line_ids.ind_final",
+        "fiscal_line_ids.cfop_destination",
+    )
+    def _compute_nfe40_vFCP(self):
+        for record in self:
+            lines = record.fiscal_line_ids.filtered(lambda line: line._nfe40_has_vFCP())
+            record.nfe40_vFCP = sum(lines.mapped("icmsfcp_value"))
 
     nfe40_vBCST = fields.Monetary(related="amount_icmsst_base")
 
@@ -768,6 +788,8 @@ class NFe(spec_models.StackedModel):
         "fiscal_line_ids.cbs_base",
         "fiscal_line_ids.ibs_value",
         "fiscal_line_ids.cbs_value",
+        "fiscal_line_ids.ibs_cst_id",
+        "fiscal_line_ids.tax_classification_id",
     )
     def _compute_nfe40_IBSCBSTot_fields(self):
         """Compute IBSCBSTot fields from document lines"""
@@ -790,13 +812,17 @@ class NFe(spec_models.StackedModel):
                 record.nfe40_vCredPresCondSusCBS = 0.0
                 continue
 
-            # Calculate totals from lines
-            total_ibs_base = sum(record.fiscal_line_ids.mapped("ibs_base")) or sum(
-                record.fiscal_line_ids.mapped("cbs_base")
+            # Calculate totals from the lines that inform gIBSCBS: credit
+            # transfers and adjustments have their own groups
+            lines = record.fiscal_line_ids.filtered(
+                lambda line: line._nfe_ibscbs_group() == NFE_IBSCBS_GROUP_DEFAULT
+            )
+            total_ibs_base = sum(lines.mapped("ibs_base")) or sum(
+                lines.mapped("cbs_base")
             )
 
-            total_ibs_value = sum(record.fiscal_line_ids.mapped("ibs_value"))
-            total_cbs_value = sum(record.fiscal_line_ids.mapped("cbs_value"))
+            total_ibs_value = sum(lines.mapped("ibs_value"))
+            total_cbs_value = sum(lines.mapped("cbs_value"))
 
             # Calculate IBS UF and Municipal (simplified)
             # In a complete implementation, these should be calculated separately
@@ -856,6 +882,16 @@ class NFe(spec_models.StackedModel):
         export_dict["vCBS"] = self.nfe40_vCBS
         export_dict["vCredPres"] = self.nfe40_vCredPresCBS
         export_dict["vCredPresCondSus"] = self.nfe40_vCredPresCondSusCBS
+
+    def _export_tag_nfe_40_gestornocred(self, xsd_fields, class_obj, export_dict):
+        """Total of the credit reversal of the items (rules W59f-10 and
+        W59g-10)."""
+        lines = self.fiscal_line_ids.filtered(
+            lambda line: line._nfe_ibscbs_credit_reversal()
+        )
+        if lines:
+            export_dict["vIBSEstCred"] = sum(lines.mapped("ibs_value"))
+            export_dict["vCBSEstCred"] = sum(lines.mapped("cbs_value"))
 
     ##########################
     # NF-e tag: ISSQNtot
@@ -1646,6 +1682,111 @@ class NFe(spec_models.StackedModel):
         }
         state = state_map.get(c_stat, SITUACAO_EDOC_REJEITADA)
         self._change_state(state, force_change_status)
+        if webservice != "nfeConsultaNF" and c_stat in NFE_DUPLICATE_CODES:
+            self._nfe_process_duplicate(c_stat, x_motivo, process)
+
+    @staticmethod
+    def _nfe_normalize_digest(value):
+        """Return the raw digest bytes from a base64 text or raw bytes value."""
+        if not value:
+            return None
+        if isinstance(value, bytes):
+            if len(value) in (20, 32):  # raw SHA-1 / SHA-256, as parsed by xsdata
+                return value
+            value = value.decode()
+        try:
+            return base64.b64decode(value.strip(), validate=True)
+        except ValueError:
+            return None
+
+    def _nfe_xml_digest(self, xml):
+        """Return the DigestValue of the signed NF-e of this document in `xml`."""
+        self.ensure_one()
+        if not xml:
+            return None
+        if isinstance(xml, str):
+            xml = xml.encode()
+        try:
+            tree = etree.fromstring(xml)
+        except etree.XMLSyntaxError:
+            return None
+        digests = tree.xpath(
+            "//*[local-name()='NFe'][*[local-name()='infNFe'][@Id=$nfe_id]]"
+            "/*[local-name()='Signature']//*[local-name()='DigestValue']/text()",
+            nfe_id="NFe" + (self.document_key or "").replace("NFe", ""),
+        )
+        return self._nfe_normalize_digest(digests[0]) if digests else None
+
+    def _nfe_process_duplicate(self, c_stat, x_motivo, process=None):
+        """Handle the duplicate rejections 204 and 539.
+
+        The protocol of another NF-e is never associated with this document.
+        """
+        self.ensure_one()
+        if c_stat == NFE_DUPLICATE_DIFFERENT_KEY:
+            match = NFE_XMOTIVO_KEY_RE.search(x_motivo or "")
+            original_key = match.group(1) if match else _("not informed")
+            self.message_post(
+                body=_(
+                    "SEFAZ rejection 539: the number and series of this document "
+                    "were already used by another NF-e with access key %(key)s. "
+                    "Its protocol is not associated with this document. "
+                    "Check whether it is the same document before taking any "
+                    "action.",
+                    key=original_key,
+                )
+            )
+            return False
+
+        key = (self.document_key or "").replace("NFe", "")
+        # sync: signed NF-e only in the request; async: in the saved enviNFe
+        sent_xml = getattr(process, "envio_xml", None)
+        local_digest = self._nfe_xml_digest(sent_xml)
+        if not local_digest and self.send_file_id.datas:
+            sent_xml = None
+            local_digest = self._nfe_xml_digest(
+                base64.b64decode(self.send_file_id.datas)
+            )
+        inf_prot = None
+        try:
+            consult = self._edoc_processor().consulta_documento(chave=key)
+            response = consult.resposta
+            if response.cStat in AUTORIZADO + DENEGADO and response.protNFe:
+                inf_prot = response.protNFe.infProt
+        except Exception as e:
+            _logger.warning("NF-e %s: protocol query failed: %s", key, e)
+        if (
+            inf_prot
+            and local_digest
+            and inf_prot.chNFe == key
+            and self._nfe_normalize_digest(inf_prot.digVal) == local_digest
+        ):
+            if sent_xml:
+                if isinstance(sent_xml, bytes):
+                    sent_xml = sent_xml.decode()
+                self.authorization_event_id._save_event_file(sent_xml, "xml")
+            self._nfe_response_add_proc(consult)
+            self._nfe_update_status_and_save_data(consult)
+            self.message_post(
+                body=_(
+                    "SEFAZ rejection 204: the access key %(key)s was already "
+                    "authorized with the same digest as the XML sent by this "
+                    "document. Protocol %(protocol)s was recovered.",
+                    key=key,
+                    protocol=inf_prot.nProt,
+                )
+            )
+            return True
+        self.message_post(
+            body=_(
+                "SEFAZ rejection 204: the access key %(key)s is already registered "
+                "at SEFAZ, but its protocol could not be matched by digest to the "
+                "XML sent by this document, so it was not associated. Check "
+                "whether it is the same document before taking any action.",
+                key=key,
+            )
+        )
+        return False
 
     def _nfelib_update_status_and_save_data(self, process):
         """_nfe_update_status_and_save_data variant for the nfelib clients.
@@ -1695,6 +1836,8 @@ class NFe(spec_models.StackedModel):
         }
         state = state_map.get(c_stat, SITUACAO_EDOC_REJEITADA)
         self._change_state(state, force_change_status)
+        if not webservice_is_consulta(process) and c_stat in NFE_DUPLICATE_CODES:
+            self._nfe_process_duplicate(c_stat, x_motivo, process)
 
     def _nfe_save_protocol(self, inf_prot, nfe_proc_xml=None):
         if not self.authorization_event_id:
@@ -2370,8 +2513,11 @@ class NFe(spec_models.StackedModel):
                     DEFAULT_SERVER_DATETIME_FORMAT
                 ),
                 "nfe40_xJust": "Sem comunicação com o servidor da Sefaz.",
+                "document_key": False,
             }
         )
+        # The access key carries tpEmis, so it must be rebuilt
+        self._document_number()
 
     def get_nfce_qrcode(self):
         if self.document_type != MODELO_FISCAL_NFCE:
@@ -2488,6 +2634,10 @@ class NFe(spec_models.StackedModel):
             "document_serie": self.document_serie,
             "document_date": date,
             "authorization_protocol": self.authorization_protocol,
+            "authorization_date": self.authorization_date
+            and fields.Datetime.context_timestamp(
+                self, self.authorization_date
+            ).strftime("%d/%m/%Y %H:%M:%S"),
             "document_qrcode": self.get_nfce_qrcode(),
             "system_env": self.nfe40_tpAmb,
             "unformatted_amount_freight_value": self.amount_freight_value,
