@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates>
+    <t t-name="base_tier_validation.Collapse">
+        <div class="o_form_sheet o_tier_review_widget">
+            <details class="o_tier_review_details" open="open">
+                <summary class="o_tier_review_summary">
+                    <i class="oi o_tier_review_caret" data-icon="arrow_drop_down" />
+                    Reviews
+                    <span
+                    t-if="this.singleRequester"
+                    class="o_tier_review_requester text-muted fw-normal"
+                >
+                        · requested by <t t-out="this.singleRequester" />
+                    </span>
+                </summary>
+                <div class="o_tier_review_body o_review">
+                    <table class="mt-4 table table-sm">
+                        <thead>
+                            <tr>
+                                <th
+                                    name="th_sequence"
+                                    class="text-center o_tier_review_seq"
+                                >#</th>
+                                <th
+                                    t-if="!this.singleRequester"
+                                    class="text-start"
+                                    name="th_requested_by"
+                                >Requested by</th>
+                                <th name="th_name" class="text-start">Description</th>
+                                <th
+                                    name="th_display_status"
+                                    class="text-start"
+                                >Status</th>
+                                <th name="th_todo_by" class="text-start">Todo by</th>
+                                <th name="th_done_by" class="text-start">Done by</th>
+                                <th
+                                    name="th_reviewed_date"
+                                    class="text-start"
+                                >Validation Date</th>
+                                <th
+                                    t-if="this.hasComments"
+                                    class="text-start"
+                                    name="th_comment"
+                                >Comment</th>
+                            </tr>
+                        </thead>
+                        <tbody class="sale_tbody">
+                            <t
+                                t-foreach="this._getReviewData()"
+                                t-as="review"
+                                t-key="review.id"
+                            >
+                                <t
+                                    t-if="review.status == 'waiting' or review.status == 'cancel'"
+                                    t-set="status_class"
+                                    t-value="'text-muted'"
+                                />
+                                <t
+                                    t-if="review.status == 'pending'"
+                                    t-set="status_class"
+                                    t-value="''"
+                                />
+                                <t
+                                    t-if="review.status == 'approved'"
+                                    t-set="status_class"
+                                    t-value="'table-success'"
+                                />
+                                <t
+                                    t-if="review.status == 'rejected'"
+                                    t-set="status_class"
+                                    t-value="'table-danger'"
+                                />
+                                <tr t-att-class="status_class">
+                                    <td
+                                        name="td_sequence"
+                                        class="text-center o_tier_review_seq"
+                                    >
+                                        <span t-out="review.sequence" />
+                                    </td>
+                                    <td
+                                        t-if="!this.singleRequester"
+                                        class="text-start"
+                                        name="td_requested_by"
+                                    >
+                                        <span
+                                            t-out="review.requested_by.display_name"
+                                        />
+                                    </td>
+                                    <td name="td_name" class="text-start">
+                                        <span t-out="review.name" />
+                                    </td>
+                                    <td name="td_display_status" class="text-start">
+                                        <!-- Same classes as Odoo's badge widget -->
+                                        <span
+                                            class="badge rounded-pill"
+                                            t-att-class="{
+                                                'text-bg-warning': review.status === 'pending',
+                                                'text-bg-success': review.status === 'approved',
+                                                'text-bg-danger': review.status === 'rejected',
+                                                'text-bg-300': !['pending', 'approved', 'rejected'].includes(review.status),
+                                            }"
+                                            t-out="review.display_status"
+                                        />
+                                    </td>
+                                    <td name="td_todo_by" class="text-start">
+                                        <span t-out="review.todo_by" />
+                                    </td>
+                                    <td name="td_done_by" class="text-start">
+                                        <span t-out="review.done_by.display_name" />
+                                    </td>
+                                    <td name="td_reviewed_date" class="text-start">
+                                        <t t-if="review.reviewed_formated_date">
+                                            <span
+                                                t-out="review.reviewed_formated_date"
+                                            />
+                                        </t>
+                                    </td>
+                                    <td
+                                        t-if="this.hasComments"
+                                        class="text-start"
+                                        name="td_comment"
+                                    >
+                                        <t t-if="review.comment">
+                                            <span t-out="review.comment" />
+                                        </t>
+                                    </td>
+                                </tr>
+                            </t>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+        </div>
+    </t>
+</templates>

@@ -320,11 +320,19 @@ class StockMove(models.Model):
                 and m.l10n_ro_move_type in ("dropshipped", "dropshipped_return")
             )
         )
-        res = super(StockMove, self - ro_dropship_moves)._set_value(
-            recompute_date=recompute_date, skip_check=skip_check
-        )
+        # Romanian internal transfers are counted both in and out (see
+        # _get_in_move_lines/_get_out_move_lines) to get their double entry
+        # through the transfer account, which core's _set_value does not
+        # expect: an internal return then looks like an incoming move whose
+        # remaining quantity was already consumed, and core replays the whole
+        # average cost history, overwriting the value of the transfers with
+        # whatever the replay order (moves of the same second) gives. They are
+        # valued below from the source warehouse cost, so keep them out.
         ro_internal_moves = self.filtered(
             lambda m: m.is_l10n_ro_record and m.l10n_ro_move_type == "internal_transfer"
+        )
+        res = super(StockMove, self - ro_dropship_moves - ro_internal_moves)._set_value(
+            recompute_date=recompute_date, skip_check=skip_check
         )
         for move in ro_internal_moves:
             # Since we create double entry throught transfer account
@@ -467,13 +475,33 @@ class StockMove(models.Model):
             res = True
         return res
 
+    def _update_accounting_entries(self):
+        """Romanian moves are not re-booked when their value changes.
+
+        Since odoo/odoo@501a537 a cost change re-posts the difference of the
+        move's entry: ``_get_account_move_line_vals`` is expected to adjust the
+        existing lines and return only the delta, against the location's
+        valuation account. Romanian moves are all booked, on accounts that
+        depend on ``l10n_ro_move_type``, and the counterpart of a value change
+        depends on its cause (the notice account for a bill on notice, the
+        cost account for a landed cost, the expense account for a negative
+        stock compensation). The Romanian modules book those changes
+        themselves, so the full entry would otherwise be booked a second time.
+        """
+        return super(
+            StockMove, self.filtered(lambda m: not m.is_l10n_ro_record)
+        )._update_accounting_entries()
+
     def _action_done(self, cancel_backorder=False):
         ro_moves = self.filtered(lambda m: m.is_l10n_ro_record)
         ro_moves._set_locations_from_move_line()
         ro_internal_moves = ro_moves.filtered(
             lambda m: m.l10n_ro_move_type == "internal_transfer"
         )
-        ro_internal_moves._set_value()
+        # The value of a transfer is read off the purchase lines and their
+        # bills, which a warehouse user may not read: valuing is the system's
+        # job, not a right the user validating the transfer must hold.
+        ro_internal_moves.sudo()._set_value()
         res = super()._action_done(cancel_backorder=cancel_backorder)
         for move in ro_moves:
             move._create_account_move_ro_extra()
@@ -495,6 +523,7 @@ class StockMove(models.Model):
     def _create_account_move_ro_extra(self):
         """Create account move for specific location or analytic."""
         account_moves = self.env["account.move"]
+        AccountMove = self.env["account.move"].sudo()
         for move in self:
             aml_vals_list = []
             if move._should_create_account_move():
@@ -503,7 +532,9 @@ class StockMove(models.Model):
                     account_list, aml_vals_list
                 )
                 if aml_vals_list:
-                    account_move = self.env["account.move"].create(
+                    # Like core ``_create_account_move``: whoever validates the
+                    # transfer (a warehouse user) needs no accounting rights.
+                    account_move = AccountMove.create(
                         {
                             "l10n_ro_extra_stock_move_id": move.id,
                             "journal_id": self.company_id.account_stock_journal_id.id,
@@ -638,6 +669,35 @@ class StockMove(models.Model):
                 return company_currency.round(aml.balance + rate_diff)
         return super()._get_value_from_bill(aml)
 
+    def _l10n_ro_notice_sale_value(self):
+        """Revenue of a delivery on notice: what the invoice will book on 707.
+
+        The notice books 418 = 707 now and the invoice reverses 418 later, so
+        the amount has to be the one the invoice will carry: without VAT and
+        after the line discount. ``price_unit`` is neither when the sale tax is
+        price-included (it holds the VAT) or the line has a discount, and the
+        418 left behind by the invoice would be exactly that difference.
+
+        The unit price is therefore taken from the line subtotal, and the moved
+        quantity is brought to the unit the line is sold in (a case of six, a
+        carton), since the move may count pieces.
+        """
+        self.ensure_one()
+        line = self.sale_line_id
+        qty = self.quantity
+        if self.uom_id and line.product_uom_id and self.uom_id != line.product_uom_id:
+            qty = self.uom_id._compute_quantity(qty, line.product_uom_id)
+        if line.product_uom_qty:
+            unit = line.price_subtotal / line.product_uom_qty
+        else:
+            price = line.price_unit * (1 - (line.discount or 0.0) / 100.0)
+            unit = line.tax_ids.compute_all(
+                price, line.currency_id, 1.0, product=line.product_id
+            )["total_excluded"]
+        return line.currency_id._convert(
+            unit * qty, self.company_id.currency_id, self.company_id, self.date
+        )
+
     def _get_l10n_ro_value(self, price_type):
         self.ensure_one()
         if price_type == "value":
@@ -652,13 +712,7 @@ class StockMove(models.Model):
             return -self.value if self._is_out() and not self._is_in() else self.value
         if price_type == "sale_price":
             if hasattr(self, "sale_line_id") and self.sale_line_id is not None:
-                sale_value = self.sale_line_id.currency_id._convert(
-                    self.sale_line_id.price_unit * self.quantity,
-                    self.company_id.currency_id,
-                    self.company_id,
-                    self.date,
-                )
-                return sale_value
+                return self._l10n_ro_notice_sale_value()
             else:
                 raise UserError(
                     self.env._(
@@ -735,10 +789,13 @@ class StockMove(models.Model):
                 "l10n_ro_usage_giving", False
             ):
                 continue
+            # A picking books a single entry for all its moves: the purchase
+            # line tells apart the lines of moves on the same product.
             debit_vals = {
                 "account_id": debit_acc.id,
                 "name": self.reference,
                 "product_id": self.product_id.id,
+                "purchase_line_id": self.purchase_line_id.id,
                 "quantity": self.product_qty,
                 "debit": value,
                 "credit": 0,
@@ -748,6 +805,7 @@ class StockMove(models.Model):
                 "account_id": credit_acc.id,
                 "name": self.reference,
                 "product_id": self.product_id.id,
+                "purchase_line_id": self.purchase_line_id.id,
                 "quantity": self.product_qty,
                 "debit": 0,
                 "credit": value,

@@ -1,0 +1,43 @@
+ul.o_review {
+    min-width: 600px;
+    max-width: 800px;
+}
+
+.o_tier_review_widget {
+    min-height: auto !important;
+    margin-top: -6px !important;
+    padding: 16px 16px 8px 16px !important;
+}
+
+.o_tier_review_body {
+    overflow-y: hidden;
+    overflow-x: auto;
+}
+
+/* Style the native <summary> as a section heading. The browser
+   handles open/close state itself; we only replace the disclosure
+   triangle with an Odoo icon. */
+.o_tier_review_details > summary {
+    cursor: pointer;
+    list-style: none;
+    font-weight: bold;
+    padding: 8px 0;
+    display: block;
+}
+
+.o_tier_review_details > summary::-webkit-details-marker {
+    display: none;
+}
+
+.o_tier_review_details > summary .o_tier_review_caret {
+    transition: transform 0.3s;
+}
+
+.o_tier_review_details:not([open]) > summary .o_tier_review_caret {
+    transform: rotate(-90deg);
+}
+
+.o_tier_review_widget .o_tier_review_seq {
+    width: 2rem;
+    white-space: nowrap;
+}

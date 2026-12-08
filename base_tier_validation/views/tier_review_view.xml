@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Copyright 2017-19 ForgeFlow S.L. (https://www.forgeflow.com)
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="tier_review_view_tree" model="ir.ui.view">
+        <field name="name">tier.review.list</field>
+        <field name="model">tier.review</field>
+        <field name="arch" type="xml">
+            <list
+                decoration-danger="status=='rejected'"
+                decoration-success="status=='approved'"
+                decoration-warning="status=='pending'"
+                decoration-muted="status=='waiting'"
+            >
+                <field name="sequence" />
+                <field name="requested_by" widget="many2one_avatar_user" />
+                <field name="review_type" />
+                <field name="name" />
+                <field
+                    name="status"
+                    widget="badge"
+                    decoration-warning="status == 'pending'"
+                    decoration-success="status == 'approved'"
+                    decoration-danger="status == 'rejected'"
+                />
+                <field name="todo_by" />
+                <field name="done_by" widget="many2one_avatar_user" />
+                <field name="reviewed_date" />
+                <field name="comment" />
+            </list>
+        </field>
+    </record>
+</odoo>

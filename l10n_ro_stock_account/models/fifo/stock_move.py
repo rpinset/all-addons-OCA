@@ -13,6 +13,11 @@ class StockMove(models.Model):
     _name = "stock.move"
     _inherit = ("stock.move", "l10n.ro.mixin")
 
+    def _inverse_value_manual(self):
+        if self.env.context.get("l10n_ro_fifo_value"):
+            return super(StockMove, self.sudo())._inverse_value_manual()
+        return super()._inverse_value_manual()
+
     # Partial composite index that backs the per-location FIFO stack lookup
     # (_get_fifo_stack). Cuts ~200ms searches down to ~3-5ms on large
     # histories. Partial WHERE keeps it small.
@@ -77,9 +82,9 @@ class StockMove(models.Model):
             move.remaining_qty = 0
             if move.location_dest_id._should_be_valued():
                 location = move.location_dest_id
-                remaining_by_product = move.product_id._get_remaining_moves_ro(
-                    location=location
-                )
+                remaining_by_product = move.product_id.with_company(
+                    move.company_id
+                )._get_remaining_moves_ro(location=location)
                 move.remaining_qty = remaining_by_product.get(move.product_id, {}).get(
                     move, 0
                 )
@@ -136,7 +141,28 @@ class StockMove(models.Model):
 
     @api.depends("value", "quantity", "product_id.stock_move_ids.value")
     def _compute_remaining_value(self):
-        return super()._compute_remaining_value()
+        # ``remaining_qty`` is expressed in the product's reference UoM while
+        # ``move.quantity`` is expressed in the move's own UoM, so the ratio
+        # core computes is off by the conversion factor whenever the two
+        # differ (product in m, reception encoded in mm). Recompute it here
+        # against the valued quantity, which is always in the product UoM.
+        ro_fifo_moves = self.filtered(
+            lambda move: (
+                move.company_id.fifo_per_location
+                and move.product_id.cost_method == "fifo"
+                and not move.product_id.lot_valuated
+                and move.uom_id != move.product_id.uom_id
+            )
+        )
+        res = super(StockMove, self - ro_fifo_moves)._compute_remaining_value()
+        for move in ro_fifo_moves:
+            if not move.is_in:
+                move.remaining_value = 0
+                continue
+            valued_qty = move._get_valued_qty()
+            ratio = move.remaining_qty / valued_qty if valued_qty else 0
+            move.remaining_value = ratio * move.value if ratio else 0
+        return res
 
     def _action_done(self, cancel_backorder=False):
         ro_fifo_moves_out = self.filtered(
@@ -154,10 +180,20 @@ class StockMove(models.Model):
         if ro_fifo_moves_out:
             moves_out_fifo_splitted = ro_fifo_moves_out._split_for_fifo_assignment()
             for move in moves_out_fifo_splitted:
-                move._set_quantity_done(move.quantity)
+                # a split move that took the picked lines over already ships
+                # them: setting the quantity again would put it all on the
+                # first line and lose the lots of the others
+                lines_qty = sum(move.move_line_ids.mapped("quantity_product_uom"))
+                if move.product_id.uom_id.compare(lines_qty, move.product_qty):
+                    move._set_quantity_done(move.quantity)
                 move.picked = True
+            # These moves now carry the value of their FIFO slice, zero
+            # included: ``_set_value`` must keep it, not walk the stack again.
             res += super(
-                StockMove, ro_fifo_moves_out + moves_out_fifo_splitted
+                StockMove,
+                (ro_fifo_moves_out + moves_out_fifo_splitted).with_context(
+                    l10n_ro_fifo_split_valued=True
+                ),
             )._action_done(cancel_backorder=cancel_backorder)
         return res
 
@@ -192,18 +228,22 @@ class StockMove(models.Model):
                     if move.price_unit:
                         move.value = -(move.price_unit * move._get_valued_qty())
                     continue
-                if move.value_manual:
+                if move.value_manual or self.env.context.get(
+                    "l10n_ro_fifo_split_valued"
+                ):
                     # The split carries the FIFO slice as a magnitude; these
                     # are all outgoing moves, which Odoo 20 stores negative.
                     move.value = -move.value_manual
                     continue
                 value = 0
                 for move_line in move.move_line_ids:
-                    value += move.product_id._run_fifo_value(
+                    value += move.product_id.with_company(
+                        move.company_id
+                    )._run_fifo_value(
                         move_line.quantity_product_uom,
                         lot=move_line.lot_id,
                         at_date=move.date,
-                        location=move_line.location_dest_id,
+                        location=move_line.location_id,
                     )
                 # Odoo 20 stores the value of an outgoing move negative, the
                 # way core does two lines up in its own FIFO branch.
@@ -304,6 +344,7 @@ class StockMove(models.Model):
                 and quantity
             )
         )
+
         if ro_fifo_move_with_origin:
             res = ro_fifo_move_with_origin._get_value_from_origin_move(
                 quantity=quantity
@@ -327,15 +368,23 @@ class StockMove(models.Model):
         self.invalidate_recordset(["product_uom_qty", "quantity", "product_qty"])
         fifo_split_vals_list = []
         for move in self:
+            # Everything below - the FIFO layers, `quantity`, the consistency
+            # check - is expressed in the product's reference UoM, the unit
+            # the FIFO stack and `_split` work in. `move.quantity` is in the
+            # move's own UoM, so it is converted on every crossing between
+            # the two.
+            uom = move.product_id.uom_id
             quantity_to_ship = move.uom_id._compute_quantity(
-                move.quantity, move.product_id.uom_id, round=False
+                move.quantity, uom, round=False
             )
-            fifo_list = move.product_id.with_context(
-                location=move.location_id.ids
-            )._run_fifo_layers(quantity_to_ship, location=move.location_id)
+            fifo_list = (
+                move.product_id.with_company(move.company_id)
+                .with_context(location=move.location_id.ids)
+                ._run_fifo_layers(quantity_to_ship, location=move.location_id)
+            )
             quantity = quantity_to_ship
             vals_before = len(fifo_split_vals_list)
-            while quantity >= move.quantity and fifo_list:
+            while uom.compare(quantity, 0) > 0 and fifo_list:
                 fifo_split_vals_list, quantity = self._l10n_ro_process_fifo_split(
                     move, fifo_list, quantity, fifo_split_vals_list
                 )
@@ -344,11 +393,24 @@ class StockMove(models.Model):
             # (`quantity_to_ship`), not more, not less. If it doesn't, stop
             # instead of silently shipping/valuing the wrong amount -
             # nothing has been marked done yet at this point.
-            split_qty_for_move = sum(
-                vals.get("quantity", 0.0) for vals in fifo_split_vals_list[vals_before:]
+            split_qty_for_move = 0.0
+            for vals in fifo_split_vals_list[vals_before:]:
+                # `_split` keeps the move's UoM when the quantity survives the
+                # round-trip and falls back to the product UoM otherwise, so
+                # read the UoM off the values instead of assuming one.
+                vals_uom = (
+                    self.env["uom.uom"].browse(vals["uom_id"])
+                    if vals.get("uom_id")
+                    else move.uom_id
+                )
+                split_qty_for_move += vals_uom._compute_quantity(
+                    vals.get("quantity", 0.0), uom, round=False
+                )
+            accounted_for = (
+                move.uom_id._compute_quantity(move.quantity, uom, round=False)
+                + split_qty_for_move
             )
-            accounted_for = move.quantity + split_qty_for_move
-            if move.uom_id.compare(accounted_for, quantity_to_ship):
+            if uom.compare(accounted_for, quantity_to_ship):
                 raise UserError(
                     self.env._(
                         "Verificare de consistență FIFO eșuată la transferul"
@@ -363,7 +425,14 @@ class StockMove(models.Model):
                     )
                 )
         if fifo_split_vals_list:
-            fifo_splitted_moves = self.env["stock.move"].create(fifo_split_vals_list)
+            # ``value_manual`` creates a ``product.value`` (Inventory/
+            # Administrator only); here it is computed from the FIFO stack,
+            # not typed by the user, so a warehouse user may validate.
+            fifo_splitted_moves = (
+                self.env["stock.move"]
+                .with_context(l10n_ro_fifo_value=True)
+                .create(fifo_split_vals_list)
+            )
             fifo_splitted_moves.write({"state": "assigned"})
             return fifo_splitted_moves
         return self.env["stock.move"]
@@ -378,34 +447,64 @@ class StockMove(models.Model):
     def _l10n_ro_process_fifo_split(
         self, move, fifo_list, quantity, fifo_split_vals_list
     ):
-        """Processes the FIFO split for a given move."""
+        """Processes the FIFO split for a given move.
+
+        ``quantity`` and the quantities carried by ``fifo_list`` are in the
+        product's reference UoM - the unit the FIFO stack, ``_split`` and
+        ``price_unit`` all work in. ``move.quantity`` is in the move's own
+        UoM, so it is converted whenever the two meet."""
+        uom = move.product_id.uom_id
         fifo_item = fifo_list.pop(0)
         fifo_quantity = fifo_item["quantity"]
         # A slice with nothing left to consume (a stack move with zero valued
         # quantity, or a rounding residue) carries no value and cannot become
         # a stock move: ``_split`` returns no values for a quantity that is
         # zero at the UoM rounding. Drop it and keep consuming the next one.
-        if move.product_id.uom_id.compare(fifo_quantity, 0) <= 0:
+        if uom.compare(fifo_quantity, 0) <= 0:
             return fifo_split_vals_list, quantity
-        if move.product_id.uom_id.compare(fifo_quantity, quantity) < 0:
-            new_move_vals_list = move._split(fifo_quantity)
+        # ``price_unit`` on a stock move is per product UoM (core multiplies
+        # it by ``product_qty``), so it needs no conversion.
+        unit_value = fifo_item["value"] / fifo_quantity
+        if uom.compare(fifo_quantity, quantity) < 0:
+            new_move_vals_list = move.with_context(l10n_ro_fifo_split=True)._split(
+                fifo_quantity
+            )
             if not new_move_vals_list:
-                # Nothing could be split off; leave the quantity on the
-                # original move instead of losing it.
-                return fifo_split_vals_list, quantity
+                # A move that cannot be split here would keep the whole quantity
+                # without any FIFO value: no ``value_manual``, no ``price_unit``
+                # and no tracking, and ``_set_value`` would then value it out of
+                # the stack. A flow that refuses the split (repair does it for
+                # its own moves) has to allow it for ``l10n_ro_fifo_split``.
+                raise UserError(
+                    self.env._(
+                        "The move %(move)s for %(product)s cannot be split per"
+                        " FIFO layer, so it cannot be valued.",
+                        move=move.reference or move.display_name,
+                        product=move.product_id.display_name,
+                    )
+                )
             new_move_vals_list[0].update(
                 {
                     "value_manual": fifo_item["value"],
-                    "price_unit": fifo_item["value"] / fifo_quantity,
+                    "price_unit": unit_value,
                 }
             )
             quantity -= fifo_quantity
-            move.quantity = quantity
+            move_lines = move._l10n_ro_detach_move_lines(fifo_quantity)
+            if move_lines:
+                new_move_vals_list[0]["move_line_ids"] = [Command.set(move_lines.ids)]
+            else:
+                move.quantity = uom._compute_quantity(
+                    quantity, move.uom_id, round=False
+                )
         else:
             quantity = 0
+            # What is left on the move after the previous slices were split
+            # off, back in the product UoM.
+            move_qty = move.uom_id._compute_quantity(move.quantity, uom, round=False)
             move_vals = {
-                "value_manual": fifo_item["value"] / fifo_quantity * move.quantity,
-                "price_unit": fifo_item["value"] / fifo_quantity,
+                "value_manual": unit_value * move_qty,
+                "price_unit": unit_value,
             }
             # No-split case: the whole move is on negative stock (forced value).
             # Mark it for compensation on the next incoming move.
@@ -413,10 +512,12 @@ class StockMove(models.Model):
                 not fifo_item.get("move_id")
                 and move.company_id.fifo_location_negative_compensation
             ):
-                unit = fifo_item["value"] / fifo_quantity if fifo_quantity else 0
-                move_vals["fifo_neg_pending_qty"] = move.quantity
-                move_vals["fifo_neg_origin_value"] = unit * move.quantity
-            move.write(move_vals)
+                # ``fifo_neg_pending_qty`` is consumed against
+                # ``_get_valued_qty()`` in ``_fifo_neg_apply_compensation``,
+                # so it is stored in the product UoM too.
+                move_vals["fifo_neg_pending_qty"] = move_qty
+                move_vals["fifo_neg_origin_value"] = unit_value * move_qty
+            move.with_context(l10n_ro_fifo_value=True).write(move_vals)
             new_move_vals_list = []
             if fifo_item:
                 move._l10n_ro_update_fifo_move(fifo_item, move)
@@ -428,13 +529,56 @@ class StockMove(models.Model):
         fifo_split_vals_list += new_move_vals_list
         return fifo_split_vals_list, quantity
 
+    def _l10n_ro_detach_move_lines(self, quantity):
+        """Take ``quantity`` (product UoM) of the move lines off this move.
+
+        The lines leave the move as they are - with the lot, package and
+        owner the operator picked - so the move split off for a FIFO layer
+        ships those, instead of reserving its quantity again from the quants
+        by the removal strategy, which ships whatever lot comes first. The
+        last lines go first; a line larger than what is left is cut in two.
+        Returns the detached lines, to be linked to the split move.
+        """
+        self.ensure_one()
+        uom = self.product_id.uom_id
+        detached = self.env["stock.move.line"]
+        lines = self.move_line_ids.filtered(lambda ml: ml.quantity)
+        if not lines:
+            return detached
+        for line in reversed(lines):
+            if uom.compare(quantity, 0) <= 0:
+                break
+            line_qty = line.quantity_product_uom
+            if uom.compare(line_qty, quantity) <= 0:
+                detached |= line
+                quantity -= line_qty
+                continue
+            take = uom._compute_quantity(quantity, line.uom_id, round=False)
+            detached |= line.copy({"quantity": take, "picked": line.picked})
+            line.quantity -= take
+            quantity = 0
+        detached.write({"move_id": False})
+        return detached
+
     @api.model
     def _l10n_ro_update_fifo_split_move_vals(
         self, move, new_move_vals, fifo_item, fifo_quantity
     ):
         """Updates the move vals for a FIFO split move."""
         new_move_vals["picking_id"] = move.picking_id.id
-        new_move_vals["quantity"] = fifo_quantity
+        # ``fifo_quantity`` is in the product UoM, ``quantity`` is stored in
+        # the new move's own UoM. ``_split`` keeps the original move's UoM
+        # when the quantity survives the conversion round-trip and falls back
+        # to the product UoM otherwise, so read the target unit off the values
+        # instead of assuming one, and convert the way ``_split`` does.
+        vals_uom = (
+            self.env["uom.uom"].browse(new_move_vals["uom_id"])
+            if new_move_vals.get("uom_id")
+            else move.uom_id
+        )
+        new_move_vals["quantity"] = move.product_id.uom_id._compute_quantity(
+            fifo_quantity, vals_uom, rounding_method="HALF-UP"
+        )
         new_move_vals["date"] = move.date
         # Mark split moves generated from a 'forced value' (negative stock on
         # the location) so they get compensated on the next incoming move.
@@ -529,7 +673,8 @@ class StockMove(models.Model):
                         self.reference or self.name,
                     ),
                     "journal_id": journal.id,
-                    "date": fields.Date.context_today(self),
+                    "date": self.env.context.get("force_period_date")
+                    or fields.Date.context_today(self),
                     "fifo_neg_origin_move_id": self.id,
                     "line_ids": [Command.create(v) for v in line_vals],
                 }
@@ -539,38 +684,20 @@ class StockMove(models.Model):
         return adjust
 
     def _fifo_neg_build_adjust_lines(self, out_move, delta):
-        """Journal lines for the negative stock correction.
-        delta > 0: the outgoing move was undervalued; we add the difference
-                   to the variation/COGS account and credit the stock account.
-        delta < 0: the outgoing move was overvalued; we invert the direction."""
-        accounts = out_move.product_id._get_product_accounts()
-        stock_acc = out_move.location_id.valuation_account_id or accounts.get(
-            "stock_valuation"
+        """Journal lines for the negative stock correction of ``out_move``.
+
+        The correction is a top-up of the move's own entry, so it posts on the
+        same accounts, picked by its Romanian move type: expense / stock for a
+        delivery, the two stock accounts for an internal transfer, and so on.
+        An overvalued move (``delta < 0``) is corrected in red (storno)."""
+        lines = out_move._get_l10n_ro_move_line_vals_list(
+            out_move._get_l10n_ro_move_type_account_list(), [], forced_value=delta
         )
-        variation_acc = accounts.get("stock_variation") or accounts.get("expense")
-        if not stock_acc or not variation_acc:
-            return []
-        amount = abs(delta)
         label = self.env._(
             "FIFO location compensation: %(product)s / %(loc)s",
             product=out_move.product_id.display_name,
             loc=out_move.location_id.display_name,
         )
-        debit_acc = variation_acc if delta > 0 else stock_acc
-        credit_acc = stock_acc if delta > 0 else variation_acc
-        return [
-            {
-                "account_id": debit_acc.id,
-                "name": label,
-                "debit": amount,
-                "credit": 0,
-                "product_id": out_move.product_id.id,
-            },
-            {
-                "account_id": credit_acc.id,
-                "name": label,
-                "debit": 0,
-                "credit": amount,
-                "product_id": out_move.product_id.id,
-            },
-        ]
+        for line in lines:
+            line["name"] = label
+        return lines

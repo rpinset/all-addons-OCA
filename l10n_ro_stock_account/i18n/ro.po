@@ -41,7 +41,7 @@ msgid ""
 "   !! changes will be overwritten.                   !!\n"
 "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n"
 "   !! source digest: "
-"sha256:ff86dec28fdab579fdfd3bd823a32e49ee15a3085484852dca5bb447c62d7697\n"
+"sha256:73ab6f52506b40962b79c3ae78595a49111f003a13b7afc62350c6c6378be9d9\n"
 "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n"
 "\n"
 ".. |badge1| image:: https://img.shields.io/badge/maturity-Mature-"
@@ -237,6 +237,16 @@ msgid ""
 "\n"
 "Changelog\n"
 "=========\n"
+"\n"
+"20.0.1.2.0\n"
+"----------\n"
+"\n"
+"- **The negative stock compensation posts on the accounts of the move it\n"
+"  corrects.** It always went to the expense account, so an internal\n"
+"  transfer out of an empty warehouse was corrected on 607 instead of\n"
+"  between the two stock accounts. It now reuses the accounts of the\n"
+"  move's Romanian type, in red when the move was overvalued, and takes\n"
+"  ``force_period_date`` as its date.\n"
 "\n"
 "19.0.1.11.0\n"
 "-----------\n"
@@ -622,6 +632,7 @@ msgstr "Returnare Livrare"
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_category__display_name
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_product__display_name
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_template__display_name
+#: model:ir.model.fields,field_description:l10n_ro_stock_account.field_purchase_order__display_name
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_res_company__display_name
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_stock_location__display_name
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_stock_move__display_name
@@ -696,6 +707,7 @@ msgstr "Valoare forțată pentru %(qty)s unități"
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_category__id
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_product__id
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_template__id
+#: model:ir.model.fields,field_description:l10n_ro_stock_account.field_purchase_order__id
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_res_company__id
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_stock_location__id
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_stock_move__id
@@ -902,6 +914,11 @@ msgid "Propagate Accounts"
 msgstr "Propagare Conturi"
 
 #. module: l10n_ro_stock_account
+#: model:ir.model,name:l10n_ro_stock_account.model_purchase_order
+msgid "Purchase Order"
+msgstr ""
+
+#. module: l10n_ro_stock_account
 #: model:ir.model,name:l10n_ro_stock_account.model_stock_quant
 msgid "Quant"
 msgstr ""
@@ -1040,6 +1057,14 @@ msgid ""
 msgstr ""
 "Mișcarea de intrare care a declanșat această notă contabilă de compensare "
 "stoc negativ FIFO."
+
+#. module: l10n_ro_stock_account
+#. odoo-python
+#: code:addons/l10n_ro_stock_account/models/fifo/stock_move.py:0
+msgid ""
+"The move %(move)s for %(product)s cannot be split per FIFO layer, so it "
+"cannot be valued."
+msgstr ""
 
 #. module: l10n_ro_stock_account
 #: model:ir.model.fields,help:l10n_ro_stock_account.field_stock_location__l10n_ro_property_account_expense_location_id

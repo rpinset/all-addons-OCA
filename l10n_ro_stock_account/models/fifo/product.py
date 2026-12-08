@@ -36,13 +36,52 @@ class ProductProduct(models.Model):
             if at_date:
                 product = product.with_context(at_date=at_date)
             qty_available = product.sudo(False)._with_valuation_context().qty_available
-            product.total_value = product._run_fifo_value(
-                qty_available, at_date=at_date
+            # The stack is per location, so the product's value is the sum of
+            # the per-location values (what the quants show). One FIFO run on
+            # the whole company would pick its own layers.
+            product.total_value = product._l10n_ro_fifo_value_by_location(
+                at_date=at_date
             )
             product.avg_cost = (
                 product.total_value / qty_available if qty_available else 0
             )
         return res
+
+    def _l10n_ro_fifo_value_by_location(self, at_date=None):
+        """FIFO value of the product in every valued internal location,
+        summed. The locations are the ones a done move brought it to."""
+        self.ensure_one()
+        valued = self._with_valuation_context()
+        domain = [
+            ("product_id", "=", self.id),
+            ("state", "=", "done"),
+            ("company_id", "=", self.env.company.id),
+        ]
+        if at_date:
+            domain.append(("date", "<=", at_date))
+        locations = (
+            self.env["stock.move"]
+            .sudo()
+            .search(domain)
+            .location_dest_id.filtered(
+                lambda loc: loc.id in valued.env.context["location"]
+            )
+        )
+        total = 0.0
+        for location in locations:
+            qty = (
+                self.sudo(False)
+                .with_context(
+                    location=location.id,
+                    strict=True,
+                    owners=valued.env.context.get("owners"),
+                )
+                .qty_available
+            )
+            if self.uom_id.compare(qty, 0) <= 0:
+                continue
+            total += self._run_fifo_value(qty, at_date=at_date, location=location)
+        return total
 
     def _get_remaining_moves_ro(
         self, lot=None, at_date=None, location=None, stack_size_extra_qty=0
@@ -62,7 +101,12 @@ class ProductProduct(models.Model):
             moves = self.env["stock.move"].concat(moves)
             if not moves:
                 continue
-            qty_by_move = {m: m.quantity for m in moves[1:]}
+            # ``_get_valued_qty`` returns the quantity in the product's
+            # reference UoM (like core's ``_get_remaining_moves`` does), while
+            # ``move.quantity`` is expressed in the move's own UoM. Using the
+            # latter mixes units in the stack as soon as an incoming move was
+            # encoded in a secondary UoM (product in m, reception in mm).
+            qty_by_move = {m: m._get_valued_qty() for m in moves[1:]}
             qty_by_move[moves[0]] = remaining_qty
             moves_qty_by_product[product] = qty_by_move
         return moves_qty_by_product
@@ -189,9 +233,13 @@ class ProductProduct(models.Model):
                 "description": move.display_name,
             }
             if at_date:
-                move_values = move.with_context(
-                    l10n_ro_valuation_date=at_date
-                )._get_value_data()
+                # The value data reads the landed costs of the move (Inventory
+                # Administrator only): it is a valuation, not a user action.
+                move_values = (
+                    move.sudo()
+                    .with_context(l10n_ro_valuation_date=at_date)
+                    ._get_value_data()
+                )
                 move_values["move_id"] = move.id
             rem_qty = move_values["quantity"]
             move_value = move_values["value"]

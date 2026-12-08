@@ -1,8 +1,8 @@
 # Skipped repos — branch `20.0`
 
-Generated 2026-12-04 22:19 UTC
+Generated 2026-12-08 07:14 UTC
 
-Total skipped: **205**
+Total skipped: **201**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
@@ -41,7 +41,7 @@ Count: **28**
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
-Count: **177**
+Count: **173**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -83,7 +83,6 @@ Count: **177**
 | [contract](https://github.com/OCA/contract) | [20.0](https://github.com/OCA/contract/tree/20.0) | No directory with __manifest__.py at repo root |
 | [cooperative](https://github.com/OCA/cooperative) | [20.0](https://github.com/OCA/cooperative/tree/20.0) | No directory with __manifest__.py at repo root |
 | [crowdfunding](https://github.com/OCA/crowdfunding) | [20.0](https://github.com/OCA/crowdfunding/tree/20.0) | No directory with __manifest__.py at repo root |
-| [currency](https://github.com/OCA/currency) | [20.0](https://github.com/OCA/currency/tree/20.0) | No directory with __manifest__.py at repo root |
 | [data-protection](https://github.com/OCA/data-protection) | [20.0](https://github.com/OCA/data-protection/tree/20.0) | No directory with __manifest__.py at repo root |
 | [department](https://github.com/OCA/department) | [20.0](https://github.com/OCA/department/tree/20.0) | No directory with __manifest__.py at repo root |
 | [donation](https://github.com/OCA/donation) | [20.0](https://github.com/OCA/donation/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -105,7 +104,6 @@ Count: **177**
 | [iot](https://github.com/OCA/iot) | [20.0](https://github.com/OCA/iot/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-argentina](https://github.com/OCA/l10n-argentina) | [20.0](https://github.com/OCA/l10n-argentina/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-australia](https://github.com/OCA/l10n-australia) | [20.0](https://github.com/OCA/l10n-australia/tree/20.0) | No directory with __manifest__.py at repo root |
-| [l10n-austria](https://github.com/OCA/l10n-austria) | [20.0](https://github.com/OCA/l10n-austria/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-belarus](https://github.com/OCA/l10n-belarus) | [20.0](https://github.com/OCA/l10n-belarus/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-bulgaria](https://github.com/OCA/l10n-bulgaria) | [20.0](https://github.com/OCA/l10n-bulgaria/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-cambodia](https://github.com/OCA/l10n-cambodia) | [20.0](https://github.com/OCA/l10n-cambodia/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -144,7 +142,6 @@ Count: **177**
 | [l10n-usa](https://github.com/OCA/l10n-usa) | [20.0](https://github.com/OCA/l10n-usa/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-venezuela](https://github.com/OCA/l10n-venezuela) | [20.0](https://github.com/OCA/l10n-venezuela/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-vietnam](https://github.com/OCA/l10n-vietnam) | [20.0](https://github.com/OCA/l10n-vietnam/tree/20.0) | No directory with __manifest__.py at repo root |
-| [management-system](https://github.com/OCA/management-system) | [20.0](https://github.com/OCA/management-system/tree/20.0) | No directory with __manifest__.py at repo root |
 | [manufacture-reporting](https://github.com/OCA/manufacture-reporting) | [20.0](https://github.com/OCA/manufacture-reporting/tree/20.0) | No directory with __manifest__.py at repo root |
 | [margin-analysis](https://github.com/OCA/margin-analysis) | [20.0](https://github.com/OCA/margin-analysis/tree/20.0) | No directory with __manifest__.py at repo root |
 | [mass-mailing](https://github.com/OCA/mass-mailing) | [20.0](https://github.com/OCA/mass-mailing/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -194,7 +191,6 @@ Count: **177**
 | [stock-weighing](https://github.com/OCA/stock-weighing) | [20.0](https://github.com/OCA/stock-weighing/tree/20.0) | No directory with __manifest__.py at repo root |
 | [survey](https://github.com/OCA/survey) | [20.0](https://github.com/OCA/survey/tree/20.0) | No directory with __manifest__.py at repo root |
 | [sustainability](https://github.com/OCA/sustainability) | [20.0](https://github.com/OCA/sustainability/tree/20.0) | No directory with __manifest__.py at repo root |
-| [tier-validation](https://github.com/OCA/tier-validation) | [20.0](https://github.com/OCA/tier-validation/tree/20.0) | No directory with __manifest__.py at repo root |
 | [triple-discount](https://github.com/OCA/triple-discount) | [20.0](https://github.com/OCA/triple-discount/tree/20.0) | No directory with __manifest__.py at repo root |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | [20.0](https://github.com/OCA/version-control-platform/tree/20.0) | No directory with __manifest__.py at repo root |
 | [vertical-abbey](https://github.com/OCA/vertical-abbey) | [20.0](https://github.com/OCA/vertical-abbey/tree/20.0) | No directory with __manifest__.py at repo root |
