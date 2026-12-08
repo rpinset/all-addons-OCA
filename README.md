@@ -1,9 +1,9 @@
 # all-addons-OCA — branch `17.0`
 
-Last build: **2026-12-04 22:16 UTC** (elapsed 75s)
+Last build: **2026-12-08 07:10 UTC** (elapsed 132s)
 
 - Repos integrated: **130**
-- Canonical modules: **2033**
+- Canonical modules: **2034**
 - Duplicate module names: **0**
 - Skipped repos (no branch / no module): **140**
 
@@ -65,7 +65,7 @@ Last build: **2026-12-04 22:16 UTC** (elapsed 75s)
 | [knowledge](https://github.com/OCA/knowledge) | 14 | 9f762d7 2026-11-25 mymage Translated using Weblate (Italian) |
 | [l10n-belgium](https://github.com/OCA/l10n-belgium) | 6 | fba933a 2026-04-09 Weblate Update translation files |
 | [l10n-brazil](https://github.com/OCA/l10n-brazil) | 54 | 54c68fc 2026-11-16 OCA-git-bot [BOT] post-merge updates |
-| [l10n-ecuador](https://github.com/OCA/l10n-ecuador) | 4 | 4a297c3 2026-08-25 Weblate Update translation files |
+| [l10n-ecuador](https://github.com/OCA/l10n-ecuador) | 5 | 0bb1bcc 2026-12-07 OCA-git-bot [BOT] post-merge updates |
 | [l10n-finland](https://github.com/OCA/l10n-finland) | 4 | 17ae740 2025-08-22 OCA-git-bot [UPD] README.rst |
 | [l10n-france](https://github.com/OCA/l10n-france) | 18 | 0296efe 2026-04-06 Weblate Update translation files |
 | [l10n-germany](https://github.com/OCA/l10n-germany) | 7 | f825a23 2026-12-01 Weblate Update translation files |
@@ -108,7 +108,7 @@ Last build: **2026-12-04 22:16 UTC** (elapsed 75s)
 | [rma](https://github.com/OCA/rma) | 5 | e657aca 2026-11-25 mymage Translated using Weblate (Italian) |
 | [sale-promotion](https://github.com/OCA/sale-promotion) | 9 | 4722233 2026-05-18 OCA-git-bot [BOT] post-merge updates |
 | [sale-reporting](https://github.com/OCA/sale-reporting) | 8 | 423168e 2026-07-16 OCA-git-bot [BOT] post-merge updates |
-| [sale-workflow](https://github.com/OCA/sale-workflow) | 101 | ca672ff 2026-12-02 mymage Translated using Weblate (Italian) |
+| [sale-workflow](https://github.com/OCA/sale-workflow) | 101 | 7d13f01 2026-12-07 OCA-git-bot [BOT] post-merge updates |
 | [server-auth](https://github.com/OCA/server-auth) | 21 | d13768a 2026-09-24 OCA-git-bot Merge PR #1016 into 17.0 |
 | [server-backend](https://github.com/OCA/server-backend) | 9 | 65783b7 2026-10-19 mymage Translated using Weblate (Italian) |
 | [server-brand](https://github.com/OCA/server-brand) | 4 | 220e824 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
