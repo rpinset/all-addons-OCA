@@ -419,6 +419,12 @@ msgstr ""
 #. module: l10n_at_pos_rksv
 #. odoo-javascript
 #: code:addons/l10n_at_pos_rksv/static/src/overrides/order_receipt.xml:0
+msgid "RKSV Daten"
+msgstr ""
+
+#. module: l10n_at_pos_rksv
+#. odoo-javascript
+#: code:addons/l10n_at_pos_rksv/static/src/overrides/order_receipt.xml:0
 msgid "Receipt No."
 msgstr ""
 

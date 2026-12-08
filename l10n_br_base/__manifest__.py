@@ -10,7 +10,7 @@
     "maintainers": ["renatonlima", "rvalyi"],
     "website": "https://github.com/OCA/l10n-brazil",
     "depends": ["base", "base_setup", "base_address_extended"],
-    "version": "19.0.2.6.0",
+    "version": "19.0.3.0.0",
     "data": [
         "security/ir.model.access.csv",
         "data/res.city.csv",
@@ -46,6 +46,7 @@
             "erpbrasil-base>=2.4.2",
             "phonenumbers",
             "email-validator",
+            "openupgradelib",
         ]
     },
 }

@@ -22,9 +22,40 @@ msgid "# | COD | DESCRICAO | QUANTIDADE | UN | VL UNIT | VL TOTAL"
 msgstr "# | COD | DESCRICAO | QUANTIDADE | UN | VL UNIT | VL TOTAL"
 
 #. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "%(line)s: the cClassTrib %(code)s is only accepted in %(notes)s."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "%(line)s: the cClassTrib of this note type is %(code)s."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "%(line)s: this note type only informs IBS and CBS, remove %(taxes)s."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid ""
+"%(name)s:\n"
+" %(error)s"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.actions.report,print_report_name:l10n_br_nfe.report_danfe
 msgid "'%s' % (object.document_key)"
 msgstr "'%s' % (object.document_key)"
+
+#. module: l10n_br_nfe
+#: model:ir.actions.report,print_report_name:l10n_br_nfe.report_danfe_etiqueta
+msgid "'Etiqueta %s' % (object.document_key)"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields.selection,name:l10n_br_nfe.selection__nfe_40_di__nfe40_tpViaTransp__1
@@ -195,6 +226,38 @@ msgstr ""
 "title=\"Os valores definidos aqui são específicos de cada empresa.\" aria-"
 "label=\"Os valores definidos aqui são específicos de cada empresa.\" "
 "role=\"img\"/>"
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid ""
+"A credit note can only reference NF-e (model 55), or a NFC-e (model 65) when "
+"it is a return (type 03)."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "A credit note must be an incoming NF-e."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "A credit note of type %(type)s cannot reference documents."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "A credit note of type %(type)s must reference exactly one NF-e."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "A debit note must be an outgoing NF-e."
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model_terms:ir.actions.act_window,help:l10n_br_nfe.danfe_profile_action
@@ -383,6 +446,12 @@ msgstr ""
 "privada do RSA com algoritmo SHA1 gerando um valor no formato base64."
 
 #. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "Authorization Protocol Not Found!"
+msgstr "Protocolo de Autorização Não Encontrado!"
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_autxml__partner_id
 msgid "Authorized Partner"
 msgstr "Parceiro autorizado"
@@ -477,6 +546,11 @@ msgid "Bottom margin in mm."
 msgstr "Margem inferior em mm."
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_margin_bottom
+msgid "Bottom margin of the label in mm."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__infcpl_semicolon_newline
 msgid "Break Additional Info on Semicolons"
 msgstr "Quebrar informações adicionais nos pontos e vírgulas"
@@ -484,8 +558,8 @@ msgstr "Quebrar informações adicionais nos pontos e vírgulas"
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_CEP
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_CEP
-msgid "CEP (nfe_CEP)"
-msgstr "CEP (nfe_CEP)"
+msgid "CEP"
+msgstr "CEP"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move_line__nfe40_CEST
@@ -620,13 +694,13 @@ msgstr "CNPJ do órgão emissor"
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_choice_transporta
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_choice_transporta
-msgid "CNPJ or CPF (nfe_choice_transporta)"
-msgstr "CNPJ ou CPF (nfe_choice_transporta)"
+msgid "CNPJ or CPF"
+msgstr "CNPJ ou CPF"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_company__nfe40_choice_emit
-msgid "CNPJ ou CPF? (nfe_choice_emit)"
-msgstr "CNPJ ou CPF? (nfe_choice_emit)"
+msgid "CNPJ ou CPF?"
+msgstr "CNPJ ou CPF?"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_detpag__nfe40_CNPJPag
@@ -647,20 +721,20 @@ msgstr ""
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_choice_emit
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_choice_emit
-msgid "CNPJ/CPF do Emitente (nfe_choice_emit)"
-msgstr "CNPJ/CPF do emitente (nfe_choice_emit)"
+msgid "CNPJ/CPF do Emitente"
+msgstr "CNPJ/CPF do Emitente"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_choice_tlocal
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_choice_tlocal
-msgid "CNPJ/CPF do Parceiro (nfe_choice_tlocal)"
-msgstr "CNPJ/CPF do parceiro (nfe_choice_tlocal)"
+msgid "CNPJ/CPF do Parceiro"
+msgstr "CNPJ/CPF do Parceiro"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_choice_dest
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_choice_dest
-msgid "CNPJ/CPF/idEstrangeiro (nfe_choice_dest)"
-msgstr "CNPJ/CPF/idEstrangeiro (nfe_choice_dest)"
+msgid "CNPJ/CPF/idEstrangeiro"
+msgstr "CNPJ/CPF/idEstrangeiro"
 
 #. module: l10n_br_nfe
 #: model_terms:ir.ui.view,arch_db:l10n_br_nfe.report_danfe_nfce
@@ -760,6 +834,11 @@ msgstr ""
 "e o conteúdo do campo no xTexto"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_obsCont
+msgid "Campo de uso livre do contribuinte"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_obsCont
 msgid ""
 "Campo de uso livre do contribuinte\n"
@@ -769,11 +848,6 @@ msgstr ""
 "Campo de uso livre do contribuinte\n"
 "informar o nome do campo no atributo xCampo\n"
 "e o conteúdo do campo no xTexto"
-
-#. module: l10n_br_nfe
-#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_obsCont
-msgid "Campo de uso livre do contribuinte (nfe_obsCont)"
-msgstr "Campo de uso livre do contribuinte (nfe_obsCont)"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_veicprod__nfe40_cilin
@@ -947,8 +1021,9 @@ msgstr "Empresa"
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_xCpl
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_xCpl
-msgid "Complemento (nfe_xCpl)"
-msgstr "Complemento (nfe_xCpl)"
+#, fuzzy
+msgid "Complemento"
+msgstr "Complemento"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_veicprod__nfe40_condVeic
@@ -1063,6 +1138,13 @@ msgstr "Cor do veículo"
 #: model:ir.model.fields,help:l10n_br_nfe.field_nfe_40_veicprod__nfe40_cCor
 msgid "Cor do veículo (código de cada montadora)"
 msgstr "Cor do veículo (código de cada montadora)"
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid ""
+"Correction letter %(sequence)s refused. Code: %(code)s. Reason: %(response)s"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_nfe_danfe_profile__font_type__courier
@@ -1268,6 +1350,28 @@ msgstr ""
 "4 - Simples Nacional - Microempreendedor individual - MEI"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_cAtivSN
+msgid "Código de atividade do Simples Nacional"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_cAtivSN
+msgid ""
+"Código de atividade do Simples Nacional:\n"
+"01 - Revenda de mercadorias, venda de mercadorias industrializadas pelo "
+"contribuinte - Anexo I.\n"
+"02 - Operações com os demais bens materiais, sem incidência de ICMS – Anexo "
+"I.\n"
+"03 - Venda de mercadorias industrializadas pelo contribuinte, com "
+"industrialização incentivada na Zona Franca de Manaus - Anexo II.\n"
+"04 - Operações com os demais bens materiais, com industrialização "
+"incentivada na Zona Franca de Manaus, sem incidência de ICMS - Anexo II.\n"
+"90 - Operações não Tributáveis.\n"
+"Observação: informar somente quando o emitente for optante do Simples "
+"Nacional ou estiver com opção pendente."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_comb__nfe40_CODIF
 msgid "Código de autorização / registro"
 msgstr "Código de autorização / registro"
@@ -1382,8 +1486,8 @@ msgstr ""
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_cMun
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_cMun
-msgid "Código do município (nfe_cMun)"
-msgstr "Código do município (nfe_cMun)"
+msgid "Código do município"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_res_partner__nfe40_cMun
@@ -1450,8 +1554,8 @@ msgstr "Código indicador do local da operação de fornecimento"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_cNF
-msgid "Código numérico que compõe a Chave (nfe_cNF)"
-msgstr "Código numérico que compõe a chave (nfe_cNF)"
+msgid "Código numérico que compõe a Chave"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_cNF
@@ -1497,6 +1601,11 @@ msgid "DANFE Profiles"
 msgstr "Perfis do DANFE"
 
 #. module: l10n_br_nfe
+#: model:ir.actions.report,name:l10n_br_nfe.report_danfe_etiqueta
+msgid "DANFE Simplificado - Etiqueta"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_fiscal_document__danfe_layout__3
 #: model:ir.model.fields.selection,name:l10n_br_nfe.selection__res_company__nfe_danfe_layout__3
 msgid "DANFE Simplificado;"
@@ -1539,8 +1648,8 @@ msgstr "Dados do recibo do lote"
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_enderDest
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_enderDest
-msgid "Dados do endereço (nfe_enderDest)"
-msgstr "Dados do endereço (nfe_enderDest)"
+msgid "Dados do endereço"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_reboque
@@ -1884,11 +1993,27 @@ msgid "Display Lot Data"
 msgstr "Exibir dados do lote"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_ir_actions_report__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_cfop__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_import_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_related__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_supplement__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_type__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_invalidate_number__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_ncm__display_name
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_autxml__display_name
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__display_name
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_import_xml_products__display_name
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_md_event__display_name
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_recipient_manifestation_event_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_product_product__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_product_supplierinfo__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_company__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__display_name
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_uom_uom__display_name
 msgid "Display Name"
 msgstr "Nome exibido"
 
@@ -1906,6 +2031,21 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__display_product_additional_info
 msgid "Display Product Additional Info"
 msgstr "Exibir informações adicionais do produto"
+
+#. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.danfe_profile_form
+msgid "Display the Delivery Address"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.danfe_profile_form
+msgid "Display the Items"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.danfe_profile_form
+msgid "Display the Total"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_veicprod__nfe40_dist
@@ -1988,8 +2128,8 @@ msgstr "Emissão de avulsa, informar os dados do Fisco emitente"
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe40_emit
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move__nfe40_emit
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_emit
-msgid "Emit (nfe_emit)"
-msgstr "Emitente (nfe_emit)"
+msgid "Emit"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model_terms:ir.ui.view,arch_db:l10n_br_nfe.report_danfe_nfce
@@ -2024,8 +2164,8 @@ msgstr "Endereço completo"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_company__nfe40_enderEmit
-msgid "Endereço do emitente (nfe_enderEmit)"
-msgstr "Endereço do emitente (nfe_enderEmit)"
+msgid "Endereço do emitente"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe40_entrega
@@ -2357,13 +2497,13 @@ msgstr "Grupo de cartões, PIX, boletos e outros pagamentos eletrônicos"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_gCompraGov
-msgid "Grupo de Compras Governamentais (nfe_gCompraGov)"
-msgstr "Grupo de compras governamentais (nfe_gCompraGov)"
+msgid "Grupo de Compras Governamentais"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_infPAA
-msgid "Grupo de Informação do Provedor (nfe_infPAA)"
-msgstr "Grupo de informação do provedor (nfe_infPAA)"
+msgid "Grupo de Informação do Provedor"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model,name:l10n_br_nfe.model_nfe_40_infpaa
@@ -2502,6 +2642,11 @@ msgstr ""
 "florestal."
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_paper_height
+msgid "Height of the label paper in mm."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model_terms:ir.actions.act_window,help:l10n_br_nfe.nfe_document_action
 msgid "Here you can create NF-es"
 msgstr "Aqui você pode criar NF-es"
@@ -2591,6 +2736,11 @@ msgid "ICMSPart"
 msgstr "ICMSPart"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_fiscal_document_line__nfe40_choice_icms__nfe40_icmsprevistopagtoantecip
+msgid "ICMSPrevistoPagtoAntecip"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_fiscal_document_line__nfe40_choice_icms__nfe40_icmssn101
 msgid "ICMSSN101"
 msgstr "ICMSSN101"
@@ -2621,11 +2771,27 @@ msgid "ICMSST"
 msgstr "ICMSST"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_ir_actions_report__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_cfop__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_import_wizard__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_related__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_supplement__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_type__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_invalidate_number__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_ncm__id
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_autxml__id
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__id
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_import_xml_products__id
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_md_event__id
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_recipient_manifestation_event_wizard__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_product_product__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_product_supplierinfo__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_company__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_config_settings__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__id
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_uom_uom__id
 msgid "ID"
 msgstr "ID"
 
@@ -2860,6 +3026,12 @@ msgstr ""
 "da NF-e"
 
 #. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/wizards/document_import_wizard.py:0
+msgid "Incorrect fiscal document model! Accepted one is %s"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_procref__nfe40_nProc
 msgid "Indentificador do processo ou ato"
 msgstr "Indentificador do processo ou ato"
@@ -2935,9 +3107,15 @@ msgid "Indicador"
 msgstr "Indicador"
 
 #. module: l10n_br_nfe
-#: model:ir.model.fields,help:l10n_br_nfe.field_nfe_40_detpag__nfe40_indPag
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_detpag__nfe40_indPag
 msgid "Indicador da Forma de Pagamento"
 msgstr "Indicador da forma de pagamento"
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_nfe_40_detpag__nfe40_indPag
+msgid ""
+"Indicador da Forma de Pagamento:0-Pagamento à Vista;1-Pagamento à Prazo;"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_indIEDest
@@ -2970,11 +3148,6 @@ msgstr "Indicador de incentivo fiscal"
 #: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_indIncentivo
 msgid "Indicador de Incentivo Fiscal. 1=Sim; 2=Não"
 msgstr "Indicador de Incentivo Fiscal. 1=Sim; 2=Não"
-
-#. module: l10n_br_nfe
-#: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_detpag__nfe40_indPag
-msgid "Indicador de Pagamento"
-msgstr "Indicador de pagamento"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_indBemMovelUsado
@@ -3151,8 +3324,8 @@ msgstr "Informação do pedido"
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe40_infAdFisco
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move__nfe40_infAdFisco
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_infAdFisco
-msgid "Informações adicionais de interesse (nfe_infAdFisco)"
-msgstr "Informações adicionais de interesse (nfe_infAdFisco)"
+msgid "Informações adicionais de interesse"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_account_bank_statement_line__nfe40_infAdFisco
@@ -3197,6 +3370,16 @@ msgid "Informações da Nota Fiscal eletrônica"
 msgstr "Informações da nota fiscal eletrônica"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_gPgtoVinc
+msgid "Informações da Vinculação"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_gPgtoVinc
+msgid "Informações da Vinculação com a Transação de Pagamento"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_compra
 msgid "Informações de compras"
 msgstr "Informações de compras"
@@ -3226,8 +3409,8 @@ msgstr "Informações de registro aquisições de cana"
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe40_infRespTec
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move__nfe40_infRespTec
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_infRespTec
-msgid "Informações do Responsável Técnico (nfe_infRespTec)"
-msgstr "Informações do responsável técnico (nfe_infRespTec)"
+msgid "Informações do Responsável Técnico"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_account_bank_statement_line__nfe40_infRespTec
@@ -3291,8 +3474,8 @@ msgstr "Inscrição estadual (v2.0)"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_company__nfe40_IE
-msgid "Inscrição Estadual do Emitente (nfe_IE)"
-msgstr "Inscrição estadual do emitente (nfe_IE)"
+msgid "Inscrição Estadual do Emitente"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_company__nfe40_IM
@@ -3315,6 +3498,12 @@ msgid "Inscrição do emitente na Suframa"
 msgstr "Inscrição do emitente na SUFRAMA"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_ISUF
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_ISUF
+msgid "Inscrição na SUFRAMA"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_res_partner__nfe40_ISUF
 #: model:ir.model.fields,help:l10n_br_nfe.field_res_users__nfe40_ISUF
 msgid ""
@@ -3325,12 +3514,6 @@ msgstr ""
 "Inscrição na SUFRAMA (obrigatório nas operações com as áreas com benefícios "
 "de incentivos fiscais sob controle da SUFRAMA) PL_005d - 11/08/09 - alterado "
 "para aceitar 8 ou 9 dígitos"
-
-#. module: l10n_br_nfe
-#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_ISUF
-#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_ISUF
-msgid "Inscrição na SUFRAMA (nfe_ISUF)"
-msgstr "Inscrição na SUFRAMA (nfe_ISUF)"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_import_xml_products__ncm_internal
@@ -3376,6 +3559,56 @@ msgid "Justificativa da entrada"
 msgstr "Justificativa da entrada"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_margin_bottom
+msgid "Label Bottom Margin"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_display_delivery_address
+msgid "Label Displays the Delivery Address"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_display_items
+msgid "Label Displays the Items"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_display_total
+msgid "Label Displays the Total"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_margin_left
+msgid "Label Left Margin"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.danfe_profile_form
+msgid "Label Margins (mm)"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_paper_height
+msgid "Label Paper Height"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_paper_width
+msgid "Label Paper Width"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_margin_right
+msgid "Label Right Margin"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_margin_top
+msgid "Label Top Margin"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_autxml__write_uid
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__write_uid
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_import_xml_products__write_uid
@@ -3409,6 +3642,11 @@ msgid "Left margin in mm."
 msgstr "Margem esquerda em mm."
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_margin_left
+msgid "Left margin of the label in mm."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_xLocExporta
 msgid "Local de Embarque ou de transposição"
 msgstr "Local de embarque ou de transposição"
@@ -3436,8 +3674,8 @@ msgstr "Logotipo impresso no canto inferior direito de cada página do DANFE."
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_xLgr
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_xLgr
-msgid "Logradouro (nfe_xLgr)"
-msgstr "Logradouro (nfe_xLgr)"
+msgid "Logradouro"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__lot_prefix
@@ -3723,6 +3961,14 @@ msgid "NF-e Version"
 msgstr "Versão da NF-e"
 
 #. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid ""
+"NF-e credit or debit note:\n"
+"%(errors)s"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_nfe_md_event__document_type__nfce
 msgid "NFC-e"
 msgstr "NFC-e"
@@ -3814,6 +4060,14 @@ msgstr "Natureza da operação"
 #: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_document_form_inherit
 msgid "Nf-e Environment:"
 msgstr "Ambiente da NF-e:"
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid ""
+"Nf-e environment: %(environment)s cannot be different from what is "
+"configured in the company: %(company_environment)s"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe_dhCont
@@ -3979,8 +4233,8 @@ msgstr "Nenhum arquivo xml foi encontrado."
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_xFant
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_xFant
-msgid "Nome Fantasia (nfe_xFant)"
-msgstr "Nome fantasia (nfe_xFant)"
+msgid "Nome Fantasia"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_avulsa__nfe40_xAgente
@@ -3990,8 +4244,8 @@ msgstr "Nome do agente"
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_xMun
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_xMun
-msgid "Nome do município (nfe_xMun)"
-msgstr "Nome do município (nfe_xMun)"
+msgid "Nome do município"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_res_partner__nfe40_xMun
@@ -4002,13 +4256,13 @@ msgstr "Nome do município, informar EXTERIOR para operações com o exterior."
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_xPais
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_xPais
-msgid "Nome do país (nfe_xPais)"
-msgstr "Nome do país (nfe_xPais)"
+msgid "Nome do país"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_company__nfe40_xFant
-msgid "Nome fantasia (nfe_xFant)"
-msgstr "Nome fantasia (nfe_xFant)"
+msgid "Nome fantasia"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_NVE
@@ -4081,15 +4335,11 @@ msgid "Não realizado"
 msgstr "Não realizado"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_nro
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_nro
 #: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_document_form_inherit
 msgid "Número"
 msgstr "Número"
-
-#. module: l10n_br_nfe
-#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_nro
-#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_nro
-msgid "Número (nfe_nro)"
-msgstr "Número (nfe_nro)"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_adi__nfe40_nAdicao
@@ -4333,6 +4583,24 @@ msgstr ""
 "Colegiada da ANVISA (RDC)."
 
 #. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "Only a NF-e (model 55) can be a credit or debit note."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "Only a credit note can have a credit note type."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "Only a debit note can have a debit note type."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_nfe_md_event__event_type__nao_realizado
 msgid "Operação não Realizada"
 msgstr "Operação não realizada"
@@ -4406,6 +4674,16 @@ msgstr "PISQtde"
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_Id
 msgid "PL_005d - 11/08/09 - validação do Id"
 msgstr "PL_005d - 11/08/09 - validação do Id"
+
+#. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.danfe_profile_form
+msgid "Paper Height (mm)"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.danfe_profile_form
+msgid "Paper Width (mm)"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_document_form_inherit
@@ -4653,6 +4931,12 @@ msgid "Placa do veículo (NT2011/004)"
 msgstr "Placa do veículo (NT2011/004)"
 
 #. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "Please enter a justification that is at least 15 characters long."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__receipt_position
 msgid ""
 "Position of the receipt (canhoto) in portrait DANFEs. Landscape DANFEs "
@@ -4707,6 +4991,19 @@ msgstr ""
 "ao consumidor) na descrição do produto."
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_display_delivery_address
+msgid ""
+"Print the delivery address in the label: the address of the recipient, or "
+"the one of the delivery group (entrega) when the NF-e has one."
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_display_items
+msgid ""
+"Print the list of products in the label, as far as they fit in the page."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__display_partner_order
 msgid ""
 "Print the partner's order number and item (xPed and nItemPed) in the product "
@@ -4721,6 +5018,13 @@ msgid ""
 msgstr ""
 "Imprime as informações adicionais do produto (infAdProd) na descrição do "
 "produto."
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_display_total
+msgid ""
+"Print the total amount of the NF-e in the label. Optional since the NT "
+"2020.004 v1.10."
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__display_lot
@@ -5111,6 +5415,11 @@ msgid "Right margin in mm."
 msgstr "Margem direita em mm."
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_margin_right
+msgid "Right margin of the label in mm."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__display_pis_cofins
 msgid "Select whether PIS and COFINS should be displayed in DANFE."
 msgstr "Selecione se o PIS e a COFINS devem ser exibidos no DANFE."
@@ -5126,6 +5435,12 @@ msgstr "Sem geração de DANFE;"
 #: model_terms:ir.ui.view,arch_db:l10n_br_nfe.nfe_res_company_form
 msgid "Separate NF-e Send and Consult"
 msgstr "Separar envio e consulta da NF-e"
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "Sequence %(sequence)s, protocol %(protocol)s: %(response)s"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_veicprod__nfe40_nSerie
@@ -5161,6 +5476,18 @@ msgid "Set nf-e default version used to create new NF-e documents"
 msgstr "Define a versão padrão da NF-e usada ao criar novos documentos NF-e"
 
 #. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "Set the credit note type."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "Set the debit note type."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_tveiculo__nfe40_UF
 msgid "Sigla da UF"
 msgstr "Sigla da UF"
@@ -5194,6 +5521,11 @@ msgstr "Sigla da UF para qual é devido o ICMS ST da operação."
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_avulsa__nfe40_UF
 msgid "Sigla da Unidade da Federação"
 msgstr "Sigla da Unidade da Federação"
+
+#. module: l10n_br_nfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_nfe.danfe_profile_form
+msgid "Simplified DANFE - Label"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields.selection,name:l10n_br_nfe.selection__l10n_br_nfe_danfe_profile__font_size__small
@@ -5270,15 +5602,11 @@ msgstr "TROCO"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_avulsa__nfe40_fone
-msgid "Telefone"
-msgstr "Telefone"
-
-#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_company__nfe40_fone
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_partner__nfe40_fone
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_res_users__nfe40_fone
-msgid "Telefone (nfe_fone)"
-msgstr "Telefone (nfe_fone)"
+msgid "Telefone"
+msgstr "Telefone"
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_res_company__nfe40_fone
@@ -5331,6 +5659,40 @@ msgstr "Texto com o QR-Code impresso"
 #: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document_supplement__nfe40_qrCode
 msgid "Texto com o QR-Code impresso no DANFE NFC-e"
 msgstr "Texto com o QR-Code impresso no DANFE NFC-e"
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/danfe_profile.py:0
+msgid ""
+"The DANFE Simplificado - Etiqueta requires paper at least %(width)s mm wide "
+"(NT 2020.004)."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "The correction letter is not allowed for NFC-e documents."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "The credit note type 02 can only be used from 2029."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "The document date does not match the date in the document key."
+msgstr ""
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid ""
+"The product %(product)s must have a default code or the product code line "
+"field (nfe40_cProd) should be filled."
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_nfe_40_di__nfe40_UFDesemb
@@ -5456,6 +5818,26 @@ msgid "Tipo de Produto"
 msgstr "Tipo de produto"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_res_company__nfe40_tpRegimeIBSCBS
+msgid "Tipo de Regime de Apuração do IBS"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_res_company__nfe40_tpRegimeIBSCBS
+msgid ""
+"Tipo de Regime de Apuração do IBS e da CBS:\n"
+"1 - Contribuinte do Simples Nacional (CRT=1 ou 2) com opção pelo regime "
+"regular do IBS e da CBS;\n"
+"2 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT='1-"
+"Simples Nacional' sem regime regular do IBS e da CBS;\n"
+"3 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo CRT='2-"
+"Simples Nacional, excesso sublimite de receita bruta' sem regime regular do "
+"IBS e da CBS;\n"
+"4 - Contribuinte do Regime Normal (CRT=3) com opção pendente pelo Simples "
+"Nacional (CRT=1 ou 2), com regime regular do IBS e da CBS."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move_line__nfe40_choice_cofinsoutr
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_choice_cofinsoutr
 msgid "Tipo de Tributação do COFINS"
@@ -5539,6 +5921,12 @@ msgstr ""
 "15 - Convênio ICMS."
 
 #. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/models/document.py:0
+msgid "To Generate EDoc Key, you need to fill the %s field."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,help:l10n_br_nfe.field_res_company__nfce_csc_token
 msgid ""
 "Token CSC (Código de Segurança do Contribuinte) fornecido pela SEFAZ para a "
@@ -5559,6 +5947,11 @@ msgid "Top margin in mm."
 msgstr "Margem superior em mm."
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_margin_top
+msgid "Top margin of the label in mm."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_import_xml_products__total
 msgid "Total"
 msgstr "Total"
@@ -5572,8 +5965,8 @@ msgstr "Total anterior"
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe40_vBCIBSCBS
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move__nfe40_vBCIBSCBS
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vBCIBSCBS
-msgid "Total Base de Calculo IBS/CBS (nfe_vBCIBSCBS)"
-msgstr "Total da base de cálculo do IBS/CBS (nfe_vBCIBSCBS)"
+msgid "Total Base de Calculo IBS/CBS"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_cana__nfe40_qTotGer
@@ -5843,6 +6236,26 @@ msgid "Valor Líquido"
 msgstr "Valor líquido"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_vUnComLiq
+msgid "Valor Líquido Unitário do Produto"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_vUnComLiq
+msgid "Valor Líquido Unitário do Produto ou Serviço (sem tributos)"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_vProdLiq
+msgid "Valor Líquido do Produto ou Serviço"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_vProdLiq
+msgid "Valor Líquido do Produto ou Serviço (sem tributos)"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_nfe_40_cana__nfe40_vLiqFor
 msgid "Valor Líquido dos fornecimentos"
 msgstr "Valor líquido dos fornecimentos"
@@ -5890,6 +6303,16 @@ msgstr "Valor retido de PIS"
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vServ
 msgid "Valor Total"
 msgstr "Valor Total"
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vProdLiqTot
+msgid "Valor Total Líquido dos Produtos"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vProdLiqTot
+msgid "Valor Total Líquido dos Produtos ou Serviços (sem tributos)"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vISSRet
@@ -6287,6 +6710,16 @@ msgid "Valor do ICMS monofásico retido anteriormente"
 msgstr "Valor do ICMS monofásico retido anteriormente"
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_vICMSPrevisto
+msgid "Valor do ICMS que incidirá no momento"
+msgstr ""
+
+#. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_vICMSPrevisto
+msgid "Valor do ICMS que incidirá no momento do fornecimento futuro"
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move_line__nfe40_vFCPUFDest
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document_line__nfe40_vFCPUFDest
 msgid "Valor do ICMS relativo ao Fundo"
@@ -6439,8 +6872,8 @@ msgstr "Valor total"
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe40_vCBS
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move__nfe40_vCBS
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vCBS
-msgid "Valor total da CBS (nfe_vCBS)"
-msgstr "Valor total da CBS (nfe_vCBS)"
+msgid "Valor total da CBS"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_qBCMono
@@ -6470,22 +6903,22 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe40_vIBS
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move__nfe40_vIBS
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vIBS
-msgid "Valor total do IBS (nfe_vIBS)"
-msgstr "Valor total do IBS (nfe_vIBS)"
+msgid "Valor total do IBS"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe40_vIBSUF
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move__nfe40_vIBSUF
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vIBSUF
-msgid "Valor total do IBS Estadual (nfe_vIBSUF)"
-msgstr "Valor total do IBS estadual (nfe_vIBSUF)"
+msgid "Valor total do IBS Estadual"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe40_vIBSMun
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_move__nfe40_vIBSMun
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_fiscal_document__nfe40_vIBSMun
-msgid "Valor total do IBS Municipal (nfe_vIBSMun)"
-msgstr "Valor total do IBS municipal (nfe_vIBSMun)"
+msgid "Valor total do IBS Municipal"
+msgstr ""
 
 #. module: l10n_br_nfe
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_account_bank_statement_line__nfe40_vICMSUFDest
@@ -6705,6 +7138,13 @@ msgstr ""
 "e. Sem essa verificação, podem ocorrer erros de transmissão ou rejeições."
 
 #. module: l10n_br_nfe
+#: model:ir.model.fields,help:l10n_br_nfe.field_l10n_br_nfe_danfe_profile__etiqueta_paper_width
+msgid ""
+"Width of the label paper in mm. The NT 2020.004 requires at least 55 mm; 100 "
+"x 150 mm is the usual shipping label format."
+msgstr ""
+
+#. module: l10n_br_nfe
 #: model:ir.model,name:l10n_br_nfe.model_nfe_recipient_manifestation_event_wizard
 msgid "Wizard to manifest"
 msgstr "Assistente de manifestação"
@@ -6728,6 +7168,12 @@ msgstr "Código NCM no XML"
 #: model:ir.model.fields,field_description:l10n_br_nfe.field_l10n_br_nfe_import_xml_products__product_code
 msgid "XML Product Code"
 msgstr "Código do produto no XML"
+
+#. module: l10n_br_nfe
+#. odoo-python
+#: code:addons/l10n_br_nfe/report/ir_actions_report.py:0
+msgid "You can only print a DANFE Simplificado - Etiqueta of a NFe(55)."
+msgstr ""
 
 #. module: l10n_br_nfe
 #. odoo-python
@@ -7214,6 +7660,102 @@ msgstr "xTexto"
 msgid "Órgão emitente"
 msgstr "Órgão emitente"
 
+#~ msgid "CEP (nfe_CEP)"
+#~ msgstr "CEP (nfe_CEP)"
+
+#~ msgid "CNPJ or CPF (nfe_choice_transporta)"
+#~ msgstr "CNPJ ou CPF (nfe_choice_transporta)"
+
+#~ msgid "CNPJ ou CPF? (nfe_choice_emit)"
+#~ msgstr "CNPJ ou CPF? (nfe_choice_emit)"
+
+#~ msgid "CNPJ/CPF do Emitente (nfe_choice_emit)"
+#~ msgstr "CNPJ/CPF do emitente (nfe_choice_emit)"
+
+#~ msgid "CNPJ/CPF do Parceiro (nfe_choice_tlocal)"
+#~ msgstr "CNPJ/CPF do parceiro (nfe_choice_tlocal)"
+
+#~ msgid "CNPJ/CPF/idEstrangeiro (nfe_choice_dest)"
+#~ msgstr "CNPJ/CPF/idEstrangeiro (nfe_choice_dest)"
+
+#~ msgid "Campo de uso livre do contribuinte (nfe_obsCont)"
+#~ msgstr "Campo de uso livre do contribuinte (nfe_obsCont)"
+
+#~ msgid "Complemento (nfe_xCpl)"
+#~ msgstr "Complemento (nfe_xCpl)"
+
+#~ msgid "Código do município (nfe_cMun)"
+#~ msgstr "Código do município (nfe_cMun)"
+
+#~ msgid "Código numérico que compõe a Chave (nfe_cNF)"
+#~ msgstr "Código numérico que compõe a chave (nfe_cNF)"
+
+#~ msgid "Dados do endereço (nfe_enderDest)"
+#~ msgstr "Dados do endereço (nfe_enderDest)"
+
+#~ msgid "Emit (nfe_emit)"
+#~ msgstr "Emitente (nfe_emit)"
+
+#~ msgid "Endereço do emitente (nfe_enderEmit)"
+#~ msgstr "Endereço do emitente (nfe_enderEmit)"
+
+#~ msgid "Grupo de Compras Governamentais (nfe_gCompraGov)"
+#~ msgstr "Grupo de compras governamentais (nfe_gCompraGov)"
+
+#~ msgid "Grupo de Informação do Provedor (nfe_infPAA)"
+#~ msgstr "Grupo de informação do provedor (nfe_infPAA)"
+
+#~ msgid "Indicador de Pagamento"
+#~ msgstr "Indicador de pagamento"
+
+#~ msgid "Informações adicionais de interesse (nfe_infAdFisco)"
+#~ msgstr "Informações adicionais de interesse (nfe_infAdFisco)"
+
+#~ msgid "Informações do Responsável Técnico (nfe_infRespTec)"
+#~ msgstr "Informações do responsável técnico (nfe_infRespTec)"
+
+#~ msgid "Inscrição Estadual do Emitente (nfe_IE)"
+#~ msgstr "Inscrição estadual do emitente (nfe_IE)"
+
+#~ msgid "Inscrição na SUFRAMA (nfe_ISUF)"
+#~ msgstr "Inscrição na SUFRAMA (nfe_ISUF)"
+
+#~ msgid "Logradouro (nfe_xLgr)"
+#~ msgstr "Logradouro (nfe_xLgr)"
+
+#~ msgid "Nome Fantasia (nfe_xFant)"
+#~ msgstr "Nome fantasia (nfe_xFant)"
+
+#~ msgid "Nome do município (nfe_xMun)"
+#~ msgstr "Nome do município (nfe_xMun)"
+
+#~ msgid "Nome do país (nfe_xPais)"
+#~ msgstr "Nome do país (nfe_xPais)"
+
+#~ msgid "Nome fantasia (nfe_xFant)"
+#~ msgstr "Nome fantasia (nfe_xFant)"
+
+#~ msgid "Número (nfe_nro)"
+#~ msgstr "Número (nfe_nro)"
+
+#~ msgid "Telefone (nfe_fone)"
+#~ msgstr "Telefone (nfe_fone)"
+
+#~ msgid "Total Base de Calculo IBS/CBS (nfe_vBCIBSCBS)"
+#~ msgstr "Total da base de cálculo do IBS/CBS (nfe_vBCIBSCBS)"
+
+#~ msgid "Valor total da CBS (nfe_vCBS)"
+#~ msgstr "Valor total da CBS (nfe_vCBS)"
+
+#~ msgid "Valor total do IBS (nfe_vIBS)"
+#~ msgstr "Valor total do IBS (nfe_vIBS)"
+
+#~ msgid "Valor total do IBS Estadual (nfe_vIBSUF)"
+#~ msgstr "Valor total do IBS estadual (nfe_vIBSUF)"
+
+#~ msgid "Valor total do IBS Municipal (nfe_vIBSMun)"
+#~ msgstr "Valor total do IBS municipal (nfe_vIBSMun)"
+
 #~ msgid "CEST"
 #~ msgstr "CEST"
 
@@ -7231,28 +7773,6 @@ msgstr "Órgão emitente"
 
 #~ msgid "Bairro"
 #~ msgstr "Bairro"
-
-#~ msgid "CEP"
-#~ msgstr "CEP"
-
-#~ msgid "CNPJ or CPF"
-#~ msgstr "CNPJ ou CPF"
-
-#~ msgid "CNPJ ou CPF?"
-#~ msgstr "CNPJ ou CPF?"
-
-#~ msgid "CNPJ/CPF do Emitente"
-#~ msgstr "CNPJ/CPF do Emitente"
-
-#~ msgid "CNPJ/CPF do Parceiro"
-#~ msgstr "CNPJ/CPF do Parceiro"
-
-#~ msgid "CNPJ/CPF/idEstrangeiro"
-#~ msgstr "CNPJ/CPF/idEstrangeiro"
-
-#, fuzzy
-#~ msgid "Complemento"
-#~ msgstr "Complemento"
 
 #~ msgid "Id"
 #~ msgstr "Id"
@@ -7475,10 +7995,6 @@ msgstr "Órgão emitente"
 
 #~ msgid "The full name of the country."
 #~ msgstr "Nome completo do país."
-
-#, python-format
-#~ msgid "Authorization Protocol Not Found!"
-#~ msgstr "Protocolo de Autorização Não Encontrado!"
 
 #~ msgid "ICMS/II/IPI/ISSQN"
 #~ msgstr "ICMS/II/IPI/ISSQN"

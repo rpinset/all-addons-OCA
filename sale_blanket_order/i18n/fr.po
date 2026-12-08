@@ -6,15 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 15.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2022-09-16 09:05+0000\n"
-"Last-Translator: ClementChaumienneC2C <clement.chaumienne@camptocamp.com>\n"
+"PO-Revision-Date: 2026-12-07 14:46+0000\n"
+"Last-Translator: Ricardoalso <ricardo.almeidasoares@camptocamp.com>\n"
 "Language-Team: none\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.3.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: sale_blanket_order
 #. odoo-python
@@ -78,7 +78,7 @@ msgstr "<strong>Total</strong>"
 #. module: sale_blanket_order
 #: model_terms:ir.ui.view,arch_db:sale_blanket_order.report_blanketorder_document
 msgid "<strong>Validity Period:</strong>"
-msgstr ""
+msgstr "<strong>Période de validité :</strong>"
 
 #. module: sale_blanket_order
 #: model_terms:ir.ui.view,arch_db:sale_blanket_order.report_blanketorder_document
@@ -145,13 +145,13 @@ msgstr "Un document de vente ne peut pas être vide"
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order_line__analytic_distribution
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order_wizard_line__analytic_distribution
 msgid "Analytic Distribution"
-msgstr ""
+msgstr "Distribution analytique"
 
 #. module: sale_blanket_order
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order_line__analytic_precision
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order_wizard_line__analytic_precision
 msgid "Analytic Precision"
-msgstr ""
+msgstr "Précision Analytique"
 
 #. module: sale_blanket_order
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order__message_attachment_count
@@ -227,6 +227,9 @@ msgid ""
 "Cannot confirm order %(name)s as one of the lines refers to a blanket order "
 "that has no remaining quantity."
 msgstr ""
+"Impossible de valider la commande %(name)s, car l'une des lignes fait "
+"référence à une commande cadre ouverte dont la quantité disponible est "
+"épuisée."
 
 #. module: sale_blanket_order
 #: model_terms:ir.actions.act_window,help:sale_blanket_order.act_open_blanket_order_view
@@ -328,7 +331,7 @@ msgstr "Description"
 #. module: sale_blanket_order
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_order__disable_adding_lines
 msgid "Disable Adding Lines"
-msgstr ""
+msgstr "Désactiver l'ajout de lignes"
 
 #. module: sale_blanket_order
 #: model:ir.model.fields,field_description:sale_blanket_order.field_res_config_settings__group_blanket_disable_adding_lines
@@ -361,7 +364,7 @@ msgstr "Type d'affichage"
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order_line__distribution_analytic_account_ids
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order_wizard_line__distribution_analytic_account_ids
 msgid "Distribution Analytic Account"
-msgstr ""
+msgstr "Compte analytique de distribution"
 
 #. module: sale_blanket_order
 #: model:ir.model.fields.selection,name:sale_blanket_order.selection__sale_blanket_order__state__done
@@ -565,7 +568,7 @@ msgstr "Nombre d'erreurs"
 #: model:ir.model.fields,help:sale_blanket_order.field_sale_blanket_order__message_needaction_counter
 #: model:ir.model.fields,help:sale_blanket_order.field_sale_blanket_order_line__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Nombre de messages nécessitant une intervention"
 
 #. module: sale_blanket_order
 #: model:ir.model.fields,help:sale_blanket_order.field_sale_blanket_order__message_has_error_counter
@@ -661,7 +664,7 @@ msgstr "Liste de prix"
 #. module: sale_blanket_order
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order_line__pricelist_item_id
 msgid "Pricelist Item"
-msgstr ""
+msgstr "Elément de liste de prix"
 
 #. module: sale_blanket_order
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order__product_id
@@ -679,7 +682,7 @@ msgstr "Commande Achat"
 #. module: sale_blanket_order
 #: model_terms:ir.ui.view,arch_db:sale_blanket_order.sale_blanket_order_line_form
 msgid "Qty"
-msgstr ""
+msgstr "Qté"
 
 #. module: sale_blanket_order
 #. odoo-python
@@ -724,7 +727,7 @@ msgstr "Utilisateur Responsable"
 #. odoo-python
 #: code:addons/sale_blanket_order/wizard/create_sale_orders.py:0
 msgid "Sale Blanket Order %(name)s is not open"
-msgstr ""
+msgstr "Commande cadre %(name)s n'est pas ouverte"
 
 #. module: sale_blanket_order
 #: model_terms:ir.ui.view,arch_db:sale_blanket_order.sale_blanket_order_line_form
@@ -897,6 +900,8 @@ msgstr "La vente a déjà été effectuée."
 msgid ""
 "The validity start date must be earlier than or equal to the validity date."
 msgstr ""
+"La date de début de validité doit être antérieure ou égale à la date de "
+"validité."
 
 #. module: sale_blanket_order
 #: model_terms:ir.ui.view,arch_db:sale_blanket_order.view_blanket_order_form
@@ -953,7 +958,7 @@ msgstr "TVA :"
 #. module: sale_blanket_order
 #: model_terms:ir.ui.view,arch_db:sale_blanket_order.view_blanket_order_form
 msgid "Validity"
-msgstr ""
+msgstr "Validité"
 
 #. module: sale_blanket_order
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order__validity_date
@@ -963,7 +968,7 @@ msgstr "Expiration"
 #. module: sale_blanket_order
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order__validity_start_date
 msgid "Validity Start Date"
-msgstr ""
+msgstr "Date de début de validité"
 
 #. module: sale_blanket_order
 #. odoo-python
@@ -981,7 +986,7 @@ msgstr "La date d'expiration doit être dans le futur"
 #. odoo-python
 #: code:addons/sale_blanket_order/models/blanket_orders.py:0
 msgid "Validity start date is mandatory"
-msgstr ""
+msgstr "La date de début de validité est obligatoire"
 
 #. module: sale_blanket_order
 #: model:ir.model.fields,field_description:sale_blanket_order.field_sale_blanket_order_wizard_line__partner_id
@@ -1040,6 +1045,8 @@ msgid ""
 "You can't create a sale order from blanket order %(name)s before its "
 "validity start date."
 msgstr ""
+"Vous ne pouvez pas créer de commande client à partir d'une commande cadre %"
+"(name)s avant sa date de début de validité."
 
 #. module: sale_blanket_order
 #. odoo-python

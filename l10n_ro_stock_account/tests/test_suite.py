@@ -9,7 +9,9 @@ from .test_ro_stock_avg import StockAvgCases
 from .test_ro_stock_fifo import StockFifoCases
 from .test_ro_stock_fifo_correction import FifoCorrectionCases
 from .test_ro_stock_fifo_multi_origin import FifoMultiOriginCases
+from .test_ro_stock_fifo_neg_compensation import FifoNegCompensationCases
 from .test_ro_stock_fifo_partial_delivery import FifoPartialDeliveryCases
+from .test_ro_stock_fifo_total_value import FifoTotalValueCases
 from .test_ro_stock_fifo_zero_qty import FifoZeroQtyCases
 from .test_stock_fifo_internal_transfer import FifoInternalTransferCases
 from .test_stock_location import StockLocationCases
@@ -22,7 +24,9 @@ class TestROStockAccount(
     FifoCorrectionCases,
     FifoMultiOriginCases,
     FifoPartialDeliveryCases,
+    FifoNegCompensationCases,
     FifoZeroQtyCases,
+    FifoTotalValueCases,
     FifoInternalTransferCases,
     StockLocationCases,
     FifoCompanyContextCases,

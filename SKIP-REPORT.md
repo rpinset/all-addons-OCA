@@ -1,8 +1,8 @@
 # Skipped repos — branch `19.0`
 
-Generated 2026-12-04 22:20 UTC
+Generated 2026-12-08 07:14 UTC
 
-Total skipped: **136**
+Total skipped: **135**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
@@ -46,7 +46,7 @@ Count: **33**
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
-Count: **103**
+Count: **102**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -105,7 +105,6 @@ Count: **103**
 | [l10n-slovenia](https://github.com/OCA/l10n-slovenia) | [19.0](https://github.com/OCA/l10n-slovenia/tree/19.0) | No directory with __manifest__.py at repo root |
 | [l10n-taiwan](https://github.com/OCA/l10n-taiwan) | [19.0](https://github.com/OCA/l10n-taiwan/tree/19.0) | No directory with __manifest__.py at repo root |
 | [l10n-turkey](https://github.com/OCA/l10n-turkey) | [19.0](https://github.com/OCA/l10n-turkey/tree/19.0) | No directory with __manifest__.py at repo root |
-| [l10n-ukraine](https://github.com/OCA/l10n-ukraine) | [19.0](https://github.com/OCA/l10n-ukraine/tree/19.0) | No directory with __manifest__.py at repo root |
 | [l10n-united-kingdom](https://github.com/OCA/l10n-united-kingdom) | [19.0](https://github.com/OCA/l10n-united-kingdom/tree/19.0) | No directory with __manifest__.py at repo root |
 | [l10n-uruguay](https://github.com/OCA/l10n-uruguay) | [19.0](https://github.com/OCA/l10n-uruguay/tree/19.0) | No directory with __manifest__.py at repo root |
 | [l10n-usa](https://github.com/OCA/l10n-usa) | [19.0](https://github.com/OCA/l10n-usa/tree/19.0) | No directory with __manifest__.py at repo root |

@@ -88,6 +88,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_category__display_name
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_product__display_name
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_template__display_name
+#: model:ir.model.fields,field_description:l10n_ro_stock_account.field_purchase_order__display_name
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_res_company__display_name
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_stock_location__display_name
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_stock_move__display_name
@@ -158,6 +159,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_category__id
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_product__id
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_product_template__id
+#: model:ir.model.fields,field_description:l10n_ro_stock_account.field_purchase_order__id
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_res_company__id
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_stock_location__id
 #: model:ir.model.fields,field_description:l10n_ro_stock_account.field_stock_move__id
@@ -351,6 +353,11 @@ msgid "Propagate Accounts"
 msgstr ""
 
 #. module: l10n_ro_stock_account
+#: model:ir.model,name:l10n_ro_stock_account.model_purchase_order
+msgid "Purchase Order"
+msgstr ""
+
+#. module: l10n_ro_stock_account
 #: model:ir.model.fields,help:l10n_ro_stock_account.field_stock_move__fifo_neg_pending_qty
 msgid ""
 "Quantity from a FIFO outgoing move that was valued at standard_price because"
@@ -474,6 +481,14 @@ msgstr ""
 msgid ""
 "The incoming stock move that triggered this FIFO negative stock compensation"
 " accounting entry."
+msgstr ""
+
+#. module: l10n_ro_stock_account
+#. odoo-python
+#: code:addons/l10n_ro_stock_account/models/fifo/stock_move.py:0
+msgid ""
+"The move %(move)s for %(product)s cannot be split per FIFO layer, so it "
+"cannot be valued."
 msgstr ""
 
 #. module: l10n_ro_stock_account

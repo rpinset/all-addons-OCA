@@ -445,9 +445,18 @@ class StockMove(models.Model):
         ro_internal_moves = ro_moves.filtered(
             lambda m: m.l10n_ro_move_type == "internal_transfer"
         )
-        ro_internal_moves._set_value()
+        # The value of a transfer is read off the purchase lines and their
+        # bills, which a warehouse user may not read: valuing is the system's
+        # job, not a right the user validating the transfer must hold.
+        ro_internal_moves.sudo()._set_value()
         res = super()._action_done(cancel_backorder=cancel_backorder)
-        for move in ro_moves:
+        # Selling a FIFO product across several layers splits the move per
+        # layer inside ``super()``: the new moves are in ``res`` only, and
+        # leaving them out skipped their extra entries altogether.
+        done_moves = ro_moves | res.filtered(
+            lambda m: m.is_l10n_ro_record and m.state == "done"
+        )
+        for move in done_moves:
             move._create_account_move_ro_extra()
         return res
 
@@ -467,6 +476,7 @@ class StockMove(models.Model):
     def _create_account_move_ro_extra(self):
         """Create account move for specific location or analytic."""
         account_moves = self.env["account.move"]
+        AccountMove = self.env["account.move"].sudo()
         for move in self:
             aml_vals_list = []
             if move._should_create_account_move():
@@ -475,7 +485,9 @@ class StockMove(models.Model):
                     account_list, aml_vals_list
                 )
                 if aml_vals_list:
-                    account_move = self.env["account.move"].create(
+                    # Like core ``_create_account_move``: whoever validates the
+                    # transfer (a warehouse user) needs no accounting rights.
+                    account_move = AccountMove.create(
                         {
                             "l10n_ro_extra_stock_move_id": move.id,
                             "journal_id": self.company_id.account_stock_journal_id.id,
@@ -612,19 +624,46 @@ class StockMove(models.Model):
                 return company_currency.round(aml.balance + rate_diff)
         return super()._get_value_from_bill(aml)
 
+    def _l10n_ro_notice_sale_value(self):
+        """Revenue of a delivery on notice: what the invoice will book on 707.
+
+        The notice books 418 = 707 now and the invoice reverses 418 later, so
+        the amount has to be the one the invoice will carry: without VAT and
+        after the line discount. ``price_unit`` is neither when the sale tax is
+        price-included (it holds the VAT) or the line has a discount, and the
+        418 left behind by the invoice would be exactly that difference.
+
+        The unit price is therefore taken from the line subtotal, and the moved
+        quantity is brought to the unit the line is sold in (a case of six, a
+        carton), since the move may count pieces.
+        """
+        self.ensure_one()
+        line = self.sale_line_id
+        qty = self.quantity
+        if (
+            self.product_uom
+            and line.product_uom_id
+            and self.product_uom != line.product_uom_id
+        ):
+            qty = self.product_uom._compute_quantity(qty, line.product_uom_id)
+        if line.product_uom_qty:
+            unit = line.price_subtotal / line.product_uom_qty
+        else:
+            price = line.price_unit * (1 - (line.discount or 0.0) / 100.0)
+            unit = line.tax_ids.compute_all(
+                price, line.currency_id, 1.0, product=line.product_id
+            )["total_excluded"]
+        return line.currency_id._convert(
+            unit * qty, self.company_id.currency_id, self.company_id, self.date
+        )
+
     def _get_l10n_ro_value(self, price_type):
         self.ensure_one()
         if price_type == "value":
             return self.value
         if price_type == "sale_price":
             if hasattr(self, "sale_line_id") and self.sale_line_id is not None:
-                sale_value = self.sale_line_id.currency_id._convert(
-                    self.sale_line_id.price_unit * self.quantity,
-                    self.company_id.currency_id,
-                    self.company_id,
-                    self.date,
-                )
-                return sale_value
+                return self._l10n_ro_notice_sale_value()
             else:
                 raise UserError(
                     self.env._(
@@ -701,10 +740,13 @@ class StockMove(models.Model):
                 "l10n_ro_usage_giving", False
             ):
                 continue
+            # A picking books a single entry for all its moves: the purchase
+            # line tells apart the lines of moves on the same product.
             debit_vals = {
                 "account_id": debit_acc.id,
                 "name": self.reference,
                 "product_id": self.product_id.id,
+                "purchase_line_id": self.purchase_line_id.id,
                 "quantity": self.product_qty,
                 "debit": value,
                 "credit": 0,
@@ -714,6 +756,7 @@ class StockMove(models.Model):
                 "account_id": credit_acc.id,
                 "name": self.reference,
                 "product_id": self.product_id.id,
+                "purchase_line_id": self.purchase_line_id.id,
                 "quantity": self.product_qty,
                 "debit": 0,
                 "credit": value,
