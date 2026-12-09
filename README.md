@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `15.0`
 
-Last build: **2026-12-08 07:09 UTC** (elapsed 112s)
+Last build: **2026-12-09 16:59 UTC** (elapsed 86s)
 
 - Repos integrated: **117**
 - Canonical modules: **2101**
@@ -18,7 +18,7 @@ Last build: **2026-12-08 07:09 UTC** (elapsed 112s)
 | [account-financial-tools](https://github.com/OCA/account-financial-tools) | 45 | 27f668e 2026-10-01 mymage Translated using Weblate (Italian) |
 | [account-fiscal-rule](https://github.com/OCA/account-fiscal-rule) | 8 | f70ee59 2026-05-23 Pablo Castelo Translated using Weblate (Galician) |
 | [account-invoice-reporting](https://github.com/OCA/account-invoice-reporting) | 12 | fb80818 2026-05-23 Pablo Castelo Translated using Weblate (Galician) |
-| [account-invoicing](https://github.com/OCA/account-invoicing) | 79 | 4cda929 2026-11-09 mymage Translated using Weblate (Italian) |
+| [account-invoicing](https://github.com/OCA/account-invoicing) | 79 | 70bbac8 2026-12-09 OCA-git-bot Merge PR #2590 into 15.0 |
 | [account-payment](https://github.com/OCA/account-payment) | 24 | 77243c2 2026-05-23 Pablo Castelo Translated using Weblate (Galician) |
 | [account-reconcile](https://github.com/OCA/account-reconcile) | 11 | 5caa476 2026-11-09 mymage Translated using Weblate (Italian) |
 | [agreement](https://github.com/OCA/agreement) | 4 | 0eb9de0 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
