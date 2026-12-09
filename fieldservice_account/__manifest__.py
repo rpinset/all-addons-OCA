@@ -4,7 +4,7 @@
 {
     "name": "Field Service - Accounting",
     "summary": "Track invoices linked to Field Service orders",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.1.0",
     "category": "Field Service",
     "author": "Gray Matter Logic, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/field-service",
@@ -17,6 +17,6 @@
     ],
     "license": "AGPL-3",
     "development_status": "Beta",
-    "maintainers": ["osimallen", "brian10048"],
+    "maintainers": ["max3903", "brian10048"],
     "installable": True,
 }

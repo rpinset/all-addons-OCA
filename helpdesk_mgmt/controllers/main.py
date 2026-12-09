@@ -51,20 +51,28 @@ class HelpdeskTicketController(http.Controller):
     def _get_teams(self):
         company = request.env.company
         team_model = http.request.env["helpdesk.ticket.team"]
-        domain = [("active", "=", True), ("show_in_portal", "=", True)]
+        domain = [
+            ("active", "=", True),
+            ("show_in_portal", "=", True),
+            ("company_id", "in", [False, company.id]),
+        ]
         return (
             team_model.with_company(company).search(domain)
-            if http.request.env.user.company_id.helpdesk_mgmt_portal_select_team
+            if company.helpdesk_mgmt_portal_select_team
             else team_model
         )
 
     def _get_categories(self, **kw):
         company = request.env.company
         category_model = http.request.env["helpdesk.ticket.category"]
-        domain = [("active", "=", True), ("show_in_portal", "=", True)]
+        domain = [
+            ("active", "=", True),
+            ("show_in_portal", "=", True),
+            ("company_id", "in", [False, company.id]),
+        ]
         return (
             category_model.with_company(company.id).search(domain)
-            if http.request.env.user.company_id.helpdesk_mgmt_portal_select_category
+            if company.helpdesk_mgmt_portal_select_category
             else category_model
         )
 
@@ -112,20 +120,21 @@ class HelpdeskTicketController(http.Controller):
         }
         team = http.request.env["helpdesk.ticket.team"]
         if company.helpdesk_mgmt_portal_select_team and kw.get("team"):
-            team = (
-                http.request.env["helpdesk.ticket.team"]
-                .sudo()
-                .search(
-                    [("id", "=", int(kw.get("team"))), ("show_in_portal", "=", True)]
-                )
-            )
+            team = self._get_teams().filtered(lambda x: x.id == int(kw.get("team")))
             vals["team_id"] = team.id
         # Need to set stage_id so that the _track_template() method is called
         # and the mail is sent automatically if applicable
         vals["stage_id"] = team._get_applicable_stages()[:1].id
         return vals
 
-    @http.route("/submitted/ticket", type="http", auth="user", website=True, csrf=True)
+    @http.route(
+        "/submitted/ticket",
+        type="http",
+        auth="user",
+        website=True,
+        methods=["POST"],
+        csrf=True,
+    )
     def submit_ticket(self, **kw):
         vals = self._prepare_submit_ticket_vals(**kw)
         new_ticket = request.env["helpdesk.ticket"].sudo().create(vals)

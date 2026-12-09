@@ -4,9 +4,13 @@
 import logging
 from datetime import datetime as dt
 
-from odoo import api, fields, models
-from odoo.exceptions import AccessError
+import requests
 
+from odoo import api, fields, models
+from odoo.exceptions import AccessError, UserError
+
+from ..services import SatClient
+from ..services.sat_client import ResponseError
 from ..services.sat_metadata import (
     SAT_STATUS_VALID,
     normalize_sat_status,
@@ -61,7 +65,18 @@ class L10nMxSatDocument(models.Model):
         index=True,
         readonly=True,
     )
-    voucher_type = fields.Char(string="Voucher type", readonly=True, index=True)
+    voucher_type = fields.Selection(
+        selection=[
+            ("I", "Invoice"),
+            ("E", "Credit note"),
+            ("P", "Payment complement"),
+            ("N", "Payroll"),
+            ("T", "Transfer"),
+        ],
+        string="Voucher type",
+        readonly=True,
+        index=True,
+    )
     issuer_rfc = fields.Char(string="Issuer RFC", readonly=True, index=True)
     issuer_name = fields.Char(string="Issuer name", readonly=True)
     receiver_rfc = fields.Char(string="Receiver RFC", readonly=True, index=True)
@@ -165,6 +180,17 @@ class L10nMxSatDocument(models.Model):
         )
 
     @api.model
+    def _normalize_voucher_type(self, value):
+        """SAT code of the voucher type (``I``, ``E``, ``P``, ``N`` or ``T``).
+
+        The metadata files may spell the type out (``Ingreso``, ``Egreso``...),
+        the XML carries the code.
+        """
+        code = (value or "").strip()[:1].upper()
+        codes = dict(self._fields["voucher_type"].selection)
+        return code if code in codes else False
+
+    @api.model
     def _upsert_from_metadata_row(self, row, company, request):
         """Create or update a document from SAT metadata row."""
         uuid = (row.get("uuid") or "").upper()
@@ -185,6 +211,8 @@ class L10nMxSatDocument(models.Model):
         )
         for target, source in field_map:
             value = row.get(source)
+            if target == "voucher_type":
+                value = self._normalize_voucher_type(value)
             if value:
                 write_vals[target] = value
             elif document:
@@ -466,7 +494,9 @@ class L10nMxSatDocument(models.Model):
             if receptor is not None:
                 vals["receiver_rfc"] = receptor.get("Rfc")
                 vals["receiver_name"] = receptor.get("Nombre")
-            vals["voucher_type"] = tree.get("TipoDeComprobante")
+            vals["voucher_type"] = self._normalize_voucher_type(
+                tree.get("TipoDeComprobante")
+            )
             vals["currency_code"] = tree.get("Moneda")
             vals["series"] = tree.get("Serie")
             vals["folio_number"] = tree.get("Folio")
@@ -524,8 +554,32 @@ class L10nMxSatDocument(models.Model):
             "target": "self",
         }
 
+    def action_refresh_sat_status(self):
+        """Update the SAT status of the CFDIs from the SAT public service."""
+        for doc in self.filtered(lambda d: d.document_kind == "cfdi"):
+            try:
+                result = SatClient.validate_cfdi(
+                    doc.issuer_rfc, doc.receiver_rfc, f"{doc.total:.6f}", doc.uuid
+                )
+            except (requests.RequestException, ResponseError) as err:
+                raise UserError(
+                    self.env._("The SAT could not be reached: %(error)s", error=err)
+                ) from err
+            if not self._update_status_from_validate(doc, result):
+                # e.g. "No Encontrado" when the UUID, RFCs or total do not match
+                raise UserError(
+                    self.env._(
+                        "The SAT returned no status for %(uuid)s: %(message)s",
+                        uuid=doc.uuid,
+                        message=result["codigo_estatus"],
+                    )
+                )
+
     @api.model
     def _update_status_from_validate(self, document, validate_result):
+        """Write the status of a SAT consulta; return False when it has none."""
         estado = normalize_sat_status(validate_result.get("estado"))
-        if estado:
-            document._sat_write({"sat_status": estado})
+        if estado not in dict(self._fields["sat_status"].selection):
+            return False
+        document._sat_write({"sat_status": estado})
+        return True
