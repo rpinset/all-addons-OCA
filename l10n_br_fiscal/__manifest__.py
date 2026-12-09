@@ -10,7 +10,7 @@
     "maintainers": ["renatonlima", "rvalyi"],
     "website": "https://github.com/OCA/l10n-brazil",
     "development_status": "Production/Stable",
-    "version": "16.0.26.12.0",
+    "version": "16.0.26.14.0",
     "depends": [
         "product",
         "uom_alias",
@@ -119,6 +119,7 @@
         "views/l10n_br_fiscal_action.xml",
         # Menus
         "views/l10n_br_fiscal_menu.xml",
+        "views/document_line_report_view.xml",
     ],
     "assets": {
         "web.assets_backend": [

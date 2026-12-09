@@ -28,4 +28,6 @@ from . import (
     test_catalog_importacao,
     test_catalog_importacao_especiais,
     test_fiscal_validity,
+    test_document_layout,
+    test_document_line_report,
 )

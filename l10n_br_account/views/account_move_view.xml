@@ -533,7 +533,10 @@
                     class="oe_subtotal_footer oe_right"
                     attrs="{'invisible': ['|', ('move_type', 'not in', ('out_invoice', 'out_refund', 'in_invoice', 'in_refund', 'out_receipt', 'in_receipt')), ('payment_state' ,'=', 'invoicing_legacy')]}"
                 >
-                    <field name="amount_price_gross" />
+                    <field
+                        name="amount_price_gross"
+                        attrs="{'invisible': [('document_type_id', '=', False)]}"
+                    />
                     <field name="amount_discount_value" />
                     <field name="amount_untaxed" />
                     <field name="amount_freight_value" />
@@ -564,4 +567,27 @@
             </xpath>
         </field>
     </record>
+
+    <record id="account_move_fiscal_search" model="ir.ui.view">
+        <field name="name">l10n_br_account.account.move.fiscal.search</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_account_invoice_filter" />
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <separator name="l10n_br_fiscal_report_filters" />
+            </xpath>
+        </field>
+    </record>
+
+    <record id="account_move_line_fiscal_search" model="ir.ui.view">
+        <field name="name">l10n_br_account.account.move.line.fiscal.search</field>
+        <field name="model">account.move.line</field>
+        <field name="inherit_id" ref="account.view_account_move_line_filter" />
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <separator name="l10n_br_fiscal_report_filters" />
+            </xpath>
+        </field>
+    </record>
+
 </odoo>

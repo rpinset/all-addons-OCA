@@ -85,6 +85,12 @@ class ContractContract(models.Model):
         return "contract_line_ids"
 
     @api.model
+    def _get_view_cache_key(self, view_id=None, view_type="form", **options):
+        """Fiscal fields are injected only for Brazilian companies."""
+        key = super()._get_view_cache_key(view_id, view_type, **options)
+        return key + (self.env.company.country_id.code == "BR",)
+
+    @api.model
     def _get_view(self, view_id=None, view_type="form", **options):
         arch, view = super()._get_view(view_id, view_type, **options)
         if view_type == "form" and self.env.company.country_id.code == "BR":
@@ -95,6 +101,10 @@ class ContractContract(models.Model):
         self.ensure_one()
         invoice_vals = super()._prepare_invoice(date_invoice, journal)
         invoice_vals.update(self._prepare_br_fiscal_dict())
+        if self.manual_customer_additional_data:
+            invoice_vals[
+                "manual_customer_additional_data"
+            ] = self.manual_customer_additional_data
         return invoice_vals
 
     def _recurring_create_invoice(self, date_ref=False):
