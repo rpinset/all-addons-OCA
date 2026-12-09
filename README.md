@@ -1,9 +1,9 @@
 # all-addons-OCA — branch `17.0`
 
-Last build: **2026-12-08 07:10 UTC** (elapsed 132s)
+Last build: **2026-12-09 16:59 UTC** (elapsed 97s)
 
 - Repos integrated: **130**
-- Canonical modules: **2034**
+- Canonical modules: **2036**
 - Duplicate module names: **0**
 - Skipped repos (no branch / no module): **140**
 
@@ -31,7 +31,7 @@ Last build: **2026-12-08 07:10 UTC** (elapsed 132s)
 | [brand](https://github.com/OCA/brand) | 11 | 55edc95 2026-12-03 OCA-git-bot [BOT] post-merge updates |
 | [calendar](https://github.com/OCA/calendar) | 2 | 2fd9fb3 2026-11-17 OCA-git-bot [BOT] post-merge updates |
 | [commission](https://github.com/OCA/commission) | 7 | c45fcd5 2026-11-15 mymage Translated using Weblate (Italian) |
-| [community-data-files](https://github.com/OCA/community-data-files) | 12 | 0f3e999 2026-11-10 mymage Translated using Weblate (Italian) |
+| [community-data-files](https://github.com/OCA/community-data-files) | 12 | da2cec0 2026-12-09 OCA-git-bot [BOT] post-merge updates |
 | [connector](https://github.com/OCA/connector) | 6 | d14307d 2026-01-29 OCA-git-bot [BOT] post-merge updates |
 | [connector-interfaces](https://github.com/OCA/connector-interfaces) | 2 | 5d3c85c 2026-11-06 mymage Translated using Weblate (Italian) |
 | [connector-jira](https://github.com/OCA/connector-jira) | 2 | 7785d96 2026-11-15 mymage Translated using Weblate (Italian) |
@@ -64,7 +64,7 @@ Last build: **2026-12-08 07:10 UTC** (elapsed 132s)
 | [iot](https://github.com/OCA/iot) | 6 | 1f9bc90 2025-10-27 OCA-git-bot [BOT] post-merge updates |
 | [knowledge](https://github.com/OCA/knowledge) | 14 | 9f762d7 2026-11-25 mymage Translated using Weblate (Italian) |
 | [l10n-belgium](https://github.com/OCA/l10n-belgium) | 6 | fba933a 2026-04-09 Weblate Update translation files |
-| [l10n-brazil](https://github.com/OCA/l10n-brazil) | 54 | 54c68fc 2026-11-16 OCA-git-bot [BOT] post-merge updates |
+| [l10n-brazil](https://github.com/OCA/l10n-brazil) | 54 | 209e143 2026-12-08 OCA-git-bot [BOT] post-merge updates |
 | [l10n-ecuador](https://github.com/OCA/l10n-ecuador) | 5 | 0bb1bcc 2026-12-07 OCA-git-bot [BOT] post-merge updates |
 | [l10n-finland](https://github.com/OCA/l10n-finland) | 4 | 17ae740 2025-08-22 OCA-git-bot [UPD] README.rst |
 | [l10n-france](https://github.com/OCA/l10n-france) | 18 | 0296efe 2026-04-06 Weblate Update translation files |
@@ -85,10 +85,10 @@ Last build: **2026-12-08 07:10 UTC** (elapsed 132s)
 | [management-system](https://github.com/OCA/management-system) | 30 | 7bd2f41 2026-11-16 OCA-git-bot [BOT] post-merge updates |
 | [manufacture](https://github.com/OCA/manufacture) | 41 | 62802fa 2026-12-02 mymage Translated using Weblate (Italian) |
 | [manufacture-reporting](https://github.com/OCA/manufacture-reporting) | 5 | 1dd267f 2025-07-28 OCA-git-bot [BOT] post-merge updates |
-| [margin-analysis](https://github.com/OCA/margin-analysis) | 8 | 4b80a72 2026-12-03 OCA-git-bot [BOT] post-merge updates |
-| [mis-builder](https://github.com/OCA/mis-builder) | 3 | f988072 2026-11-20 Stéphane Bidoul Merge pull request #835 from OCA/renovate/17.0-https-github.com-oca-oca-addons-repo-template-1.x |
+| [margin-analysis](https://github.com/OCA/margin-analysis) | 9 | 5daebb3 2026-12-08 OCA-git-bot [BOT] post-merge updates |
+| [mis-builder](https://github.com/OCA/mis-builder) | 3 | 60a5cdc 2026-12-08 mymage Translated using Weblate (Italian) |
 | [mis-builder-contrib](https://github.com/OCA/mis-builder-contrib) | 2 | a2d0ecc 2026-11-10 mymage Translated using Weblate (Italian) |
-| [multi-company](https://github.com/OCA/multi-company) | 13 | 51ab5fe 2026-11-25 mymage Translated using Weblate (Italian) |
+| [multi-company](https://github.com/OCA/multi-company) | 13 | 736975a 2026-12-09 OCA-git-bot [UPD] README.rst |
 | [operating-unit](https://github.com/OCA/operating-unit) | 27 | 5ea5de7 2026-12-01 OCA-git-bot [BOT] post-merge updates |
 | [partner-contact](https://github.com/OCA/partner-contact) | 74 | d06e23b 2026-11-25 mymage Translated using Weblate (Italian) |
 | [payroll](https://github.com/OCA/payroll) | 5 | ed8dccd 2026-11-25 mymage Translated using Weblate (Italian) |
@@ -108,7 +108,7 @@ Last build: **2026-12-08 07:10 UTC** (elapsed 132s)
 | [rma](https://github.com/OCA/rma) | 5 | e657aca 2026-11-25 mymage Translated using Weblate (Italian) |
 | [sale-promotion](https://github.com/OCA/sale-promotion) | 9 | 4722233 2026-05-18 OCA-git-bot [BOT] post-merge updates |
 | [sale-reporting](https://github.com/OCA/sale-reporting) | 8 | 423168e 2026-07-16 OCA-git-bot [BOT] post-merge updates |
-| [sale-workflow](https://github.com/OCA/sale-workflow) | 101 | 7d13f01 2026-12-07 OCA-git-bot [BOT] post-merge updates |
+| [sale-workflow](https://github.com/OCA/sale-workflow) | 102 | 340af93 2026-12-08 OCA-git-bot [BOT] post-merge updates |
 | [server-auth](https://github.com/OCA/server-auth) | 21 | d13768a 2026-09-24 OCA-git-bot Merge PR #1016 into 17.0 |
 | [server-backend](https://github.com/OCA/server-backend) | 9 | 65783b7 2026-10-19 mymage Translated using Weblate (Italian) |
 | [server-brand](https://github.com/OCA/server-brand) | 4 | 220e824 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
@@ -117,7 +117,7 @@ Last build: **2026-12-08 07:10 UTC** (elapsed 132s)
 | [server-ux](https://github.com/OCA/server-ux) | 23 | d347355 2026-11-27 OCA-git-bot [BOT] post-merge updates |
 | [shift-planning](https://github.com/OCA/shift-planning) | 2 | 6763afe 2026-04-20 mymage Translated using Weblate (Italian) |
 | [sign](https://github.com/OCA/sign) | 4 | 72e2ca2 2026-11-06 mymage Translated using Weblate (Italian) |
-| [social](https://github.com/OCA/social) | 56 | bcb9ca2 2026-12-03 OCA-git-bot [BOT] post-merge updates |
+| [social](https://github.com/OCA/social) | 56 | a6d08e4 2026-12-08 mymage Translated using Weblate (Italian) |
 | [spreadsheet](https://github.com/OCA/spreadsheet) | 2 | 259c3fe 2026-11-13 OCA-git-bot [BOT] post-merge updates |
 | [stock-logistics-availability](https://github.com/OCA/stock-logistics-availability) | 7 | 2d22005 2026-11-25 mymage Translated using Weblate (Italian) |
 | [stock-logistics-barcode](https://github.com/OCA/stock-logistics-barcode) | 6 | 5ea6119 2026-11-09 OCA-git-bot [BOT] post-merge updates |
@@ -133,12 +133,12 @@ Last build: **2026-12-08 07:10 UTC** (elapsed 132s)
 | [sustainability](https://github.com/OCA/sustainability) | 12 | 3ccc952 2026-11-25 mymage Translated using Weblate (Italian) |
 | [timesheet](https://github.com/OCA/timesheet) | 24 | 2ae097e 2026-07-28 mymage Translated using Weblate (Italian) |
 | [vertical-association](https://github.com/OCA/vertical-association) | 7 | c26fa14 2025-06-21 mymage Translated using Weblate (Italian) |
-| [vertical-construction](https://github.com/OCA/vertical-construction) | 2 | edbfd72 2026-12-04 OCA-git-bot [BOT] post-merge updates |
+| [vertical-construction](https://github.com/OCA/vertical-construction) | 2 | 3b31752 2026-12-08 mymage Translated using Weblate (Italian) |
 | [vertical-edition](https://github.com/OCA/vertical-edition) | 2 | 2defebc 2025-06-21 mymage Translated using Weblate (Italian) |
 | [vertical-hotel](https://github.com/OCA/vertical-hotel) | 6 | 4c9e4e5 2026-11-18 mymage Translated using Weblate (Italian) |
 | [vertical-rental](https://github.com/OCA/vertical-rental) | 3 | c8f94b6 2026-11-26 OCA-git-bot [BOT] post-merge updates |
 | [web](https://github.com/OCA/web) | 42 | 17bdfda 2026-11-27 Weblate Update translation files |
 | [web-api](https://github.com/OCA/web-api) | 5 | 1741294 2026-11-11 mymage Translated using Weblate (Italian) |
 | [website](https://github.com/OCA/website) | 20 | 17f4e63 2026-11-30 mymage Translated using Weblate (Italian) |
-| [wms](https://github.com/OCA/wms) | 2 | 10d1196 2026-06-30 mymage Translated using Weblate (Italian) |
+| [wms](https://github.com/OCA/wms) | 2 | f7e0caf 2026-12-08 mymage Translated using Weblate (Italian) |
 

@@ -4,7 +4,7 @@
 {
     "name": "ADR Dangerous Goods",
     "summary": "Allows to set appropriate danger class and components",
-    "version": "17.0.1.1.1",
+    "version": "17.0.1.1.2",
     "category": "Inventory/Delivery",
     "website": "https://github.com/OCA/community-data-files",
     "author": "Opener B.V., Camptocamp, Odoo Community Association (OCA)",
@@ -17,7 +17,7 @@
     "data": [
         "data/uom.uom.csv",
         "data/adr.class.csv",
-        "data/adr.label.csv",
+        "data/adr_label.xml",
         "data/adr.packing.instruction.csv",
         "data/adr.goods.csv",
         "security/res_groups.xml",
