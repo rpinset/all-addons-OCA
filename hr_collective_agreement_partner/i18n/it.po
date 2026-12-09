@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-02-24 16:09+0000\n"
+"PO-Revision-Date: 2026-12-09 15:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: hr_collective_agreement_partner
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement_partner.view_collective_agreement_tree_partner
@@ -115,6 +115,15 @@ msgstr "Ultimo aggiornamento il"
 #: model:ir.model.fields,field_description:hr_collective_agreement_partner.field_collective_agreement_assign_wizard__partner_id
 msgid "Partner"
 msgstr "Partner"
+
+#. module: hr_collective_agreement_partner
+#. odoo-python
+#: code:addons/hr_collective_agreement_partner/models/res_partner.py:0
+msgid ""
+"The partner and its collective agreements must belong to the same company."
+msgstr ""
+"Il partner e i relativi contratti collettivi devono far capo alla stessa "
+"azienda."
 
 #. module: hr_collective_agreement_partner
 #: model_terms:ir.ui.view,arch_db:hr_collective_agreement_partner.view_collective_agreement_tree_partner

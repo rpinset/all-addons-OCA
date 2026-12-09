@@ -31,6 +31,8 @@ renamed_modules = {
     # OCA/l10n-italy
     "account_vat_period_end_statement": "l10n_it_account_vat_period_end_settlement",
     "currency_rate_update_boi": "l10n_it_currency_rate_update_boi",
+    "l10n_it_fatturapa_pec": "l10n_it_edi_pec",
+    "l10n_it_sdi_channel": "l10n_it_edi_sdi",
     "l10n_it_vat_statement_communication": "l10n_it_vat_settlement_communication",
     # OCA/product-attribute
     "product_packaging_type_vendor": "product_packaging_level_vendor",
@@ -102,6 +104,9 @@ merged_modules = {
     "document_page_group": "document_page_access_group",
     # OCA/l10n-france
     "l10n_fr_pos_cert_update_draft_order_line": "l10n_fr_pos_cert",
+    # OCA/l10n-spain
+    "l10n_es_dua_igic": "l10n_es",
+    "l10n_es_vat_book_igic": "l10n_es_vat_book",
     # OCA/sale-workflow
     "sale_order_qty_change_no_recompute": "sale",
     "sale_partner_shipping_invoice_domain": "sale_commercial_partner",
