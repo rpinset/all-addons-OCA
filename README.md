@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `14.0`
 
-Last build: **2026-12-09 16:56 UTC** (elapsed 109s)
+Last build: **2026-12-13 05:46 UTC** (elapsed 121s)
 
 - Repos integrated: **140**
 - Canonical modules: **2917**
@@ -53,7 +53,7 @@ Last build: **2026-12-09 16:56 UTC** (elapsed 109s)
 | [edi](https://github.com/OCA/edi) | 63 | 8938600 2026-08-04 Marwan Behillil Translated using Weblate (French) |
 | [edi-framework](https://github.com/OCA/edi-framework) | 2 | 1359541 2025-10-13 mymage Translated using Weblate (Italian) |
 | [event](https://github.com/OCA/event) | 18 | b3427df 2026-11-25 mymage Translated using Weblate (Italian) |
-| [field-service](https://github.com/OCA/field-service) | 45 | 988162c 2026-11-25 mymage Translated using Weblate (Italian) |
+| [field-service](https://github.com/OCA/field-service) | 45 | 883772e 2026-12-09 mymage Translated using Weblate (Italian) |
 | [fleet](https://github.com/OCA/fleet) | 18 | 76d7116 2025-11-10 mymage Translated using Weblate (Italian) |
 | [geospatial](https://github.com/OCA/geospatial) | 4 | c643b29 2025-07-22 mymage Translated using Weblate (Italian) |
 | [helpdesk](https://github.com/OCA/helpdesk) | 11 | 6f5cf70 2026-11-15 mymage Translated using Weblate (Italian) |
@@ -88,7 +88,7 @@ Last build: **2026-12-09 16:56 UTC** (elapsed 109s)
 | [l10n-usa](https://github.com/OCA/l10n-usa) | 9 | 4e58c97 2026-01-12 OCA-git-bot [BOT] post-merge updates |
 | [maintenance](https://github.com/OCA/maintenance) | 31 | 80ed8ae 2026-10-01 mymage Translated using Weblate (Italian) |
 | [management-system](https://github.com/OCA/management-system) | 31 | c83a9d4 2026-11-15 mymage Translated using Weblate (Italian) |
-| [manufacture](https://github.com/OCA/manufacture) | 75 | acd1f23 2026-11-15 mymage Translated using Weblate (Italian) |
+| [manufacture](https://github.com/OCA/manufacture) | 75 | 4a636d0 2026-12-11 OCA-git-bot [BOT] post-merge updates |
 | [manufacture-reporting](https://github.com/OCA/manufacture-reporting) | 7 | 91e83d0 2025-06-13 Betül Öğmen Translated using Weblate (Turkish) |
 | [margin-analysis](https://github.com/OCA/margin-analysis) | 7 | a7a0b8b 2025-06-17 mymage Translated using Weblate (Italian) |
 | [mis-builder](https://github.com/OCA/mis-builder) | 3 | 063d2be 2025-10-27 OCA-git-bot [BOT] post-merge updates |
