@@ -311,12 +311,13 @@ class AccountBankStatementLine(models.Model):
                 )
             else:
                 account = self.journal_id.suspense_account_id
-                if self.partner_id and total_amount > 0:
+                partner = self.partner_id.with_company(self.company_id)
+                if partner and total_amount > 0:
                     can_reconcile = True
-                    account = self.partner_id.property_account_receivable_id
-                elif self.partner_id and total_amount < 0:
+                    account = partner.property_account_receivable_id
+                elif partner and total_amount < 0:
                     can_reconcile = True
-                    account = self.partner_id.property_account_payable_id
+                    account = partner.property_account_payable_id
                 suspense_line = {
                     "reference": f"reconcile_auxiliary;{reconcile_auxiliary_id}",
                     "id": False,
@@ -1349,8 +1350,12 @@ class AccountBankStatementLine(models.Model):
         reconcile_auxiliary_id = self.reconcile_data_info["reconcile_auxiliary_id"]
         for line in data:
             if line["reference"] == manual_reference and line.get("id"):
-                total_amount = -line["amount"] + line["original_amount_unsigned"]
-                original_amount = line["original_amount_unsigned"]
+                # `original_amount_unsigned` is only written when the amount
+                # differs from the original one (`_get_reconcile_line`), so a
+                # line reconciled in full does not carry it: default to its own
+                # amount, which is the original by construction.
+                original_amount = line.get("original_amount_unsigned", line["amount"])
+                total_amount = -line["amount"] + original_amount
                 reconcile_auxiliary_id, lines = self._get_reconcile_line(
                     self.env["account.move.line"].browse(line["id"]),
                     "other",

@@ -6,27 +6,27 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2025-10-30 17:00+0000\n"
-"Last-Translator: Betül Öğmen <betulo@eska.biz>\n"
+"PO-Revision-Date: 2026-12-10 00:46+0000\n"
+"Last-Translator: Dante5657 <mert.orsman@icloud.com>\n"
 "Language-Team: none\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10.4\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_tier_validation
 #. odoo-python
 #: code:addons/base_tier_validation/models/tier_validation.py:0
 msgid "%(icon)s Pending validation by %(todo_by)s"
-msgstr ""
+msgstr "%(icon)s %(todo_by)s onayını bekliyor"
 
 #. module: base_tier_validation
 #. odoo-python
 #: code:addons/base_tier_validation/models/tier_validation.py:0
 msgid "%(icon)s This %(model_name)s needs to be validated"
-msgstr ""
+msgstr "%(icon)s Bu %(model_name)s onaylanmalı"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_label
@@ -36,6 +36,10 @@ msgid ""
 "                <b>validated</b>\n"
 "                !"
 msgstr ""
+"<i class=\"fa fa-lg fa-check\"/>\n"
+"                İşlem\n"
+"                <b>onaylandı</b>\n"
+"                !"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_label
@@ -45,11 +49,15 @@ msgid ""
 "                <b>rejected</b>\n"
 "                ."
 msgstr ""
+"<i class=\"fa fa-lg fa-times\"/>\n"
+"                İşlem\n"
+"                <b>reddedildi</b>\n"
+"                ."
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
 msgid "<span class=\"ms-1\">days</span>"
-msgstr ""
+msgstr "<span class=\"ms-1\">gün</span>"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
@@ -107,6 +115,10 @@ msgid ""
 "reviewer)\n"
 "                before they can move forward in their workflow."
 msgstr ""
+"Onay kademesi tanımı, bir modeldeki hangi kayıtların iş akışında ilerlemeden "
+"önce hangi kullanıcı (ya da grup, ya da alana göre belirlenen inceleyici) "
+"tarafından\n"
+"                incelenmesi gerektiğini Odoo'ya söyler."
 
 #. module: base_tier_validation
 #. odoo-python
@@ -128,7 +140,7 @@ msgstr "Bütün"
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_exception_form
 msgid "All users"
-msgstr ""
+msgstr "Bütün kullanıcılar"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__allow_write_for_reviewer
@@ -138,7 +150,7 @@ msgstr "İnceleyenler için yazmaya izin ver"
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_exception_form
 msgid "Allow editing"
-msgstr ""
+msgstr "Düzenlemeye izin ver"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,help:base_tier_validation.field_tier_validation_exception__group_ids
@@ -153,7 +165,7 @@ msgstr "Belirli bir gruptaki herhangi bir kullanıcı"
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_exception_form
 msgid "Applies to"
-msgstr ""
+msgstr "Uygulandığı yer"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
@@ -169,7 +181,7 @@ msgstr "Belirtilen sıra numarasına göre onay sırası"
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__comment_approve_default
 msgid "Approve Comment"
-msgstr ""
+msgstr "Onay Yorumu"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__approve_sequence_bypass
@@ -290,12 +302,12 @@ msgstr "Oluşturulma"
 #. module: base_tier_validation
 #: model:ir.model.fields,help:base_tier_validation.field_tier_definition__comment_approve_default
 msgid "Default comment prefilled when approval comments are enabled."
-msgstr ""
+msgstr "Onay yorumları açıkken önceden doldurulan varsayılan yorum."
 
 #. module: base_tier_validation
 #: model_terms:ir.actions.act_window,help:base_tier_validation.tier_definition_action
 msgid "Define a new validation tier"
-msgstr ""
+msgstr "Yeni bir onay kademesi tanımlayın"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__definition_type
@@ -359,13 +371,13 @@ msgstr "Alanlar"
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__exclude_requester
 msgid "Four-eyes Principle"
-msgstr ""
+msgstr "Dört Göz İlkesi"
 
 #. module: base_tier_validation
 #. odoo-javascript
 #: code:addons/base_tier_validation/static/src/components/tier_review_menu/tier_review_menu.xml:0
 msgid "Future"
-msgstr ""
+msgstr "Gelecek"
 
 #. module: base_tier_validation
 #. odoo-python
@@ -485,7 +497,7 @@ msgstr "Son Güncelleme"
 #. odoo-javascript
 #: code:addons/base_tier_validation/static/src/components/tier_review_menu/tier_review_menu.xml:0
 msgid "Late"
-msgstr ""
+msgstr "Geciken"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__model
@@ -537,7 +549,7 @@ msgstr "Yapacak inceleme yok."
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
 msgid "Notifications"
-msgstr ""
+msgstr "Bildirimler"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__notify_on_accepted
@@ -567,7 +579,7 @@ msgstr "Bekleme Durumuna ulaştıklarında İnceleyicilere Bildir"
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
 msgid "Notify reviewers when"
-msgstr ""
+msgstr "İnceleyicilere şu durumda bildir"
 
 #. module: base_tier_validation
 #: model_terms:ir.actions.act_window,help:base_tier_validation.tier_validation_exception_action
@@ -596,7 +608,7 @@ msgstr "Bekleyen"
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_review__pending_date
 msgid "Pending Since"
-msgstr ""
+msgstr "Bekleme Başlangıcı"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__model_id
@@ -639,12 +651,12 @@ msgstr "İlgili Belge Modeli"
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__notify_reminder_delay
 msgid "Remind Every (Days)"
-msgstr ""
+msgstr "Hatırlatma Sıklığı (Gün)"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
 msgid "Remind every"
-msgstr ""
+msgstr "Şu sıklıkla hatırlat"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,help:base_tier_validation.field_tier_definition__notify_reminder_delay
@@ -652,6 +664,8 @@ msgid ""
 "Remind the reviewers every this many days while their review is pending. "
 "Leave at 0 to send no reminder."
 msgstr ""
+"İnceleme beklerken inceleyicilere bu kadar günde bir hatırlatma gönder. "
+"Hatırlatma istemiyorsanız 0 bırakın."
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_validation_buttons
@@ -696,7 +710,7 @@ msgstr "İncele"
 #. odoo-python
 #: code:addons/base_tier_validation/models/tier_validation.py:0
 msgid "Review pending for %(assignees)s, requested by %(requester)s."
-msgstr ""
+msgstr "%(assignees)s incelemesi bekleniyor, isteyen: %(requester)s."
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_definition__reviewer_id
@@ -720,12 +734,12 @@ msgstr "İnceleme grubu"
 #. odoo-python
 #: code:addons/base_tier_validation/models/tier_definition.py:0
 msgid "Reviewer may lack access"
-msgstr ""
+msgstr "İnceleyicinin erişimi olmayabilir"
 
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
 msgid "Reviewer permissions"
-msgstr ""
+msgstr "İnceleyici izinleri"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_review__reviewer_ids
@@ -755,7 +769,7 @@ msgstr "Sıra"
 #. odoo-javascript
 #: code:addons/base_tier_validation/static/src/components/tier_review_menu/tier_review_menu.xml:0
 msgid "Show all reviews"
-msgstr ""
+msgstr "Bütün incelemeleri göster"
 
 #. module: base_tier_validation
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__tier_definition__review_type__individual
@@ -781,6 +795,13 @@ msgid ""
 "belong to a group with read access on the target model, or pick different "
 "reviewers."
 msgstr ""
+"Şu inceleyici(ler) '%(model)s' kayıtlarını okuyamayabilir ve bu kademenin "
+"oluşturacağı incelemelerde işlem yapamaz: %(reviewers)s.\n"
+"\n"
+"Bu kontrol yalnız model düzeyindeki erişim haklarına bakar; kayıt kuralları "
+"çalışma anında erişim verebilir ya da kaldırabilir. Bu kullanıcıların hedef "
+"modelde okuma yetkisi olan bir grupta olduğundan emin olun ya da başka "
+"inceleyiciler seçin."
 
 #. module: base_tier_validation
 #. odoo-python
@@ -874,6 +895,9 @@ msgid ""
 "to read this document and so cannot act on it: %(reviewers)s. The workflow "
 "will remain pending until they get access or are replaced."
 msgstr ""
+"Onay istendi ancak şu inceleyici(ler) bu belgeyi okuyamayabilir ve işlem "
+"yapamaz: %(reviewers)s. Erişim verilene ya da inceleyiciler değiştirilene "
+"kadar iş akışı beklemede kalır."
 
 #. module: base_tier_validation
 #: model_terms:ir.actions.act_window,help:base_tier_validation.tier_definition_action
@@ -884,6 +908,10 @@ msgid ""
 "sequence\n"
 "                tier to be approved first."
 msgstr ""
+"Kademeler zincirlenebilir: alt sıradaki kademenin önce onaylanması için\n"
+"                modeldeki her tanımda\n"
+"                <em>Sırayla onayla</em>\n"
+"                seçeneğini açın."
 
 #. module: base_tier_validation
 #: model:ir.model.fields,field_description:base_tier_validation.field_tier_validation__to_validate_message
@@ -993,7 +1021,7 @@ msgstr "Bekleyenler"
 #. module: base_tier_validation
 #: model_terms:ir.ui.view,arch_db:base_tier_validation.tier_definition_view_form
 msgid "When reviewing"
-msgstr ""
+msgstr "İncelerken"
 
 #. module: base_tier_validation
 #: model:ir.model.fields,help:base_tier_validation.field_tier_definition__exclude_requester
@@ -1005,6 +1033,11 @@ msgid ""
 "request. Only meaningful for review_type='group'; the form hides this field "
 "for the other review types."
 msgstr ""
+"İşaretliyse, onayı isteyen kullanıcı bu kademenin inceleyicileri arasından "
+"çıkarılır. Yapılandırılan gruptaki herkes, isteyen kişi dışında, "
+"onaylayabilir. Bu işaret olmadan, inceleyicilerle aynı grupta olan bir "
+"isteyen kendi talebini kendisi onaylayabilir. Yalnız review_type='group' "
+"için anlamlıdır; form bu alanı diğer inceleme türlerinde gizler."
 
 #. module: base_tier_validation
 #: model:ir.model.fields,help:base_tier_validation.field_tier_review__pending_date
@@ -1013,6 +1046,9 @@ msgid ""
 "With Approve by sequence that is when the previous tier was validated, not "
 "when the validation was requested."
 msgstr ""
+"İncelemenin beklemeye girdiği, yani inceleyicilerin işlem yapabildiği an. "
+"Sırayla onaylamada bu, onayın istendiği an değil, bir önceki kademenin "
+"onaylandığı andır."
 
 #. module: base_tier_validation
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__account_move__validation_status__no
@@ -1087,13 +1123,13 @@ msgstr "ör. Şunun için Seviye Doğrulaması..."
 #. odoo-python
 #: code:addons/base_tier_validation/models/tier_validation.py:0
 msgid "the assigned reviewer"
-msgstr ""
+msgstr "atanan inceleyici"
 
 #. module: base_tier_validation
 #. odoo-javascript
 #: code:addons/base_tier_validation/static/src/components/tier_review_widget/tier_review_widget.xml:0
 msgid "· requested by"
-msgstr ""
+msgstr "· isteyen"
 
 #~ msgid ""
 #~ "<i class=\"fa fa-lg fa-thumbs-down\"/>\n"

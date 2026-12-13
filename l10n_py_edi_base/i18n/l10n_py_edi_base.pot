@@ -1271,8 +1271,8 @@ msgstr ""
 #. odoo-python
 #: code:addons/l10n_py_edi_base/models/account_move.py:0
 msgid ""
-"Facturas superiores a Gs. 7.000.000 no pueden ser innominadas. Debe "
-"identificar al receptor."
+"Facturas superiores a Gs. 7.000.000 no pueden ser innominadas. Identifique "
+"al receptor con un documento distinto de Innominado."
 msgstr ""
 
 #. module: l10n_py_edi_base
@@ -1468,7 +1468,9 @@ msgstr ""
 #. module: l10n_py_edi_base
 #. odoo-python
 #: code:addons/l10n_py_edi_base/models/account_move.py:0
-msgid "La dirección del cliente es obligatoria"
+msgid ""
+"La dirección del cliente (dDirRec) es obligatoria en Nota de Remisión y en "
+"operaciones B2F."
 msgstr ""
 
 #. module: l10n_py_edi_base

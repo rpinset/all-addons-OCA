@@ -6,15 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2025-07-18 14:25+0000\n"
-"Last-Translator: Betül Öğmen <betulo@eska.biz>\n"
+"PO-Revision-Date: 2026-12-10 00:46+0000\n"
+"Last-Translator: Dante5657 <mert.orsman@icloud.com>\n"
 "Language-Team: none\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10.4\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: base_tier_validation_formula
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_formula.tier_definition_view_form
@@ -24,6 +24,10 @@ msgid ""
 "#  - Expects a recordset of res.users\n"
 "rec.env.user"
 msgstr ""
+"# Kullanılabilir değişkenler:\n"
+"#  - rec: geçerli kayıt\n"
+"#  - res.users kayıt kümesi bekler\n"
+"rec.env.user"
 
 #. module: base_tier_validation_formula
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_formula.tier_definition_view_form
@@ -32,6 +36,9 @@ msgid ""
 "#  - rec: current record\n"
 "True"
 msgstr ""
+"# Kullanılabilir değişkenler:\n"
+"#  - rec: geçerli kayıt\n"
+"True"
 
 #. module: base_tier_validation_formula
 #: model:ir.model.fields,field_description:base_tier_validation_formula.field_tier_definition__definition_type
@@ -43,7 +50,7 @@ msgstr "Tanım"
 #: model:ir.model.fields,field_description:base_tier_validation_formula.field_tier_review__display_name
 #: model:ir.model.fields,field_description:base_tier_validation_formula.field_tier_validation__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Görünüm Adı"
 
 #. module: base_tier_validation_formula
 #: model:ir.model.fields.selection,name:base_tier_validation_formula.selection__tier_definition__definition_type__domain_formula
@@ -71,7 +78,7 @@ msgstr "Formül"
 #: model:ir.model.fields,field_description:base_tier_validation_formula.field_tier_review__id
 #: model:ir.model.fields,field_description:base_tier_validation_formula.field_tier_validation__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: base_tier_validation_formula
 #: model:ir.model.fields.selection,name:base_tier_validation_formula.selection__tier_definition__review_type__expression

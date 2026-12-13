@@ -174,7 +174,9 @@ class AccountMove(models.Model):
 
     def action_post(self):
         """Override para asignar numeración secuencial al confirmar"""
-        for move in self:
+        # Same lock order on every batch avoids a deadlock when two
+        # transactions post on two timbrados in opposite order.
+        for move in self.sorted(lambda m: (m.l10n_py_authorization_id.id or 0, m.id)):
             if (
                 move.move_type in ("out_invoice", "out_refund")
                 and move.company_id.country_id.code == "PY"
@@ -214,6 +216,18 @@ class AccountMove(models.Model):
                 if not move.l10n_py_invoice_number:
                     auth = move.l10n_py_authorization_id
                     auth.check_validity()
+                    # Touch the timbrado row before reading MAX. Under
+                    # REPEATABLE READ a SELECT ... FOR UPDATE does not make
+                    # PostgreSQL raise a serialization failure after the other
+                    # transaction only locked the row, so the second post still
+                    # reads the old MAX and hits unique(authorization, number).
+                    # An UPDATE does: the waiter gets "could not serialize
+                    # access due to concurrent update", which Odoo retries.
+                    self.env.cr.execute(
+                        "UPDATE account_authorization "
+                        "SET write_date = write_date WHERE id = %s",
+                        (auth.id,),
+                    )
                     # Flush pending writes so the SQL query sees all data
                     self.env["account.move"].flush_model(["l10n_py_invoice_number"])
                     # Query next number directly to avoid ORM cache issues

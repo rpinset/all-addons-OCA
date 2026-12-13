@@ -93,6 +93,12 @@ class EDIExchangeType(models.Model):
     check_model_id = fields.Many2one(
         "ir.model", domain=[("is_edi_checker", "=", True)], string="Checker"
     )
+    log_state_check = fields.Boolean(
+        string="Log state checks",
+        help="Post a note on the exchange record every time its state is "
+        "checked by the Checker, even if nothing changed. "
+        "Useful to keep a trace of the checks done until the record is resolved.",
+    )
     generate_model_id = fields.Many2one(
         "ir.model", domain=[("is_edi_generator", "=", True)], string="Generator"
     )
@@ -158,6 +164,7 @@ class EDIExchangeType(models.Model):
     rule_ids = fields.One2many(
         comodel_name="edi.exchange.type.rule",
         inverse_name="type_id",
+        context={"active_test": False},
         help="Rules to handle exchanges and UI automatically",
     )
     quick_exec = fields.Boolean(

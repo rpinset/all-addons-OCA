@@ -298,8 +298,9 @@ class RDeBuilder:
             dDesPaisRe=cliente.get("paisDescripcion", "Paraguay"),
             dNomRec=cliente.get("razonSocial", ""),
             dNomFanRec=cliente.get("nombreFantasia", ""),
-            dDirRec=cliente.get("direccion", ""),
         )
+        if cliente.get("direccion"):
+            rec.dDirRec = cliente["direccion"]
         if cliente.get("ruc"):
             rec.dRucRec = cliente["ruc"]
         if cliente.get("dvReceptor"):
@@ -318,6 +319,8 @@ class RDeBuilder:
             rec.dCelRec = cliente["celular"]
         if cliente.get("documentoTipo"):
             rec.iTipIDRec = str(cliente["documentoTipo"])
+        if cliente.get("documentoTipoDescripcion"):
+            rec.dDTipIDRec = cliente["documentoTipoDescripcion"]
         if cliente.get("documentoNumero"):
             rec.dNumIDRec = cliente["documentoNumero"]
         return rec
