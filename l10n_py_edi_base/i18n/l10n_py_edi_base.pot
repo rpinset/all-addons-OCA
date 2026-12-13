@@ -2200,6 +2200,12 @@ msgstr ""
 
 #. module: l10n_py_edi_base
 #. odoo-python
+#: code:addons/l10n_py_edi_base/models/l10n_py_number_inutilization.py:0
+msgid "El timbrado %s no tiene un tipo de documento electrónico."
+msgstr ""
+
+#. module: l10n_py_edi_base
+#. odoo-python
 #: code:addons/l10n_py_edi_base/models/account_move.py:0
 msgid "El timbrado está vencido"
 msgstr ""

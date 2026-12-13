@@ -267,3 +267,9 @@ msgstr ""
 #: model:ir.model.fields.selection,name:l10n_py_edi_sifen.selection__l10n_py_edi_connector__provider_type__sifen
 msgid "SIFEN Directo"
 msgstr ""
+
+#. module: l10n_py_edi_sifen
+#. odoo-python
+#: code:addons/l10n_py_edi_sifen/models/edi_connector.py:0
+msgid "Tipo de documento electrónico inválido para inutilizar: %s"
+msgstr ""
