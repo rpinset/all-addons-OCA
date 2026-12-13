@@ -3,7 +3,7 @@
 
 {
     "name": "Stock Available to Promise Release",
-    "version": "18.0.1.7.1",
+    "version": "18.0.1.9.0",
     "summary": "Release Operations based on available to promise",
     "author": "Camptocamp, BCIM, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/stock-logistics-reservation",
@@ -22,6 +22,7 @@
     ],
     "installable": True,
     "license": "LGPL-3",
+    "maintainers": ["jbaudoux"],
     "application": False,
     "development_status": "Beta",
     "pre_init_hook": "pre_init_hook",

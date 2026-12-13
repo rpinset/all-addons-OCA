@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-06-30 15:46+0000\n"
+"PO-Revision-Date: 2026-12-10 18:46+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: stock_available_to_promise_release
 #: model:ir.model.fields,field_description:stock_available_to_promise_release.field_stock_picking__release_ready_count
@@ -168,6 +168,12 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:stock_available_to_promise_release.view_picking_release_tree
 msgid "From"
 msgstr "Dal"
+
+#. module: stock_available_to_promise_release
+#: model:ir.model.fields,field_description:stock_available_to_promise_release.field_stock_move__has_available_to_promise
+#: model:ir.model.fields,field_description:stock_available_to_promise_release.field_stock_reservation__has_available_to_promise
+msgid "Has Available To Promise"
+msgstr "Ha disponibilità per promettere"
 
 #. module: stock_available_to_promise_release
 #: model:ir.model.fields,field_description:stock_available_to_promise_release.field_stock_release__id
@@ -359,7 +365,7 @@ msgstr "Politica di rilascio"
 #: model:ir.model.fields,field_description:stock_available_to_promise_release.field_stock_move__release_ready
 #: model:ir.model.fields,field_description:stock_available_to_promise_release.field_stock_picking__release_ready
 #: model:ir.model.fields,field_description:stock_available_to_promise_release.field_stock_reservation__release_ready
-#: model_terms:ir.ui.view,arch_db:stock_available_to_promise_release.view_move_release_search
+#: model_terms:ir.ui.view,arch_db:stock_available_to_promise_release.view_move_search
 #: model_terms:ir.ui.view,arch_db:stock_available_to_promise_release.view_picking_release_search
 msgid "Release Ready"
 msgstr "Rilascio pronto"
@@ -374,6 +380,21 @@ msgstr "Rilascio assegnazioni trasferimenti"
 #: model:ir.model.fields,field_description:stock_available_to_promise_release.field_stock_rule__available_to_promise_defer_pull
 msgid "Release based on Available to Promise"
 msgstr "Rilascio in base alla disponibilità alle promesse"
+
+#. module: stock_available_to_promise_release
+#: model_terms:ir.ui.view,arch_db:stock_available_to_promise_release.view_move_release_search
+msgid "Releases Overdue"
+msgstr "Rilasci in ritardo"
+
+#. module: stock_available_to_promise_release
+#: model_terms:ir.ui.view,arch_db:stock_available_to_promise_release.view_move_release_search
+msgid "Releases Today"
+msgstr "Rilasci odierni"
+
+#. module: stock_available_to_promise_release
+#: model_terms:ir.ui.view,arch_db:stock_available_to_promise_release.view_move_release_search
+msgid "Releases Upcoming"
+msgstr "Rilasci in arrivo"
 
 #. module: stock_available_to_promise_release
 #: model:ir.model,name:stock_available_to_promise_release.model_stock_return_picking

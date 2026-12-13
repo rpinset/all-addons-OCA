@@ -20,6 +20,28 @@ msgid "%s - Alternative carrier %s"
 msgstr ""
 
 #. module: stock_available_to_promise_release_delivery
+#: model:ir.model.fields,field_description:stock_available_to_promise_release_delivery.field_stock_move__carrier_id
+#: model:ir.model.fields,field_description:stock_available_to_promise_release_delivery.field_stock_reservation__carrier_id
+#: model_terms:ir.ui.view,arch_db:stock_available_to_promise_release_delivery.view_picking_release_search
+msgid "Carrier"
+msgstr ""
+
+#. module: stock_available_to_promise_release_delivery
+#: model_terms:ir.ui.view,arch_db:stock_available_to_promise_release_delivery.view_move_release_tree
+msgid "Delivery Method"
+msgstr ""
+
+#. module: stock_available_to_promise_release_delivery
+#: model:ir.model,name:stock_available_to_promise_release_delivery.model_stock_move
+msgid "Stock Move"
+msgstr ""
+
+#. module: stock_available_to_promise_release_delivery
 #: model:ir.model,name:stock_available_to_promise_release_delivery.model_stock_picking
 msgid "Transfer"
+msgstr ""
+
+#. module: stock_available_to_promise_release_delivery
+#: model_terms:ir.ui.view,arch_db:stock_available_to_promise_release_delivery.view_move_release_tree
+msgid "Weight"
 msgstr ""

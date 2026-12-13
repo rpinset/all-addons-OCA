@@ -3,10 +3,11 @@
 {
     "name": "Stock Available to Promise Release - Weight Volume",
     "summary": "Computes available to promise weight and volume",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.1.0",
     "category": "Operations/Inventory/Delivery",
     "website": "https://github.com/OCA/stock-logistics-reservation",
     "author": "Camptocamp, BCIM, Odoo Community Association (OCA)",
+    "maintainers": ["jbaudoux"],
     "license": "AGPL-3",
     "application": False,
     "installable": True,
