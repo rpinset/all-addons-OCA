@@ -1,0 +1,1 @@
+- Go to *Manufacturing \> Reporting \> BoM Matrix*.

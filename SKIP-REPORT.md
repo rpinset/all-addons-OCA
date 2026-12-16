@@ -1,8 +1,8 @@
 # Skipped repos — branch `20.0`
 
-Generated 2026-12-13 05:52 UTC
+Generated 2026-12-16 09:39 UTC
 
-Total skipped: **197**
+Total skipped: **195**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
@@ -41,7 +41,7 @@ Count: **28**
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
-Count: **169**
+Count: **167**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -138,9 +138,7 @@ Count: **169**
 | [l10n-usa](https://github.com/OCA/l10n-usa) | [20.0](https://github.com/OCA/l10n-usa/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-venezuela](https://github.com/OCA/l10n-venezuela) | [20.0](https://github.com/OCA/l10n-venezuela/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-vietnam](https://github.com/OCA/l10n-vietnam) | [20.0](https://github.com/OCA/l10n-vietnam/tree/20.0) | No directory with __manifest__.py at repo root |
-| [manufacture-reporting](https://github.com/OCA/manufacture-reporting) | [20.0](https://github.com/OCA/manufacture-reporting/tree/20.0) | No directory with __manifest__.py at repo root |
 | [margin-analysis](https://github.com/OCA/margin-analysis) | [20.0](https://github.com/OCA/margin-analysis/tree/20.0) | No directory with __manifest__.py at repo root |
-| [mass-mailing](https://github.com/OCA/mass-mailing) | [20.0](https://github.com/OCA/mass-mailing/tree/20.0) | No directory with __manifest__.py at repo root |
 | [mis-builder-contrib](https://github.com/OCA/mis-builder-contrib) | [20.0](https://github.com/OCA/mis-builder-contrib/tree/20.0) | No directory with __manifest__.py at repo root |
 | [module-composition-analysis](https://github.com/OCA/module-composition-analysis) | [20.0](https://github.com/OCA/module-composition-analysis/tree/20.0) | No directory with __manifest__.py at repo root |
 | [operating-unit](https://github.com/OCA/operating-unit) | [20.0](https://github.com/OCA/operating-unit/tree/20.0) | No directory with __manifest__.py at repo root |
