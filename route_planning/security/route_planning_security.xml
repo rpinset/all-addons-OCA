@@ -62,7 +62,7 @@
         <field name="model_id" ref="model_route_checkpoint" />
         <field
             name="domain_force"
-        >[('message_partner_ids', 'in', [user.partner_id.id])]</field>
+        >['|', ('message_partner_ids', 'in', [user.partner_id.id]), ('route_id.message_partner_ids', 'in', [user.partner_id.id])]</field>
         <field name="groups" eval="[(4, ref('group_route_planning_user'))]" />
         <field name="perm_create" eval="False" />
     </record>

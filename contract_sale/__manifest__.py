@@ -3,7 +3,7 @@
 
 {
     "name": "Contract from Sale",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.0.1",
     "category": "Sales",
     "author": "Tecnativa, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/contract",
@@ -13,6 +13,7 @@
         "security/ir.model.access.csv",
         "security/contract_security.xml",
         "views/contract.xml",
+        "views/contract_discount.xml",
         "views/res_partner_view.xml",
     ],
     "license": "AGPL-3",

@@ -121,7 +121,9 @@ class RouteCheckpoint(models.Model):
     def write(self, vals):
         if "sequence" in vals:
             for checkpoint in self:
-                previous_checkpoints = checkpoint.search_count(
+                # sudo: the check must consider all the checkpoints of the route,
+                # not only the ones visible for the current user
+                previous_checkpoints = checkpoint.sudo().search_count(
                     [
                         ("route_id", "=", checkpoint.route_id.id),
                         ("sequence", ">=", vals["sequence"]),
@@ -158,7 +160,9 @@ class RouteCheckpoint(models.Model):
         self.state = "planned"
 
     def _check_previous_checkpoints_done(self):
-        previous_checkpoints = self.search_count(
+        # sudo: the check must consider all the checkpoints of the route,
+        # not only the ones visible for the current user
+        previous_checkpoints = self.sudo().search_count(
             [
                 ("route_id", "=", self.route_id.id),
                 ("sequence", "<", self.sequence),

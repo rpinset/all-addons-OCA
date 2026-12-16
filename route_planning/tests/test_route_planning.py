@@ -5,7 +5,7 @@ from psycopg2.errors import UniqueViolation
 
 from odoo import Command
 from odoo.exceptions import UserError
-from odoo.tests import users
+from odoo.tests import Form, users
 from odoo.tools import mute_logger
 
 from .common import RouteCommon
@@ -261,6 +261,7 @@ class TestRoutePlanning(RouteCommon):
         checkpoint 2: incident with reschedule
         checkpoint 3: incident without reschedule
         After that, checkpoint 2 should be rescheduled to a new route
+        planned by another user who does not follow checkpoint 2
         """
         partners = self.partner_1 + self.partner_2 + self.partner_3
         route = self._create_route_and_checkpoints(self.area_north, partners)
@@ -281,7 +282,15 @@ class TestRoutePlanning(RouteCommon):
         # Create a new route
         # checkpoint2 should be rescheduled
         # checkpoint3 should not be rescheduled
-        new_route = self._create_route(self.area_north)
+        self.assertNotIn(self.route_user2.partner_id, checkpoint2.message_partner_ids)
+        # as in real use, the creator of the route is a follower of it
+        route_form = Form(
+            self.Route.with_user(self.route_user2).with_context(
+                tracking_disable=False, mail_create_nosubscribe=False
+            )
+        )
+        route_form.route_area_id = self.area_north
+        new_route = route_form.save()
         new_route.action_planned()
         self.assertEqual(len(new_route.checkpoint_ids), 1)
         new_checkpoint = new_route.checkpoint_ids[0]

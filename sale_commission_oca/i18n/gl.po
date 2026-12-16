@@ -1,0 +1,150 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sale_commission_oca
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__agent_id
+#, fuzzy
+msgid "Agent"
+msgstr "Agente"
+
+#. module: sale_commission_oca
+#: model:ir.model,name:sale_commission_oca.model_sale_order_line_agent
+#, fuzzy
+msgid "Agent detail of commission line in order lines"
+msgstr "Detalle do axente da liña de comisión nas liñas do pedido"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order__partner_agent_ids
+#, fuzzy
+msgid "Agents"
+msgstr "Axentes"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line__agent_ids
+#, fuzzy
+msgid "Agents & commissions"
+msgstr "Axentes e comisións"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,help:sale_commission_oca.field_sale_order_line__agent_ids
+#, fuzzy
+msgid "Agents/Commissions related to the invoice line."
+msgstr "Axentes/comisións relacionados coa liña de factura."
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line__commission_free
+#, fuzzy
+msgid "Comm. free"
+msgstr "Libre de comisión"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line__commission_status
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__commission_id
+#, fuzzy
+msgid "Commission"
+msgstr "Comisión"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__amount
+#, fuzzy
+msgid "Commission Amount"
+msgstr "Importe da comisión"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order__commission_total
+#, fuzzy
+msgid "Commissions"
+msgstr "Comisións"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__create_uid
+#, fuzzy
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__create_date
+#, fuzzy
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__currency_id
+#, fuzzy
+msgid "Currency"
+msgstr "Moeda"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__display_name
+#, fuzzy
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: sale_commission_oca
+#: model_terms:ir.ui.view,arch_db:sale_commission_oca.view_order_agent_form_inherit
+#, fuzzy
+msgid "Edit agents"
+msgstr "Editar axentes"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__id
+#, fuzzy
+msgid "ID"
+msgstr "ID"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__write_uid
+#, fuzzy
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__write_date
+#, fuzzy
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line_agent__object_id
+#, fuzzy
+msgid "Parent"
+msgstr "Pai"
+
+#. module: sale_commission_oca
+#: model:ir.model.fields,field_description:sale_commission_oca.field_sale_order_line__product_id
+#, fuzzy
+msgid "Product"
+msgstr "Produto"
+
+#. module: sale_commission_oca
+#: model_terms:ir.ui.view,arch_db:sale_commission_oca.view_order_agent_form_inherit
+#, fuzzy
+msgid "Regenerate agents"
+msgstr "Rexenerar axentes"
+
+#. module: sale_commission_oca
+#: model:ir.model,name:sale_commission_oca.model_sale_order
+#, fuzzy
+msgid "Sales Order"
+msgstr "Pedido de venda"
+
+#. module: sale_commission_oca
+#: model:ir.model,name:sale_commission_oca.model_sale_order_line
+#, fuzzy
+msgid "Sales Order Line"
+msgstr "Liña de pedido de venda"

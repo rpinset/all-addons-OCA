@@ -39,3 +39,13 @@ class TestRouteSecurity(RouteCommon):
         self.assertEqual(len(checkpoint2.message_partner_ids), 2)
         self.assertIn(self.route_user1.partner_id, checkpoint1.message_partner_ids)
         self.assertIn(self.route_user2.partner_id, checkpoint1.message_partner_ids)
+        # route_user2 sees the checkpoints of the routes they follow,
+        # even without being a follower of the checkpoint
+        checkpoint3 = self._create_checkpoint(route1, self.partner_3)
+        checkpoint3.message_unsubscribe(self.route_user2.partner_id.ids)
+        self.assertNotIn(self.route_user2.partner_id, checkpoint3.message_partner_ids)
+        self.assertTrue(
+            self.env["route.checkpoint"]
+            .with_user(self.route_user2)
+            .search([("id", "=", checkpoint3.id)])
+        )

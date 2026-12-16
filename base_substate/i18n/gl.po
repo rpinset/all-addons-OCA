@@ -1,0 +1,247 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* base_substate
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+"PO-Revision-Date: 2026-12-15 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__active
+#, fuzzy
+msgid "Active"
+msgstr "Activo"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__model
+#: model:ir.model.fields,field_description:base_substate.field_base_substate_type__model
+#: model:ir.model.fields,field_description:base_substate.field_target_state_value__model
+#, fuzzy
+msgid "Apply on"
+msgstr "Aplicar en"
+
+#. module: base_substate
+#: model_terms:ir.ui.view,arch_db:base_substate.base_substate_view_form
+#, fuzzy
+msgid "Archived"
+msgstr "Arquivado"
+
+#. module: base_substate
+#: model:ir.actions.act_window,name:base_substate.act_open_base_substate_view
+#: model:ir.model,name:base_substate.model_base_substate
+#: model:ir.ui.menu,name:base_substate.menu_base_substate
+#: model_terms:ir.ui.view,arch_db:base_substate.base_substate_view_form
+#: model_terms:ir.ui.view,arch_db:base_substate.base_substate_view_search
+#, fuzzy
+msgid "Base Substate"
+msgstr "Subestado base"
+
+#. module: base_substate
+#: model:ir.model,name:base_substate.model_base_substate_type
+#, fuzzy
+msgid "Base Substate Type"
+msgstr "Tipo de subestado base"
+
+#. module: base_substate
+#: model:ir.model,name:base_substate.model_base_substate_mixin
+#, fuzzy
+msgid "BaseSubstate Mixin"
+msgstr "Mestura de subestado base"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__create_uid
+#: model:ir.model.fields,field_description:base_substate.field_base_substate_type__create_uid
+#: model:ir.model.fields,field_description:base_substate.field_target_state_value__create_uid
+#, fuzzy
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__create_date
+#: model:ir.model.fields,field_description:base_substate.field_base_substate_type__create_date
+#: model:ir.model.fields,field_description:base_substate.field_target_state_value__create_date
+#, fuzzy
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__description
+#, fuzzy
+msgid "Description"
+msgstr "Descrición"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__display_name
+#: model:ir.model.fields,field_description:base_substate.field_base_substate_type__display_name
+#: model:ir.model.fields,field_description:base_substate.field_target_state_value__display_name
+#, fuzzy
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__mail_template_id
+#, fuzzy
+msgid "Email Template"
+msgstr "Modelo de correo electrónico"
+
+#. module: base_substate
+#: model:ir.model.fields,help:base_substate.field_base_substate__sequence
+#, fuzzy
+msgid "Gives the sequence order when applying the default substate"
+msgstr "Indica a orde de secuencia ao aplicar o subestado predeterminado"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__id
+#: model:ir.model.fields,field_description:base_substate.field_base_substate_type__id
+#: model:ir.model.fields,field_description:base_substate.field_target_state_value__id
+#, fuzzy
+msgid "ID"
+msgstr "ID"
+
+#. module: base_substate
+#: model:ir.model.fields,help:base_substate.field_base_substate__mail_template_id
+#, fuzzy
+msgid ""
+"If set, an email will be sent to the partner when the object reaches this "
+"substate."
+msgstr ""
+"Se se establece, enviarase un correo electrónico ao socio cando o obxecto "
+"acade este subestado."
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__write_uid
+#: model:ir.model.fields,field_description:base_substate.field_base_substate_type__write_uid
+#: model:ir.model.fields,field_description:base_substate.field_target_state_value__write_uid
+#, fuzzy
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__write_date
+#: model:ir.model.fields,field_description:base_substate.field_base_substate_type__write_date
+#: model:ir.model.fields,field_description:base_substate.field_target_state_value__write_date
+#, fuzzy
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: base_substate
+#: model:ir.model.fields,help:base_substate.field_base_substate__model
+#: model:ir.model.fields,help:base_substate.field_target_state_value__model
+#, fuzzy
+msgid "Model for technical use"
+msgstr "Modelo para uso técnico"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate_type__name
+#, fuzzy
+msgid "Name"
+msgstr "Nome"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__sequence
+#, fuzzy
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate_mixin__substate_id
+#, fuzzy
+msgid "Sub State"
+msgstr "Subestado"
+
+#. module: base_substate
+#: model:ir.ui.menu,name:base_substate.menu_substate_config
+#, fuzzy
+msgid "Sub State Configuration"
+msgstr "Configuración do subestado"
+
+#. module: base_substate
+#: model:ir.actions.act_window,name:base_substate.act_open_base_substate_type_view
+#: model:ir.ui.menu,name:base_substate.menu_base_substate_type
+#: model_terms:ir.ui.view,arch_db:base_substate.base_substate_type_view_form
+#: model_terms:ir.ui.view,arch_db:base_substate.base_substate_type_view_search
+#, fuzzy
+msgid "Sub State Type"
+msgstr "Tipo de subestado"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__name
+#, fuzzy
+msgid "Substate Name"
+msgstr "Nome do subestado"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_target_state_value__base_substate_type_id
+#, fuzzy
+msgid "Substate Type"
+msgstr "Tipo de subestado"
+
+#. module: base_substate
+#: model:res.groups,name:base_substate.group_substate_manager
+#, fuzzy
+msgid "Substate manager"
+msgstr "Xestor do subestado"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_base_substate_type__target_state_field
+#, fuzzy
+msgid "Target State Field"
+msgstr "Campo do estado obxectivo"
+
+#. module: base_substate
+#: model:ir.actions.act_window,name:base_substate.act_open_target_state_value_view
+#: model:ir.model,name:base_substate.model_target_state_value
+#: model:ir.model.fields,field_description:base_substate.field_base_substate__target_state_value_id
+#: model:ir.model.fields,field_description:base_substate.field_target_state_value__target_state_value
+#: model:ir.ui.menu,name:base_substate.menu_target_state_value
+#: model_terms:ir.ui.view,arch_db:base_substate.target_state_value_view_form
+#: model_terms:ir.ui.view,arch_db:base_substate.target_state_value_view_search
+#, fuzzy
+msgid "Target State Value"
+msgstr "Valor obxectivo do estado"
+
+#. module: base_substate
+#: model:ir.model.fields,field_description:base_substate.field_target_state_value__name
+#, fuzzy
+msgid "Target state Name"
+msgstr "Nome do estado obxectivo"
+
+#. module: base_substate
+#: model:ir.model.fields,help:base_substate.field_target_state_value__name
+#, fuzzy
+msgid ""
+"Target state translateble name.\n"
+"Ex: for sale order \"Quotation\", \"Sale order\", \"Locked\"..."
+msgstr ""
+"Nome traducible do estado de destino.\n"
+"Ex.: para pedido de venda «Orzamento», «Pedido de venda», «Bloqueado»..."
+
+#. module: base_substate
+#: model:ir.model.fields,help:base_substate.field_base_substate_type__target_state_field
+#, fuzzy
+msgid ""
+"Technical target state field name. Ex for sale order \"state\" for other "
+"\"status\" ... "
+msgstr ""
+"Nome do campo de estado de destino técnico. Ex. para pedido de venda "
+"\"state\" para outro \"status\" ... "
+
+#. module: base_substate
+#: model:ir.model.fields,help:base_substate.field_target_state_value__target_state_value
+#, fuzzy
+msgid ""
+"Technical target state value.\n"
+"Ex: for sale order \"draft\", \"sale\", \"done\", ..."
+msgstr ""
+"Valor de estado do obxectivo técnico.\n"
+"Ex.: para pedido de venda \"draft\", \"sale\", \"done\", ..."

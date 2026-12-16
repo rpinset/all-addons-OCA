@@ -256,7 +256,9 @@ class RouteRoute(models.Model):
 
     def _attach_checkpoint_with_incident(self):
         domain = self._prepare_domain_checkpoint_with_incident()
-        checkpoints = self.env["route.checkpoint"].search(domain)
+        # sudo: incidents may belong to routes of other users
+        # that the current user does not follow
+        checkpoints = self.env["route.checkpoint"].sudo().search(domain)
         for checkpoint in checkpoints:
             checkpoint.copy(checkpoint._prepare_vals_to_copy_incident(self))
 

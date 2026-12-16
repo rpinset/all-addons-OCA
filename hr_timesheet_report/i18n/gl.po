@@ -1,0 +1,575 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hr_timesheet_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:48+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: hr_timesheet_report
+#. odoo-python
+#: code:addons/hr_timesheet_report/report/hr_timesheet_report.py:0
+#, fuzzy
+msgid "\"%(report_name)s\" report with \"%(report_type)s\" type not found"
+msgstr "Non se atopou o informe \"%(report_name)s\" co tipo \"%(report_type)s\""
+
+#. module: hr_timesheet_report
+#. odoo-python
+#: code:addons/hr_timesheet_report/report/hr_timesheet_report.py:0
+#, fuzzy
+msgid "\"%(report_type)s\" report type is not supported"
+msgstr "O tipo de informe \"%(report_type)s\" non é compatible"
+
+#. module: hr_timesheet_report
+#. odoo-python
+#: code:addons/hr_timesheet_report/report/hr_timesheet_report.py:0
+#, fuzzy
+msgid "%(field_title)s not set"
+msgstr "%(field_title)s non está definido"
+
+#. module: hr_timesheet_report
+#. odoo-python
+#: code:addons/hr_timesheet_report/report/hr_timesheet_report.py:0
+msgid "%(left)s » %(right)s"
+msgstr ""
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "<span>Date Range:</span>"
+msgstr "<span>Intervalo de datas:</span>"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "<span>Timesheets Report</span>"
+msgstr "<span>Informe de follas de horas</span>"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "<strong>Subtotal</strong>"
+msgstr "<strong>Subtotal</strong>"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__line_ids
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__any_line_id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__line_ids
+#, fuzzy
+msgid "Account Analytics Lines"
+msgstr "Liñas de contas analíticas"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field__aggregation
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__aggregation
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__aggregation
+#, fuzzy
+msgid "Aggregation"
+msgstr "Agregación"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_account_analytic_line
+#, fuzzy
+msgid "Analytic Line"
+msgstr "Liña analítica"
+
+#. module: hr_timesheet_report
+#. odoo-python
+#: code:addons/hr_timesheet_report/wizards/hr_timesheet_report_wizard.py:0
+#, fuzzy
+msgid "At least one Details field must be specified!"
+msgstr "Debe especificarse polo menos un campo de detalles!"
+
+#. module: hr_timesheet_report
+#. odoo-python
+#: code:addons/hr_timesheet_report/wizards/hr_timesheet_report_wizard.py:0
+#, fuzzy
+msgid "At least one field must be listed in Details Fields"
+msgstr "Debe indicarse polo menos un campo en Campos de detalles"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.hr_timesheet_report_wizard_form
+#, fuzzy
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__cell_classes
+#, fuzzy
+msgid "Cell classes"
+msgstr "Clases de cela"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__create_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__create_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__create_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__create_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__create_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__create_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__create_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__create_uid
+#, fuzzy
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__create_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__create_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__create_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__create_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__create_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__create_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__create_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__create_date
+#, fuzzy
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__department_ids
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__department_ids
+#, fuzzy
+msgid "Departments"
+msgstr "Departamentos"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "Departments:"
+msgstr "Departamentos:"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__entry_field_ids
+#, fuzzy
+msgid "Details Fields"
+msgstr "Campos de detalle"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__display_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__display_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__display_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__display_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__display_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__display_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__display_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__display_name
+#, fuzzy
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__employee_category_ids
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__employee_category_ids
+#, fuzzy
+msgid "Employee Tags"
+msgstr "Etiquetas do empregado"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "Employee Tags:"
+msgstr "Etiquetas de empregado:"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__employee_ids
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__employee_ids
+#, fuzzy
+msgid "Employees"
+msgstr "Empregados"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "Employees:"
+msgstr "Empregados:"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__date_to
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__date_to
+#, fuzzy
+msgid "End Date"
+msgstr "Data de finalización"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__entry_ids
+#, fuzzy
+msgid "Entries"
+msgstr "Asentos"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__entry_field_ids
+#, fuzzy
+msgid "Entry Fields"
+msgstr "Campos de entrada"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.hr_timesheet_report_wizard_form
+#, fuzzy
+msgid "Export to PDF"
+msgstr "Exportar a PDF"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.hr_timesheet_report_wizard_form
+#, fuzzy
+msgid "Export to XLSX"
+msgstr "Exportar a XLSX"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field__field_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__field_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__field_name
+#, fuzzy
+msgid "Field"
+msgstr "Campo"
+
+#. module: hr_timesheet_report
+#: model:ir.model.constraint,message:hr_timesheet_report.constraint_hr_timesheet_report_field_entry_field_name_uniq
+#: model:ir.model.constraint,message:hr_timesheet_report.constraint_hr_timesheet_report_field_field_name_uniq
+#: model:ir.model.constraint,message:hr_timesheet_report.constraint_hr_timesheet_report_field_groupby_field_name_uniq
+#, fuzzy
+msgid "Field can be reported only once!"
+msgstr "O campo só se pode informar unha vez!"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field__field_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__field_name
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__field_name
+#, fuzzy
+msgid "Field name"
+msgstr "Nome do campo"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field__field_title
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__field_title
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__field_title
+#, fuzzy
+msgid "Field title"
+msgstr "Título do campo"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field__field_type
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__field_type
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__field_type
+#, fuzzy
+msgid "Field type"
+msgstr "Tipo de campo"
+
+#. module: hr_timesheet_report
+#: model:ir.actions.act_window,name:hr_timesheet_report.action_timesheet_report_wizard
+#: model:ir.actions.server,name:hr_timesheet_report.action_timesheet_report_wizard_from_selection
+#, fuzzy
+msgid "Generate Timesheet Report"
+msgstr "Xerar informe de follas de horas"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__group_id
+#, fuzzy
+msgid "Group"
+msgstr "Grupo"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__groupby_field_ids
+#, fuzzy
+msgid "Group-By Fields"
+msgstr "Campos de agrupación"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field__groupby
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__groupby
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__groupby
+#, fuzzy
+msgid "Group-by expression"
+msgstr "Expresión de agrupación"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__grouping_field_ids
+#, fuzzy
+msgid "Grouping Fields"
+msgstr "Campos de agrupación"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__group_ids
+#, fuzzy
+msgid "Groups"
+msgstr "Grupos"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_hr_timesheet_report
+#, fuzzy
+msgid "HR Timesheet Report"
+msgstr "Informe de follas de horas de RRHH"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_hr_timesheet_report_wizard
+#, fuzzy
+msgid "HR Timesheet Report Wizard"
+msgstr "Asistente do informe de follas de horas de RRHH"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_hr_timesheet_report_wizard_field
+#, fuzzy
+msgid "HR Timesheet Report Wizard field"
+msgstr "Campo do asistente do informe de follas de horas de RRHH"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_hr_timesheet_report_wizard_field_details
+#, fuzzy
+msgid "HR Timesheet Report Wizard field (details)"
+msgstr "Campo do asistente do informe de follas de horas de RRHH (detalles)"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_hr_timesheet_report_wizard_field_grouping
+#, fuzzy
+msgid "HR Timesheet Report Wizard field (grouping)"
+msgstr "Campo do asistente do informe de follas de horas de RRHH (agrupación)"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_hr_timesheet_report_entry
+#, fuzzy
+msgid "HR Timesheet Report entry"
+msgstr "Entrada do informe de follas de horas de RRHH"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_hr_timesheet_report_field
+#, fuzzy
+msgid "HR Timesheet Report field"
+msgstr "Campo do informe de follas de horas de RRHH"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_hr_timesheet_report_field_entry
+#, fuzzy
+msgid "HR Timesheet Report field (entry)"
+msgstr "Campo do informe de follas de horas de RRHH (entrada)"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_hr_timesheet_report_field_groupby
+#, fuzzy
+msgid "HR Timesheet Report field (groupby)"
+msgstr "Campo do informe de follas de horas de RRHH (agrupación)"
+
+#. module: hr_timesheet_report
+#: model:ir.model,name:hr_timesheet_report.model_hr_timesheet_report_group
+#, fuzzy
+msgid "HR Timesheet Report group"
+msgstr "Grupo do informe de follas de horas de RRHH"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__has_line_ids
+#, fuzzy
+msgid "Has lines (technical)"
+msgstr "Ten liñas (técnico)"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__id
+#, fuzzy
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__write_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__write_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__write_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__write_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__write_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__write_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__write_uid
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__write_uid
+#, fuzzy
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__write_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__write_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__write_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__write_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__write_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__write_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__write_date
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__write_date
+#, fuzzy
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__name
+#, fuzzy
+msgid "Name"
+msgstr "Nome"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__project_ids
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__project_ids
+#, fuzzy
+msgid "Projects"
+msgstr "Proxectos"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "Projects:"
+msgstr "Proxectos:"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field__report_id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__report_id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__report_id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__report_id
+#, fuzzy
+msgid "Report"
+msgstr "Informe"
+
+#. module: hr_timesheet_report
+#. odoo-python
+#: code:addons/hr_timesheet_report/report/hr_timesheet_report.py:0
+#, fuzzy
+msgid "Report %(num)s"
+msgstr "Informe %(num)s"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__scope
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__scope
+#, fuzzy
+msgid "Scope"
+msgstr "Ámbito"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__sequence
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field__sequence
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_entry__sequence
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_field_groupby__sequence
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__sequence
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field__sequence
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__sequence
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__sequence
+#, fuzzy
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__date_from
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__date_from
+#, fuzzy
+msgid "Start Date"
+msgstr "Data de inicio"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__task_ids
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__task_ids
+#, fuzzy
+msgid "Tasks"
+msgstr "Tarefas"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "Tasks:"
+msgstr "Tarefas:"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__time_format
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard__time_format
+#, fuzzy
+msgid "Time format"
+msgstr "Formato de hora"
+
+#. module: hr_timesheet_report
+#: model:ir.actions.report,name:hr_timesheet_report.action_report_qweb_html
+#: model:ir.actions.report,name:hr_timesheet_report.action_report_qweb_pdf
+#: model:ir.actions.report,name:hr_timesheet_report.action_report_xlsx
+#: model:ir.model,name:hr_timesheet_report.model_report_hr_timesheet_report_report
+#, fuzzy
+msgid "Timesheet Report"
+msgstr "Informe de partes de horas"
+
+#. module: hr_timesheet_report
+#: model:ir.ui.menu,name:hr_timesheet_report.menu_timesheet_report_wizard
+#, fuzzy
+msgid "Timesheet Report Wizard"
+msgstr "Asistente do informe de follas de horas"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field__field_title
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__field_title
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__field_title
+#, fuzzy
+msgid "Title"
+msgstr "Título"
+
+#. module: hr_timesheet_report
+#. odoo-python
+#: code:addons/hr_timesheet_report/report/hr_timesheet_report.py:0
+#, fuzzy
+msgid "Total"
+msgstr "Total"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report__total_unit_amount
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_entry__total_unit_amount
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_group__total_unit_amount
+#, fuzzy
+msgid "Total Quantity"
+msgstr "Cantidade total"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field__field_type
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__field_type
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__field_type
+#, fuzzy
+msgid "Type"
+msgstr "Tipo"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.hr_timesheet_report_wizard_form
+#, fuzzy
+msgid "View"
+msgstr "Vista"
+
+#. module: hr_timesheet_report
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field__wizard_id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_details__wizard_id
+#: model:ir.model.fields,field_description:hr_timesheet_report.field_hr_timesheet_report_wizard_field_grouping__wizard_id
+#, fuzzy
+msgid "Wizard"
+msgstr "Asistente"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "on"
+msgstr "o"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "selected entries"
+msgstr "entradas seleccionadas"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "since"
+msgstr "desde"
+
+#. module: hr_timesheet_report
+#: model_terms:ir.ui.view,arch_db:hr_timesheet_report.report
+#, fuzzy
+msgid "until"
+msgstr "ata"

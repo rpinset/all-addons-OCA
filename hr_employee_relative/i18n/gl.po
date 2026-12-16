@@ -1,0 +1,226 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* hr_employee_relative
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+"PO-Revision-Date: 2026-12-15 19:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__age_day
+#: model_terms:ir.ui.view,arch_db:hr_employee_relative.hr_employee_relative_view_tree
+#, fuzzy
+msgid "Age (Days)"
+msgstr "Idade (días)"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__age_month
+#: model_terms:ir.ui.view,arch_db:hr_employee_relative.hr_employee_relative_view_tree
+#, fuzzy
+msgid "Age (Months)"
+msgstr "Idade (meses)"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__age_year
+#: model_terms:ir.ui.view,arch_db:hr_employee_relative.hr_employee_relative_view_tree
+#, fuzzy
+msgid "Age (Years)"
+msgstr "Idade (anos)"
+
+#. module: hr_employee_relative
+#: model:hr.employee.relative.relation,name:hr_employee_relative.relation_child
+#, fuzzy
+msgid "Child"
+msgstr "Fillo"
+
+#. module: hr_employee_relative
+#: model:hr.employee.relative.relation,name:hr_employee_relative.relation_cousin
+#, fuzzy
+msgid "Cousin"
+msgstr "Curmán/curmá"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__create_uid
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative_relation__create_uid
+#, fuzzy
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__create_date
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative_relation__create_date
+#, fuzzy
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__date_of_birth
+#, fuzzy
+msgid "Date Of Birth"
+msgstr "Data de nacemento"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__display_name
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative_relation__display_name
+#, fuzzy
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: hr_employee_relative
+#: model:ir.model,name:hr_employee_relative.model_hr_employee
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__employee_id
+#, fuzzy
+msgid "Employee"
+msgstr "Empregado"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields.selection,name:hr_employee_relative.selection__hr_employee_relative__gender__female
+#, fuzzy
+msgid "Female"
+msgstr "Feminino"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__gender
+#, fuzzy
+msgid "Gender"
+msgstr "Xénero"
+
+#. module: hr_employee_relative
+#: model:hr.employee.relative.relation,name:hr_employee_relative.relation_grandchild
+#, fuzzy
+msgid "Grandchild"
+msgstr "Neto/neta"
+
+#. module: hr_employee_relative
+#: model:hr.employee.relative.relation,name:hr_employee_relative.relation_grandparent
+#, fuzzy
+msgid "Grandparent"
+msgstr "Avó/avoa"
+
+#. module: hr_employee_relative
+#: model:ir.model,name:hr_employee_relative.model_hr_employee_relative
+#, fuzzy
+msgid "HR Employee Relative"
+msgstr "RRHH Parentes de empregados"
+
+#. module: hr_employee_relative
+#: model:ir.model,name:hr_employee_relative.model_hr_employee_relative_relation
+#, fuzzy
+msgid "HR Employee Relative Relation"
+msgstr "RRHH Relación de parente de empregado"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__id
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative_relation__id
+#, fuzzy
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__job
+#, fuzzy
+msgid "Job"
+msgstr "Traballo"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__write_uid
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative_relation__write_uid
+#, fuzzy
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__write_date
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative_relation__write_date
+#, fuzzy
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields.selection,name:hr_employee_relative.selection__hr_employee_relative__gender__male
+#, fuzzy
+msgid "Male"
+msgstr "Masculino"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__name
+#, fuzzy
+msgid "Name"
+msgstr "Nome"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__notes
+#, fuzzy
+msgid "Notes"
+msgstr "Notas"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields.selection,name:hr_employee_relative.selection__hr_employee_relative__gender__other
+#, fuzzy
+msgid "Other"
+msgstr "Outro"
+
+#. module: hr_employee_relative
+#: model:hr.employee.relative.relation,name:hr_employee_relative.relation_parent
+#, fuzzy
+msgid "Parent"
+msgstr "Pai"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__partner_id
+#, fuzzy
+msgid "Partner"
+msgstr "Contacto"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__phone_number
+#, fuzzy
+msgid "Phone Number"
+msgstr "Número de teléfono"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative__relation_id
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee_relative_relation__name
+#, fuzzy
+msgid "Relation"
+msgstr "Parentesco"
+
+#. module: hr_employee_relative
+#: model:ir.model.fields,field_description:hr_employee_relative.field_hr_employee__relative_ids
+#, fuzzy
+msgid "Relative"
+msgstr "Relativo"
+
+#. module: hr_employee_relative
+#: model_terms:ir.ui.view,arch_db:hr_employee_relative.hr_employee_view_form
+#, fuzzy
+msgid "Relatives"
+msgstr "Parentes"
+
+#. module: hr_employee_relative
+#: model:hr.employee.relative.relation,name:hr_employee_relative.relation_sibling
+#, fuzzy
+msgid "Sibling"
+msgstr "Irmán/irmá"
+
+#. module: hr_employee_relative
+#: model:hr.employee.relative.relation,name:hr_employee_relative.relation_significant_other
+#, fuzzy
+msgid "Significant Other"
+msgstr "Parella"
+
+#. module: hr_employee_relative
+#: model:hr.employee.relative.relation,name:hr_employee_relative.relation_spouse
+#, fuzzy
+msgid "Spouse"
+msgstr "Cónxuxe"

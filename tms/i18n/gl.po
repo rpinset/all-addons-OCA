@@ -1,0 +1,3189 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* tms
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+"PO-Revision-Date: 2026-12-15 23:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__supplier_invoice_count
+#, fuzzy
+msgid "# Vendor Bills"
+msgstr "# Facturas de provedor"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_kanban
+#, fuzzy
+msgid ""
+"<i class=\"fa fa-long-arrow-right mx-2 oe_read_only\" aria-label=\"Arrow "
+"icon\" title=\"Arrow\"/>"
+msgstr ""
+"<i class=\"fa fa-long-arrow-right mx-2 oe_read_only\" aria-label=\"Icona de "
+"frecha\" title=\"Frecha\"/>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_crew_view_kanban
+#, fuzzy
+msgid "<span class=\"badge badge-primary\">Crew</span>"
+msgstr "<span class=\"badge badge-primary\">Tripulación</span>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_team_view_kanban
+#, fuzzy
+msgid ""
+"<span class=\"fa fa-bus me-2\" aria-label=\"Vehicle\" title=\"Vehicles\"/>\n"
+"                                                <span>Vehicles: </span>"
+msgstr ""
+"<span class=\"fa fa-bus me-2\" aria-label=\"Veículo\" title=\"Veículos\"/>\n"
+"                                                <span>Veículos: </span>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_kanban
+#, fuzzy
+msgid "<span class=\"fa fa-car me-2\" aria-label=\"Vehicle\" title=\"Vehicle\"/>"
+msgstr ""
+"<span class=\"fa fa-car me-2\" aria-label=\"Veículo\" title=\"Veículo\"/>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_kanban
+#, fuzzy
+msgid "<span class=\"fa fa-map-o me-2\" title=\"Route\"/>"
+msgstr "<span class=\"fa fa-map-o me-2\" title=\"Ruta\"/>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_kanban
+#, fuzzy
+msgid "<span class=\"fa fa-phone me-2\" aria-label=\"Mobile\" title=\"Mobile\"/>"
+msgstr "<span class=\"fa fa-phone me-2\" aria-label=\"Móbil\" title=\"Móbil\"/>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_team_view_kanban
+#, fuzzy
+msgid ""
+"<span class=\"fa fa-users me-2\" aria-label=\"Driver\" title=\"Drivers\"/>\n"
+"                                                <span>Drivers: </span>"
+msgstr ""
+"<span class=\"fa fa-users me-2\" aria-label=\"Condutor\" "
+"title=\"Condutores\"/>\n"
+"                                                <span>Condutores: </span>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_kanban
+#, fuzzy
+msgid "<span class=\"fa fa-users me-2\" aria-label=\"Team\" title=\"Team\"/>"
+msgstr ""
+"<span class=\"fa fa-users me-2\" aria-label=\"Equipo\" title=\"Equipo\"/>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#, fuzzy
+msgid "<span class=\"w-75\">Hours</span>"
+msgstr "<span class=\"w-75\">Horas</span>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.fleet_vehicle_inherit_view_form
+#, fuzzy
+msgid ""
+"<span invisible=\"operation != 'passenger'\" class=\"w-50\">Passengers\n"
+"                                </span>"
+msgstr ""
+"<span invisible=\"operation != 'passenger'\" class=\"w-50\">Pasaxeiros\n"
+"                                </span>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_kanban
+#, fuzzy
+msgid "<span>Reporting</span>"
+msgstr "<span>Informes</span>"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_kanban
+#, fuzzy
+msgid "<span>View</span>"
+msgstr "<span>Vista</span>"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__tms_driver__driver_license_type__a
+#, fuzzy
+msgid "A - Motorcycles"
+msgstr "A - Motocicletas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_account_payable_id
+#, fuzzy
+msgid "Account Payable"
+msgstr "Conta a pagar"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_account_receivable_id
+#, fuzzy
+msgid "Account Receivable"
+msgstr "Conta a cobrar"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__message_needaction
+#: model:ir.model.fields,field_description:tms.field_tms_order__message_needaction
+#, fuzzy
+msgid "Action Needed"
+msgstr "Acción necesaria"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__active
+#: model:ir.model.fields,field_description:tms.field_tms_driver__active
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__active
+#: model:ir.model.fields,field_description:tms.field_tms_order__active
+#: model:ir.model.fields,field_description:tms.field_tms_route__active
+#: model:ir.model.fields,field_description:tms.field_tms_stage__active
+#: model:ir.model.fields,field_description:tms.field_tms_team__active
+#: model:ir.model.fields.selection,name:tms.selection__tms_insurance__state__active
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_kanban
+#, fuzzy
+msgid "Active"
+msgstr "Activo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__active_lang_count
+#, fuzzy
+msgid "Active Lang Count"
+msgstr "Número de idiomas activos"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__activity_ids
+#: model:ir.model.fields,field_description:tms.field_tms_order__activity_ids
+#, fuzzy
+msgid "Activities"
+msgstr "Actividades"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__activity_exception_decoration
+#: model:ir.model.fields,field_description:tms.field_tms_order__activity_exception_decoration
+#, fuzzy
+msgid "Activity Exception Decoration"
+msgstr "Indicador de excepción de actividade"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__activity_state
+#: model:ir.model.fields,field_description:tms.field_tms_order__activity_state
+#, fuzzy
+msgid "Activity State"
+msgstr "Estado da actividade"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__activity_type_icon
+#: model:ir.model.fields,field_description:tms.field_tms_order__activity_type_icon
+#, fuzzy
+msgid "Activity Type Icon"
+msgstr "Icona do tipo de actividade"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_fleet_activity_types
+#, fuzzy
+msgid "Activity Types"
+msgstr "Tipos de actividade"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#, fuzzy
+msgid "Add a description for the order..."
+msgstr "Engadir unha descrición para o pedido..."
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_stage_form_view
+#, fuzzy
+msgid "Add a description..."
+msgstr "Engadir unha descrición..."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__type
+#, fuzzy
+msgid "Address Type"
+msgstr "Tipo de enderezo"
+
+#. module: tms
+#: model:res.groups,name:tms.group_tms_admin
+#, fuzzy
+msgid "Administrator"
+msgstr "Administrador"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_tms_operation_trip
+#, fuzzy
+msgid "All Trips"
+msgstr "Todas as viaxes"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__lang
+#, fuzzy
+msgid ""
+"All the emails and documents sent to this contact will be translated in this"
+" language."
+msgstr ""
+"Todos os correos electrónicos e documentos enviados a este contacto "
+"traduciranse neste idioma."
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Allow the use of predefined routes in trips"
+msgstr "Permitir o uso de rutas predefinidas nas viaxes"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_crew_search
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_order_search
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_search
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_stage_search
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_team_search
+#, fuzzy
+msgid "Archived"
+msgstr "Arquivado"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_kanban
+#, fuzzy
+msgid "Arrow"
+msgstr "Frecha"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_kanban
+#, fuzzy
+msgid "Arrow icon"
+msgstr "Icona de frecha"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__message_attachment_count
+#: model:ir.model.fields,field_description:tms.field_tms_order__message_attachment_count
+#, fuzzy
+msgid "Attachment Count"
+msgstr "Número de ficheiros adxuntos"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__autopost_bills
+#, fuzzy
+msgid "Auto-post bills"
+msgstr "Rexistrar facturas automaticamente"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__autopost_bills
+#, fuzzy
+msgid "Automatically post bills for this trusted partner"
+msgstr "Rexistrar facturas automaticamente para este contacto de confianza"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__receipt_reminder_email
+#, fuzzy
+msgid ""
+"Automatically send a confirmation email to the vendor X days before the "
+"expected receipt date, asking him to confirm the exact date."
+msgstr ""
+"Envíe automaticamente un correo electrónico de confirmación ao provedor X "
+"días antes da data de recepción prevista, pedíndolle que confirme a data "
+"exacta."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__avatar_1920
+#, fuzzy
+msgid "Avatar"
+msgstr "Avatar"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__avatar_1024
+#, fuzzy
+msgid "Avatar 1024"
+msgstr "Avatar 1024"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__avatar_128
+#, fuzzy
+msgid "Avatar 128"
+msgstr "Avatar 128"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__avatar_256
+#, fuzzy
+msgid "Avatar 256"
+msgstr "Avatar 256"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__avatar_512
+#, fuzzy
+msgid "Avatar 512"
+msgstr "Avatar 512"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__tms_driver__driver_license_type__b
+#, fuzzy
+msgid "B - Automobiles"
+msgstr "B - Automóbiles"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__bank_account_count
+#, fuzzy
+msgid "Bank"
+msgstr "Banco"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__bank_ids
+#, fuzzy
+msgid "Banks"
+msgstr "Bancos"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__barcode
+#, fuzzy
+msgid "Barcode"
+msgstr "Código de barras"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__is_blacklisted
+#, fuzzy
+msgid "Blacklist"
+msgstr "Lista negra"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__message_bounce
+#, fuzzy
+msgid "Bounce"
+msgstr "Rebotado"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__buyer_id
+#, fuzzy
+msgid "Buyer"
+msgstr "Comprador"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__tms_driver__driver_license_type__c
+#, fuzzy
+msgid "C - Truck"
+msgstr "C - Camión"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__tms_insurance__state__cancelled
+#, fuzzy
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#. module: tms
+#. odoo-python
+#: code:addons/tms/models/tms_stage.py:0
+#, fuzzy
+msgid ""
+"Cannot create TMS Stage because it has the same Type and Sequence of an "
+"existing TMS Stage."
+msgstr ""
+"Non se pode crear a etapa TMS porque ten o mesmo tipo e a mesma secuencia ca "
+"unha etapa TMS existente."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_fleet_vehicle__capacity
+#: model_terms:ir.ui.view,arch_db:tms.fleet_vehicle_inherit_view_form
+#, fuzzy
+msgid "Capacity"
+msgstr "Capacidade"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__fleet_vehicle__operation__cargo
+#, fuzzy
+msgid "Cargo"
+msgstr "Carga"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_fleet_vehicle__cargo_uom_id
+#, fuzzy
+msgid "Cargo Uom"
+msgstr "UdM de carga"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_config_fleet_models_categories
+#, fuzzy
+msgid "Categories"
+msgstr "Categorías"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__channel_ids
+#, fuzzy
+msgid "Channels"
+msgstr "Canles"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__is_company
+#, fuzzy
+msgid "Check if the contact is a company, otherwise it is a person"
+msgstr ""
+"Marque esta casilla se o contacto é unha empresa. Se non, é unha persoa."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__employee
+#, fuzzy
+msgid "Check this box if this contact is an Employee."
+msgstr "Seleccione a casilla se o contacto é un empregado."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__city
+#, fuzzy
+msgid "City"
+msgstr "Cidade"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_stage__custom_color
+#, fuzzy
+msgid "Color Code"
+msgstr "Código de cor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__color
+#: model:ir.model.fields,field_description:tms.field_tms_team__color
+#, fuzzy
+msgid "Color Index"
+msgstr "Índice de cores"
+
+#. module: tms
+#. odoo-python
+#: code:addons/tms/models/tms_stage.py:0
+#, fuzzy
+msgid "Color code should be Hex Code. Ex:-#FFFFFF"
+msgstr "O código de cor debe ser o código hexadecimal. Ex.: -#FFFFFF"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__commercial_partner_id
+#, fuzzy
+msgid "Commercial Entity"
+msgstr "Entidade comercial"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__ref_company_ids
+#, fuzzy
+msgid "Companies that refers to partner"
+msgstr "Empresas que se refiren ao contacto"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__company_id
+#: model:ir.model.fields,field_description:tms.field_tms_driver__company_id
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__company_id
+#: model:ir.model.fields,field_description:tms.field_tms_order__company_id
+#: model:ir.model.fields,field_description:tms.field_tms_stage__company_id
+#: model:ir.model.fields,field_description:tms.field_tms_team__company_id
+#, fuzzy
+msgid "Company"
+msgstr "Empresa"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__company_registry
+#, fuzzy
+msgid "Company ID"
+msgstr "ID da compañía"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__company_registry_label
+#, fuzzy
+msgid "Company ID Label"
+msgstr "Etiqueta de identificación da empresa"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__company_name
+#, fuzzy
+msgid "Company Name"
+msgstr "Nome da empresa"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__commercial_company_name
+#, fuzzy
+msgid "Company Name Entity"
+msgstr "Entidade do nome da empresa"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__company_type
+#, fuzzy
+msgid "Company Type"
+msgstr "Tipo de compañía"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_insurance__company_id
+#, fuzzy
+msgid "Company related to this insurance"
+msgstr "Empresa relacionada con este seguro"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_crew__company_id
+#: model:ir.model.fields,help:tms.field_tms_order__company_id
+#: model:ir.model.fields,help:tms.field_tms_team__company_id
+#, fuzzy
+msgid "Company related to this order"
+msgstr "Empresa relacionada con esta orde"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__contact_address
+#, fuzzy
+msgid "Complete Address"
+msgstr "Enderezo completo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__complete_name
+#, fuzzy
+msgid "Complete Name"
+msgstr "Nome completo"
+
+#. module: tms
+#: model:ir.model,name:tms.model_res_config_settings
+#, fuzzy
+msgid "Config Settings"
+msgstr "Axustes de configuración"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.config
+#, fuzzy
+msgid "Configuration"
+msgstr "Configuración"
+
+#. module: tms
+#: model:ir.model,name:tms.model_res_partner
+#: model:ir.model.fields,field_description:tms.field_tms_driver__child_ids
+#, fuzzy
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_fleet_contracts
+#, fuzzy
+msgid "Contracts"
+msgstr "Contratos"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_fleet_reporting_cost
+#, fuzzy
+msgid "Costs"
+msgstr "Custos"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__message_bounce
+#, fuzzy
+msgid "Counter of the number of bounced emails for this contact"
+msgstr "Contador do número de correos electrónicos devoltos deste contacto"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__country_id
+#, fuzzy
+msgid "Country"
+msgstr "País"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__country_code
+#, fuzzy
+msgid "Country Code"
+msgstr "Código de país"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_insurance_view_form
+#, fuzzy
+msgid "Coverage"
+msgstr "Cobertura"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__coverage_details
+#, fuzzy
+msgid "Coverage Details"
+msgstr "Detalles da cobertura"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Create Trip Orders with Sale Orders"
+msgstr "Crear ordes de viaxe cos pedidos de venda"
+
+#. module: tms
+#: model_terms:ir.actions.act_window,help:tms.action_tms_stage
+#, fuzzy
+msgid "Create a Stage."
+msgstr "Crear unha etapa."
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Create vendor bills and customer invoices when completing trip orders."
+msgstr ""
+"Crear facturas de provedor e facturas de cliente ao completar as ordes de "
+"viaxe."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__create_uid
+#: model:ir.model.fields,field_description:tms.field_tms_driver__create_uid
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__create_uid
+#: model:ir.model.fields,field_description:tms.field_tms_order__create_uid
+#: model:ir.model.fields,field_description:tms.field_tms_route__create_uid
+#: model:ir.model.fields,field_description:tms.field_tms_stage__create_uid
+#: model:ir.model.fields,field_description:tms.field_tms_team__create_uid
+#, fuzzy
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__create_date
+#: model:ir.model.fields,field_description:tms.field_tms_driver__create_date
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__create_date
+#: model:ir.model.fields,field_description:tms.field_tms_order__create_date
+#: model:ir.model.fields,field_description:tms.field_tms_route__create_date
+#: model:ir.model.fields,field_description:tms.field_tms_stage__create_date
+#: model:ir.model.fields,field_description:tms.field_tms_team__create_date
+#, fuzzy
+msgid "Created on"
+msgstr "Creado o"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__credit_limit
+#, fuzzy
+msgid "Credit Limit"
+msgstr "Crédito concedido"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__credit_to_invoice
+#, fuzzy
+msgid "Credit To Invoice"
+msgstr "Crédito a facturar"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__credit_limit
+#, fuzzy
+msgid "Credit limit specific to this partner."
+msgstr "Crédito concedido específico para este contacto."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__crew_id
+#: model:ir.model.fields,field_description:tms.field_tms_team__crew_ids
+#, fuzzy
+msgid "Crew"
+msgstr "Tripulación"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__crew_active
+#, fuzzy
+msgid "Crew Active"
+msgstr "Tripulación activa"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__crew_ids_domain
+#, fuzzy
+msgid "Crew Ids Domain"
+msgstr "Dominio dos ids de tripulación"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_crew_view_form
+#, fuzzy
+msgid "Crew Name"
+msgstr "Nome da tripulación"
+
+#. module: tms
+#: model:ir.model.constraint,message:tms.constraint_tms_crew_name_uniq
+#, fuzzy
+msgid "Crew name already exists!"
+msgstr "Xa existe o nome da tripulación!"
+
+#. module: tms
+#: model:ir.actions.act_window,name:tms.action_tms_config_crew
+#: model:ir.actions.act_window,name:tms.action_tms_dash_crew
+#: model:ir.model.fields,field_description:tms.field_tms_driver__crew_ids
+#: model:ir.ui.menu,name:tms.menu_tms_config_crew
+#: model_terms:ir.ui.view,arch_db:tms.tms_team_view_form
+#, fuzzy
+msgid "Crews"
+msgstr "Tripulacións"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_kanban
+#, fuzzy
+msgid "Crews:"
+msgstr "Tripulacións:"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__currency_id
+#, fuzzy
+msgid "Currency"
+msgstr "Moeda"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_stock_customer
+#, fuzzy
+msgid "Customer Location"
+msgstr "Localización de cliente"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_payment_term_id
+#, fuzzy
+msgid "Customer Payment Terms"
+msgstr "Condicións de pagamento de cliente"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__customer_rank
+#, fuzzy
+msgid "Customer Rank"
+msgstr "Rango do cliente"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__tms_driver__driver_license_type__d
+#, fuzzy
+msgid "D - Bus"
+msgstr "D - Autobús"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.dashboard
+#, fuzzy
+msgid "Dashboard"
+msgstr "Taboleiro"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__date_end
+#, fuzzy
+msgid "Date End"
+msgstr "Data de finalización"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__date_start
+#, fuzzy
+msgid "Date Start"
+msgstr "Data de inicio"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__reminder_date_before_receipt
+#, fuzzy
+msgid "Days Before Receipt"
+msgstr "Días antes da recepción"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__days_sales_outstanding
+#, fuzzy
+msgid "Days Sales Outstanding (DSO)"
+msgstr "Período medio de cobros (DSO)"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Days before expiration"
+msgstr "Días antes do vencemento"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Default Distance UoM"
+msgstr "UdM de distancia predeterminada"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Default Length UoM"
+msgstr "UdM de lonxitude predeterminada"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Default Speed UoM"
+msgstr "UdM de velocidade predeterminada"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Default Time UoM"
+msgstr "UdM de tempo predeterminada"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__default_vehicle_id
+#, fuzzy
+msgid "Default Vehicle"
+msgstr "Vehículo predeterminado"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Default Weight UoM"
+msgstr "UdM de peso predeterminada"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_delivery_carrier_id
+#, fuzzy
+msgid "Default delivery method used in sales orders."
+msgstr "Método de entrega predeterminado utilizado nos pedidos de venda."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_stage__is_completed
+#, fuzzy
+msgid "Defines how this stage is evaluated as completed stage"
+msgstr "Define como se avalía esta etapa como etapa completada"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__trust
+#, fuzzy
+msgid "Degree of trust you have in this debtor"
+msgstr "Grao de confianza que ten neste debedor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_delivery_carrier_id
+#, fuzzy
+msgid "Delivery Method"
+msgstr "Método de envío"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__description
+#: model:ir.model.fields,field_description:tms.field_tms_order__description
+#: model:ir.model.fields,field_description:tms.field_tms_stage__description
+#: model:ir.model.fields,field_description:tms.field_tms_team__description
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#, fuzzy
+msgid "Description"
+msgstr "Descrición"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__destination_id
+#, fuzzy
+msgid "Destination"
+msgstr "Destino"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__destination_location
+#: model:ir.model.fields,field_description:tms.field_tms_route__destination_location_id
+#, fuzzy
+msgid "Destination Location"
+msgstr "Localización de destino"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__display_invoice_edi_format
+#, fuzzy
+msgid "Display Invoice Edi Format"
+msgstr "Mostrar formato EDI da factura"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__display_invoice_template_pdf_report_id
+#, fuzzy
+msgid "Display Invoice Template Pdf Report"
+msgstr "Mostrar informe PDF do modelo de factura"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__display_name
+#: model:ir.model.fields,field_description:tms.field_tms_driver__display_name
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__display_name
+#: model:ir.model.fields,field_description:tms.field_tms_order__display_name
+#: model:ir.model.fields,field_description:tms.field_tms_route__display_name
+#: model:ir.model.fields,field_description:tms.field_tms_stage__display_name
+#: model:ir.model.fields,field_description:tms.field_tms_team__display_name
+#, fuzzy
+msgid "Display Name"
+msgstr "Nome para mostrar"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_route__distance
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "Distance"
+msgstr "Distancia"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__distance_traveled
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_form_inherit
+#, fuzzy
+msgid "Distance Traveled"
+msgstr "Distancia percorrida"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__distance_traveled_uom
+#, fuzzy
+msgid "Distance Traveled Uom"
+msgstr "UdM de distancia percorrida"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_route__distance_uom
+#, fuzzy
+msgid "Distance Uom"
+msgstr "UdM de distancia"
+
+#. module: tms
+#. odoo-python
+#: code:addons/tms/models/tms_insurance.py:0
+#: model:ir.model.fields.selection,name:tms.selection__tms_insurance__state__draft
+#, fuzzy
+msgid "Draft"
+msgstr "Borrador"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__driver_id
+#: model:ir.model.fields,field_description:tms.field_tms_team__driver_ids
+#: model:ir.model.fields.selection,name:tms.selection__tms_stage__stage_type__driver
+#: model:res.groups,name:tms.group_tms_driver
+#, fuzzy
+msgid "Driver"
+msgstr "Condutor"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_form_inherit
+#, fuzzy
+msgid "Driver Experience"
+msgstr "Experiencia do condutor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_fleet_vehicle__tms_driver_id
+#, fuzzy
+msgid "Driver Id"
+msgstr "Id do condutor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__driver_ids_domain
+#, fuzzy
+msgid "Driver Ids Domain"
+msgstr "Dominio dos ids de condutor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__driver_license_expiration_date
+#, fuzzy
+msgid "Driver License Expiration Date"
+msgstr "Data de vencemento do permiso de conducir"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__driver_license_file
+#, fuzzy
+msgid "Driver License File"
+msgstr "Ficheiro do permiso de conducir"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__driver_license_number
+#, fuzzy
+msgid "Driver License Number"
+msgstr "Número do permiso de conducir"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_form_inherit
+#, fuzzy
+msgid "Driver Status"
+msgstr "Estado do condutor"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_form_inherit
+#, fuzzy
+msgid "Driver Type"
+msgstr "Tipo de condutor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__driver_license_security_days
+#, fuzzy
+msgid "Driver license security days"
+msgstr "Días de seguridade da licenza de conducir"
+
+#. module: tms
+#: model:ir.actions.act_window,name:tms.action_tms_config_stage_driver
+#: model:ir.actions.act_window,name:tms.action_tms_driver
+#: model:ir.model.fields,field_description:tms.field_tms_crew__driver_ids
+#: model:ir.ui.menu,name:tms.menu_tms_config_driver
+#: model:ir.ui.menu,name:tms.menu_tms_driver
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:tms.tms_team_view_form
+#, fuzzy
+msgid "Drivers"
+msgstr "Condutores"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_team__driver_count
+#, fuzzy
+msgid "Drivers Count"
+msgstr "Número de condutores"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__driving_experience_years
+#, fuzzy
+msgid "Driving Experience Years"
+msgstr "Anos de experiencia na condución"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__duplicate_bank_partner_ids
+#, fuzzy
+msgid "Duplicate Bank Partner"
+msgstr "Duplicar contacto bancario"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__duplicated_bank_account_partners_count
+#, fuzzy
+msgid "Duplicated Bank Account Partners Count"
+msgstr "Número de contactos con conta bancaria duplicada"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#, fuzzy
+msgid "Duration"
+msgstr "Duración"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__partner_share
+#, fuzzy
+msgid ""
+"Either customer (not a user), either shared user. Indicated the current "
+"partner is a customer without access or with a limited access created for "
+"sharing data."
+msgstr ""
+"Xa sexa cliente (non usuario) ou usuario compartido. Indique se o contacto "
+"actual é un cliente sen acceso ou con acceso limitado creado para compartir "
+"datos."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__email
+#, fuzzy
+msgid "Email"
+msgstr "Correo electrónico"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__employee
+#, fuzzy
+msgid "Employee"
+msgstr "Empregado"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Enable the creation of stops in a route"
+msgstr "Activar a creación de paradas nunha ruta"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_list
+#, fuzzy
+msgid "End"
+msgstr "Fin"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__end_date
+#, fuzzy
+msgid "End Date"
+msgstr "Data de finalización"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__end_trip
+#, fuzzy
+msgid "End Trip"
+msgstr "Fin da viaxe"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_route__estimated_time
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "Estimated Time"
+msgstr "Tempo estimado"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_route__estimated_time_uom
+#, fuzzy
+msgid "Estimated Time Uom"
+msgstr "UdM do tempo estimado"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__tms_insurance__state__expired
+#, fuzzy
+msgid "Expired"
+msgstr "Caducado"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_stage__legend_priority
+#, fuzzy
+msgid ""
+"Explanation text to help users using the star and priority mechanism on "
+"stages or orders that are in this stage."
+msgstr ""
+"Texto explicativo para axudar aos usuarios que usan o mecanismo de estrela e "
+"prioridade nas etapas ou pedidos que se atopan nesta etapa."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__is_external
+#, fuzzy
+msgid "External Driver"
+msgstr "Condutor externo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__fiscal_country_codes
+#, fuzzy
+msgid "Fiscal Country Codes"
+msgstr "Códigos de país fiscal"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_account_position_id
+#, fuzzy
+msgid "Fiscal Position"
+msgstr "Posición fiscal"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_config_fleet_models
+#, fuzzy
+msgid "Fleet Models"
+msgstr "Modelos de flota"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_config_fleet_services
+#, fuzzy
+msgid "Fleet Services"
+msgstr "Servizos de flota"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_config_fleet_vehicles
+#, fuzzy
+msgid "Fleet Vehicles"
+msgstr "Vehículos de flota"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_stage__fold
+#, fuzzy
+msgid "Folded in Kanban"
+msgstr "Pregado no kanban"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__message_follower_ids
+#: model:ir.model.fields,field_description:tms.field_tms_order__message_follower_ids
+#, fuzzy
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__message_partner_ids
+#: model:ir.model.fields,field_description:tms.field_tms_order__message_partner_ids
+#, fuzzy
+msgid "Followers (Partners)"
+msgstr "Seguidores (Contactos)"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__activity_type_icon
+#: model:ir.model.fields,help:tms.field_tms_order__activity_type_icon
+#, fuzzy
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__email_formatted
+#, fuzzy
+msgid "Format email address \"Name <email@domain>\""
+msgstr "Enderezo de correo electrónico co formato \"Nome <email@domain>\""
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__email_formatted
+#, fuzzy
+msgid "Formatted Email"
+msgstr "Correo electrónico formatado"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__partner_latitude
+#, fuzzy
+msgid "Geo Latitude"
+msgstr "Latitude xeográfica"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__partner_longitude
+#, fuzzy
+msgid "Geo Longitude"
+msgstr "Lonxitude xeográfica"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__date_localization
+#, fuzzy
+msgid "Geolocation Date"
+msgstr "Data de xeolocalización"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__has_message
+#: model:ir.model.fields,field_description:tms.field_tms_order__has_message
+#, fuzzy
+msgid "Has Message"
+msgstr "Ten unha mensaxe"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "Hours"
+msgstr "Horas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__id
+#: model:ir.model.fields,field_description:tms.field_tms_driver__id
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__id
+#: model:ir.model.fields,field_description:tms.field_tms_order__id
+#: model:ir.model.fields,field_description:tms.field_tms_route__id
+#: model:ir.model.fields,field_description:tms.field_tms_stage__id
+#: model:ir.model.fields,field_description:tms.field_tms_team__id
+#, fuzzy
+msgid "ID"
+msgstr "ID"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__im_status
+#, fuzzy
+msgid "IM Status"
+msgstr "Estado de mensaxería instantánea"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__activity_exception_icon
+#: model:ir.model.fields,field_description:tms.field_tms_order__activity_exception_icon
+#, fuzzy
+msgid "Icon"
+msgstr "Icona"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__activity_exception_icon
+#: model:ir.model.fields,help:tms.field_tms_order__activity_exception_icon
+#, fuzzy
+msgid "Icon to indicate an exception activity."
+msgstr "Icona para indicar unha actividade de excepción."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__message_needaction
+#: model:ir.model.fields,help:tms.field_tms_order__message_needaction
+#, fuzzy
+msgid "If checked, new messages require your attention."
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__message_has_error
+#: model:ir.model.fields,help:tms.field_tms_order__message_has_error
+#, fuzzy
+msgid "If checked, some messages have a delivery error."
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__is_blacklisted
+#, fuzzy
+msgid ""
+"If the email address is on the blacklist, the contact won't receive mass "
+"mailing anymore, from any list"
+msgstr ""
+"Se o enderezo de correo electrónico está na lista negra, o contacto xa non "
+"recibirá envíos masivos desde ningunha lista"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__ignore_abnormal_invoice_amount
+#, fuzzy
+msgid "Ignore Abnormal Invoice Amount"
+msgstr "Ignorar importe de factura anormal"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__ignore_abnormal_invoice_date
+#, fuzzy
+msgid "Ignore Abnormal Invoice Date"
+msgstr "Ignorar data de factura anormal"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__image_1920
+#, fuzzy
+msgid "Image"
+msgstr "Imaxe"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__image_1024
+#, fuzzy
+msgid "Image 1024"
+msgstr "Imaxe 1024"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__image_128
+#, fuzzy
+msgid "Image 128"
+msgstr "Imaxe 128"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__image_256
+#, fuzzy
+msgid "Image 256"
+msgstr "Imaxe 256"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__image_512
+#, fuzzy
+msgid "Image 512"
+msgstr "Imaxe 512"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__is_training
+#, fuzzy
+msgid "In Training"
+msgstr "En formación"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_kanban
+#, fuzzy
+msgid "Inactive"
+msgstr "Inactivo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__industry_id
+#, fuzzy
+msgid "Industry"
+msgstr "Sector"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_insurance_view_form
+#, fuzzy
+msgid "Information"
+msgstr "Información"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__contact_address_inline
+#, fuzzy
+msgid "Inlined Complete Address"
+msgstr "Enderezo completo nunha liña"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_fleet_vehicle__insurance_id
+#: model_terms:ir.ui.view,arch_db:tms.fleet_vehicle_inherit_view_form
+#, fuzzy
+msgid "Insurance"
+msgstr "Seguro"
+
+#. module: tms
+#: model:ir.actions.act_window,name:tms.action_tms_insurance
+#: model:ir.ui.menu,name:tms.menu_tms_insurance
+#, fuzzy
+msgid "Insurance Policies"
+msgstr "Pólizas de seguro"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.fleet_vehicle_inherit_view_form
+#, fuzzy
+msgid "Insurance Policy"
+msgstr "Póliza de seguro"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__insurer_id
+#, fuzzy
+msgid "Insurer"
+msgstr "Aseguradora"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__invoice_warn
+#, fuzzy
+msgid "Invoice"
+msgstr "Factura"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__invoice_edi_format_store
+#, fuzzy
+msgid "Invoice Edi Format Store"
+msgstr "Almacenamento de formato EDI de factura"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__invoice_sending_method
+#, fuzzy
+msgid "Invoice sending"
+msgstr "Envío de facturas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__invoice_template_pdf_report_id
+#, fuzzy
+msgid "Invoice template"
+msgstr "Modelo de factura"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__invoice_ids
+#, fuzzy
+msgid "Invoices"
+msgstr "Facturas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__is_active
+#, fuzzy
+msgid "Is Active"
+msgstr "Está activo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__is_coa_installed
+#, fuzzy
+msgid "Is Coa Installed"
+msgstr "Está instalado o plan de contas?"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_stage__is_completed
+#, fuzzy
+msgid "Is Completed"
+msgstr "Está completado"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_stage__is_default
+#, fuzzy
+msgid "Is Default"
+msgstr "É predeterminado"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__message_is_follower
+#: model:ir.model.fields,field_description:tms.field_tms_order__message_is_follower
+#, fuzzy
+msgid "Is Follower"
+msgstr "É seguidor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__is_public
+#, fuzzy
+msgid "Is Public"
+msgstr "É público"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__is_company
+#, fuzzy
+msgid "Is a Company"
+msgstr "É unha compañía"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__function
+#, fuzzy
+msgid "Job Position"
+msgstr "Posto de traballo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__journal_item_count
+#, fuzzy
+msgid "Journal Items"
+msgstr "Apuntes contables"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__lang
+#, fuzzy
+msgid "Language"
+msgstr "Idioma"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__write_uid
+#: model:ir.model.fields,field_description:tms.field_tms_driver__write_uid
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__write_uid
+#: model:ir.model.fields,field_description:tms.field_tms_order__write_uid
+#: model:ir.model.fields,field_description:tms.field_tms_route__write_uid
+#: model:ir.model.fields,field_description:tms.field_tms_stage__write_uid
+#: model:ir.model.fields,field_description:tms.field_tms_team__write_uid
+#, fuzzy
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__write_date
+#: model:ir.model.fields,field_description:tms.field_tms_driver__write_date
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__write_date
+#: model:ir.model.fields,field_description:tms.field_tms_order__write_date
+#: model:ir.model.fields,field_description:tms.field_tms_route__write_date
+#: model:ir.model.fields,field_description:tms.field_tms_stage__write_date
+#: model:ir.model.fields,field_description:tms.field_tms_team__write_date
+#, fuzzy
+msgid "Last Updated on"
+msgstr "Última actualización o"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_form_inherit
+#, fuzzy
+msgid "Licence Expiration Date"
+msgstr "Data de caducidade da licenza"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_form_inherit
+#, fuzzy
+msgid "Licence No."
+msgstr "N.º de licenza"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_form_inherit
+#, fuzzy
+msgid "Licence Type"
+msgstr "Tipo de licenza"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_form_inherit
+#, fuzzy
+msgid "License File"
+msgstr "Ficheiro da licenza"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__driver_license_type
+#, fuzzy
+msgid "License type"
+msgstr "Tipo de licenza"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_res_partner_list_tms_location
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "Location"
+msgstr "Localización"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_partner__location_type
+#: model:ir.model.fields,field_description:tms.field_res_users__location_type
+#: model:ir.model.fields,field_description:tms.field_tms_driver__location_type
+#, fuzzy
+msgid "Location Type"
+msgstr "Tipo de localización"
+
+#. module: tms
+#: model:ir.actions.act_window,name:tms.action_tms_location
+#: model:ir.ui.menu,name:tms.menu_tms_location
+#, fuzzy
+msgid "Locations"
+msgstr "Localizacións"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__group_tms_crew
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage Crews"
+msgstr "Xestionar as tripulacións"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__group_tms_driver_license
+#, fuzzy
+msgid "Manage Driver License"
+msgstr "Xestionar a licenza de conducir"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage Driver License Expiration"
+msgstr "Xestionar a caducidade da licenza de conducir"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage Driver License Expiration Date Before A Trip"
+msgstr "Xestionar a data de caducidade da licenza de conducir antes dunha viaxe"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__group_tms_route_stop
+#, fuzzy
+msgid "Manage Route Stops"
+msgstr "Xestionar as paradas da ruta"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__group_tms_route
+#, fuzzy
+msgid "Manage Routes"
+msgstr "Xestionar as rutas"
+
+#. module: tms
+#: model:res.groups,name:tms.group_tms_crew
+#, fuzzy
+msgid "Manage TMS Crew"
+msgstr "Xestionar a tripulación do TMS"
+
+#. module: tms
+#: model:res.groups,name:tms.group_tms_driver_license
+#, fuzzy
+msgid "Manage TMS Driver License"
+msgstr "Xestionar a licenza de conducir do TMS"
+
+#. module: tms
+#: model:res.groups,name:tms.group_tms_uom
+#, fuzzy
+msgid "Manage TMS Oum"
+msgstr "Xestionar a UdM do TMS"
+
+#. module: tms
+#: model:res.groups,name:tms.group_tms_route_stop
+#, fuzzy
+msgid "Manage TMS Route Stops"
+msgstr "Xestionar as paradas de ruta do TMS"
+
+#. module: tms
+#: model:res.groups,name:tms.group_tms_route
+#, fuzzy
+msgid "Manage TMS Routes"
+msgstr "Xestionar as rutas do TMS"
+
+#. module: tms
+#: model:res.groups,name:tms.group_tms_team
+#, fuzzy
+msgid "Manage TMS Teams"
+msgstr "Xestionar os equipos do TMS"
+
+#. module: tms
+#: model:res.groups,name:tms.group_tms_vehicle_insurance
+#, fuzzy
+msgid "Manage TMS Vehicle Insurance"
+msgstr "Xestionar o seguro de vehículos do TMS"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__group_tms_team
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage Teams"
+msgstr "Xestionar equipos"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage Trips Accounting"
+msgstr "Xestionar a contabilidade das viaxes"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__group_tms_vehicle_insurance
+#, fuzzy
+msgid "Manage Vehicle Insurance"
+msgstr "Xestionar o seguro de vehículos"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage Vehicle Insurance Expiration"
+msgstr "Xestionar a caducidade do seguro de vehículos"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage Vehicle Insurance Expiration Date Before A Trip"
+msgstr "Xestionar a data de caducidade do seguro de vehículos antes dunha viaxe"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage crews that share the same vehicle"
+msgstr "Xestionar as tripulacións que comparten o mesmo vehículo"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage depreciations"
+msgstr "Xestionar amortizacións"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage expenses of a trip: hotel, tolls, fuel"
+msgstr "Xestionar os gastos dunha viaxe: hotel, peaxes, combustible"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage pre-defined routes"
+msgstr "Xestionar rutas predefinidas"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage purchase requests for drivers and other suppliers"
+msgstr "Xestionar solicitudes de compra para condutores e outros provedores"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage teams that share the same process/stages"
+msgstr "Xestionar equipos que comparten o mesmo proceso/etapas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__module_tms_expense
+#, fuzzy
+msgid "Manage trip expenses"
+msgstr "Xestionar os gastos de viaxe"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__module_tms_account
+#, fuzzy
+msgid "Manage trip invoicing"
+msgstr "Xestionar a facturación de viaxes"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__module_tms_purchase
+#, fuzzy
+msgid "Manage trip purchases"
+msgstr "Xestionar as compras de viaxes"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__module_tms_sale
+#, fuzzy
+msgid "Manage trip sales"
+msgstr "Xestionar as vendas de viaxes"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__module_tms_account_asset
+#, fuzzy
+msgid "Manage vehicle as accounting assets"
+msgstr "Xestionar os vehículos como activos contables"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Manage vehicles as accounting assets"
+msgstr "Xestionar os vehículos como activos contables"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_config_fleet_models_Manufacturers
+#, fuzzy
+msgid "Manufacturers"
+msgstr "Fabricantes"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.data
+#, fuzzy
+msgid "Master Data"
+msgstr "Datos mestres"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__message_has_error
+#: model:ir.model.fields,field_description:tms.field_tms_order__message_has_error
+#, fuzzy
+msgid "Message Delivery error"
+msgstr "Erro de envío de mensaxe"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__invoice_warn_msg
+#, fuzzy
+msgid "Message for Invoice"
+msgstr "Mensaxe para factura"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__purchase_warn_msg
+#, fuzzy
+msgid "Message for Purchase Order"
+msgstr "Mensaxe para o pedido de compra"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__sale_warn_msg
+#, fuzzy
+msgid "Message for Sales Order"
+msgstr "Mensaxe para o pedido de venda"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__picking_warn_msg
+#, fuzzy
+msgid "Message for Stock Picking"
+msgstr "Mensaxe para albará de picking"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__message_ids
+#: model:ir.model.fields,field_description:tms.field_tms_order__message_ids
+#, fuzzy
+msgid "Messages"
+msgstr "Mensaxes"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__mobile
+#, fuzzy
+msgid "Mobile"
+msgstr "Móbil"
+
+#. module: tms
+#: model:ir.model,name:tms.model_tms_driver
+#, fuzzy
+msgid "Model for TMS drivers"
+msgstr "Modelo para condutores do TMS"
+
+#. module: tms
+#: model:ir.model,name:tms.model_tms_insurance
+#, fuzzy
+msgid "Model for TMS insurances"
+msgstr "Modelo para seguros do TMS"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_config_fleet_models_models
+#, fuzzy
+msgid "Models"
+msgstr "Modelos"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__my_activity_date_deadline
+#: model:ir.model.fields,field_description:tms.field_tms_order__my_activity_date_deadline
+#, fuzzy
+msgid "My Activity Deadline"
+msgstr "Data límite da miña actividade"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__name
+#: model:ir.model.fields,field_description:tms.field_tms_driver__name
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__name
+#: model:ir.model.fields,field_description:tms.field_tms_order__name
+#: model:ir.model.fields,field_description:tms.field_tms_stage__name
+#: model:ir.model.fields,field_description:tms.field_tms_team__name
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_driver_list
+#, fuzzy
+msgid "Name"
+msgstr "Nome"
+
+#. module: tms
+#. odoo-python
+#: code:addons/tms/models/tms_order.py:0
+#: code:addons/tms/tests/test_tms_order.py:0
+#, fuzzy
+msgid "New"
+msgstr "Novo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__activity_date_deadline
+#: model:ir.model.fields,field_description:tms.field_tms_order__activity_date_deadline
+#, fuzzy
+msgid "Next Activity Deadline"
+msgstr "Data límite da seguinte actividade"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__activity_summary
+#: model:ir.model.fields,field_description:tms.field_tms_order__activity_summary
+#, fuzzy
+msgid "Next Activity Summary"
+msgstr "Resumo da seguinte actividade"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__activity_type_id
+#: model:ir.model.fields,field_description:tms.field_tms_order__activity_type_id
+#, fuzzy
+msgid "Next Activity Type"
+msgstr "Tipo da seguinte actividade"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__email_normalized
+#, fuzzy
+msgid "Normalized Email"
+msgstr "Correo electrónico normalizado"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__comment
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "Notes"
+msgstr "Notas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_route__notes
+#, fuzzy
+msgid "Notes/Comments"
+msgstr "Notas/Comentarios"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__message_needaction_counter
+#: model:ir.model.fields,field_description:tms.field_tms_order__message_needaction_counter
+#, fuzzy
+msgid "Number of Actions"
+msgstr "Número de accións"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_team__trips_todo_count
+#, fuzzy
+msgid "Number of Trips"
+msgstr "Número de viaxes"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__reminder_date_before_receipt
+#, fuzzy
+msgid "Number of days to send reminder email before the promised receipt date"
+msgstr ""
+"Número de días para enviar un correo electrónico de recordatorio antes da "
+"data de recepción prometida"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__message_has_error_counter
+#: model:ir.model.fields,field_description:tms.field_tms_order__message_has_error_counter
+#, fuzzy
+msgid "Number of errors"
+msgstr "Número de erros"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__message_needaction_counter
+#: model:ir.model.fields,help:tms.field_tms_order__message_needaction_counter
+#, fuzzy
+msgid "Number of messages requiring action"
+msgstr "Número de mensaxes que requiren unha acción"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__message_has_error_counter
+#: model:ir.model.fields,help:tms.field_tms_order__message_has_error_counter
+#, fuzzy
+msgid "Number of messages with delivery error"
+msgstr "Número de mensaxes con erro de envío"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_fleet_odometers
+#, fuzzy
+msgid "Odometers"
+msgstr "Odómetros"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__on_time_rate
+#, fuzzy
+msgid "On-Time Delivery Rate"
+msgstr "Taxa de entrega a tempo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_fleet_vehicle__operation
+#: model_terms:ir.ui.view,arch_db:tms.fleet_vehicle_inherit_view_form
+#, fuzzy
+msgid "Operation"
+msgstr "Operación"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.operations
+#, fuzzy
+msgid "Operations"
+msgstr "Operacións"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_team__order_ids
+#, fuzzy
+msgid "Orders"
+msgstr "Pedidos"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_team__order_count
+#, fuzzy
+msgid "Orders Count"
+msgstr "Conta de ordes"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__origin_id
+#, fuzzy
+msgid "Origin"
+msgstr "Orixe"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__origin_location
+#: model:ir.model.fields,field_description:tms.field_tms_route__origin_location_id
+#, fuzzy
+msgid "Origin Location"
+msgstr "Localización de orixe"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_crew__personnel_ids
+#, fuzzy
+msgid "Other Personnel"
+msgstr "Outro persoal"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__on_time_rate
+#, fuzzy
+msgid ""
+"Over the past x days; the number of products received on time divided by the"
+" number of ordered products.x is either the System Parameter "
+"purchase_stock.on_time_delivery_days or the default 365"
+msgstr ""
+"Durante os últimos x días; o número de produtos recibidos a tempo dividido "
+"entre o número de produtos pedidos.x é o parámetro "
+"purchase_stock.on_time_delivery_days do sistema ou 365."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__parent_name
+#, fuzzy
+msgid "Parent name"
+msgstr "Nome principal"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__partner_id
+#, fuzzy
+msgid "Partner"
+msgstr "Contacto"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__partner_company_registry_placeholder
+#, fuzzy
+msgid "Partner Company Registry Placeholder"
+msgstr "Marcador de posición do rexistro da empresa para contactos"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__contract_ids
+#, fuzzy
+msgid "Partner Contracts"
+msgstr "Contratos de contactos"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__use_partner_credit_limit
+#, fuzzy
+msgid "Partner Limit"
+msgstr "Límite para o contacto"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__partner_vat_placeholder
+#, fuzzy
+msgid "Partner Vat Placeholder"
+msgstr "Marcador de posición para o NIF do contacto"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__same_company_registry_partner_id
+#, fuzzy
+msgid "Partner with same Company Registry"
+msgstr "Contacto co mesmo rexistro de empresa"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__same_vat_partner_id
+#, fuzzy
+msgid "Partner with same Tax ID"
+msgstr "Contacto coa mesma identificación fiscal"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__fleet_vehicle__operation__passenger
+#, fuzzy
+msgid "Passenger"
+msgstr "Pasaxeiro"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__debit_limit
+#, fuzzy
+msgid "Payable Limit"
+msgstr "Límite a pagar"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__payment_token_count
+#, fuzzy
+msgid "Payment Token Count"
+msgstr "Número de tokens de pagamento"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__payment_token_ids
+#, fuzzy
+msgid "Payment Tokens"
+msgstr "Tókenes de pagamento"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_crew_view_form
+#: model_terms:ir.ui.view,arch_db:tms.tms_team_view_form
+#, fuzzy
+msgid "Personnel"
+msgstr "Persoal"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__phone
+#, fuzzy
+msgid "Phone"
+msgstr "Teléfono"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__plan_to_change_bike
+#, fuzzy
+msgid "Plan To Change Bike"
+msgstr "Planificar o cambio de bicicleta"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__plan_to_change_car
+#, fuzzy
+msgid "Plan To Change Car"
+msgstr "Planificar o cambio de coche"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#, fuzzy
+msgid "Planning"
+msgstr "Planificación"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__policy_number
+#, fuzzy
+msgid "Policy Number"
+msgstr "Número de póliza"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_outbound_payment_method_line_id
+#, fuzzy
+msgid ""
+"Preferred payment method when buying from this vendor. This will be set by "
+"default on all outgoing payments created for this vendor"
+msgstr ""
+"Método de pagamento preferido ao comprar a este provedor. Estará "
+"seleccionado de forma predeterminada en todos os pagamentos saíntes creados "
+"para este provedor."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_inbound_payment_method_line_id
+#, fuzzy
+msgid ""
+"Preferred payment method when selling to this customer. This will be set by "
+"default on all incoming payments created for this customer"
+msgstr ""
+"Método de pagamento preferido ao vender a este cliente. Estará seleccionado "
+"de forma predeterminada en todos os pagamentos entrantes creados para este "
+"cliente."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__premium_amount
+#, fuzzy
+msgid "Premium Amount"
+msgstr "Importe da prima"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_product_pricelist
+#, fuzzy
+msgid "Pricelist"
+msgstr "Tarifa"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_stage__legend_priority
+#, fuzzy
+msgid "Priority Management Explanation"
+msgstr "Explicación da xestión prioritaria"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_inbound_payment_method_line_id
+#, fuzzy
+msgid "Property Inbound Payment Method Line"
+msgstr "Liña de método de pagamento de entrada da propiedade"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_outbound_payment_method_line_id
+#, fuzzy
+msgid "Property Outbound Payment Method Line"
+msgstr "Liña de método de pagamento de saída da propiedade"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__purchase_line_ids
+#, fuzzy
+msgid "Purchase Lines"
+msgstr "Liñas de compra"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__purchase_order_count
+#, fuzzy
+msgid "Purchase Order Count"
+msgstr "Número de pedidos de compra"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__purchase_warn
+#, fuzzy
+msgid "Purchase Order Warning"
+msgstr "Advertencia do pedido de compra"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__receipt_reminder_email
+#, fuzzy
+msgid "Receipt Reminder"
+msgstr "Recordatorio de recepción"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__ref
+#, fuzzy
+msgid "Reference"
+msgstr "Referencia"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#, fuzzy
+msgid "Refresh"
+msgstr "Actualizar"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__parent_id
+#, fuzzy
+msgid "Related Company"
+msgstr "Empresa relacionada"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.reporting
+#, fuzzy
+msgid "Reporting"
+msgstr "Informes"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__activity_user_id
+#: model:ir.model.fields,field_description:tms.field_tms_order__activity_user_id
+#, fuzzy
+msgid "Responsible User"
+msgstr "Usuario responsable"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__route_id
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_kanban
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "Route"
+msgstr "Ruta"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "Route Details"
+msgstr "Detalles da ruta"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_route__name
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "Route Name"
+msgstr "Nome da ruta"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__route_destination
+#, fuzzy
+msgid "Route destination"
+msgstr "Destino da ruta"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__route_origin
+#, fuzzy
+msgid "Route origin"
+msgstr "Orixe da ruta"
+
+#. module: tms
+#: model:ir.actions.act_window,name:tms.action_tms_route
+#: model:ir.ui.menu,name:tms.menu_tms_route
+#, fuzzy
+msgid "Routes"
+msgstr "Rutas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__sale_order_count
+#, fuzzy
+msgid "Sale Order Count"
+msgstr "Nº de pedidos de venda"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__sale_order_ids
+#, fuzzy
+msgid "Sales Order"
+msgstr "Pedido de venda"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__sale_warn
+#, fuzzy
+msgid "Sales Warnings"
+msgstr "Advertencias de vendas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__user_id
+#, fuzzy
+msgid "Salesperson"
+msgstr "Comercial"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__scheduled_duration
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#, fuzzy
+msgid "Scheduled Duration"
+msgstr "Duración programada"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__diff_duration
+#, fuzzy
+msgid "Scheduled Duration - Actual Duration"
+msgstr "Duración prevista - Duración real"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__scheduled_date_end
+#, fuzzy
+msgid "Scheduled End"
+msgstr "Finalización programada"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__scheduled_date_start
+#, fuzzy
+msgid "Scheduled Start"
+msgstr "Inicio previsto"
+
+#. module: tms
+#: model:ir.model.constraint,message:tms.constraint_tms_order_duration_ge_zero
+#, fuzzy
+msgid "Scheduled duration must be greater than or equal to zero!"
+msgstr "A duración prevista debe ser maior ou igual que cero!"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_order__scheduled_duration
+#, fuzzy
+msgid "Scheduled duration of the work in hours"
+msgstr "Duración programada do traballo en horas"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__invoice_warn
+#: model:ir.model.fields,help:tms.field_tms_driver__picking_warn
+#: model:ir.model.fields,help:tms.field_tms_driver__purchase_warn
+#: model:ir.model.fields,help:tms.field_tms_driver__sale_warn
+#, fuzzy
+msgid ""
+"Selecting the \"Warning\" option will notify user with the message, "
+"Selecting \"Blocking Message\" will throw an exception with the message and "
+"block the flow. The Message has to be written in the next field."
+msgstr ""
+"Se selecciona a opción \"Advertencia\" notificarase aos usuarios coa "
+"mensaxe; se selecciona \"Mensaxe de bloqueo\" lanzarase unha excepción coa "
+"mensaxe e bloquearase o fluxo. A mensaxe debe escribirse no seguinte campo."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__self
+#, fuzzy
+msgid "Self"
+msgstr "Si mesmo"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Sell trips or tickets"
+msgstr "Vender viaxes ou billetes"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__sequence
+#: model:ir.model.fields,field_description:tms.field_tms_stage__sequence
+#: model:ir.model.fields,field_description:tms.field_tms_team__sequence
+#, fuzzy
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_fleet_services
+#, fuzzy
+msgid "Services"
+msgstr "Servizos"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__use_partner_credit_limit
+#, fuzzy
+msgid "Set a value greater than 0.0 to activate a credit limit check"
+msgstr ""
+"Estableza un valor superior a 0,0 para activar unha comprobación do crédito "
+"concedido"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid ""
+"Set the number of days before the expiration date of the driver license to show a\n"
+"                                warning."
+msgstr ""
+"Defina o número de días antes da data de caducidade do carné de conducir "
+"para amosar unha\n"
+"                                advertencia."
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid ""
+"Set the number of days before the expiration date of the vehicle insurance to show a\n"
+"                                warning."
+msgstr ""
+"Defina o número de días antes da data de caducidade do seguro do vehículo "
+"para amosar unha\n"
+"                                advertencia."
+
+#. module: tms
+#: model:ir.actions.act_window,name:tms.action_tms_config
+#: model:ir.ui.menu,name:tms.settings
+#, fuzzy
+msgid "Settings"
+msgstr "Axustes"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__partner_share
+#, fuzzy
+msgid "Share Partner"
+msgstr "Compartir contacto"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__show_credit_limit
+#, fuzzy
+msgid "Show Credit Limit"
+msgstr "Mostrar crédito concedido"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__signup_type
+#, fuzzy
+msgid "Signup Token Type"
+msgstr "Tipo de token de rexistro"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__specific_property_product_pricelist
+#, fuzzy
+msgid "Specific Property Product Pricelist"
+msgstr "Tarifa para produtos con propiedade específica"
+
+#. module: tms
+#: model:uom.category,name:tms.uom_category_speed
+#, fuzzy
+msgid "Speed"
+msgstr "Velocidade"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__stage_id
+#: model:ir.model.fields,field_description:tms.field_tms_order__stage_id
+#: model_terms:ir.ui.view,arch_db:tms.tms_stage_form_view
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_order_search
+#, fuzzy
+msgid "Stage"
+msgstr "Etapa"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_stage_form_view
+#, fuzzy
+msgid "Stage Description"
+msgstr "Descrición da etapa"
+
+#. module: tms
+#: model:ir.actions.act_window,name:tms.action_tms_config_stage_travel
+#: model:ir.actions.act_window,name:tms.action_tms_stage
+#: model:ir.model.fields,field_description:tms.field_tms_team__stage_ids
+#: model:ir.ui.menu,name:tms.menu_tms_config_stage
+#, fuzzy
+msgid "Stages"
+msgstr "Etapas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__starred_message_ids
+#, fuzzy
+msgid "Starred Message"
+msgstr "Mensaxe destacada"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_list
+#, fuzzy
+msgid "Start"
+msgstr "Iniciar"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__start_date
+#, fuzzy
+msgid "Start Date"
+msgstr "Data de inicio"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__start_trip
+#, fuzzy
+msgid "Start Trip"
+msgstr "Iniciar viaxe"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__state_id
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__state
+#, fuzzy
+msgid "State"
+msgstr "Estado"
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_config_fleet_vehicles_status
+#, fuzzy
+msgid "Status"
+msgstr "Estado"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__activity_state
+#: model:ir.model.fields,help:tms.field_tms_order__activity_state
+#, fuzzy
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__picking_warn
+#, fuzzy
+msgid "Stock Picking"
+msgstr "Albará"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_route__stop_location_ids
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "Stop Locations"
+msgstr "Localizacións de parada"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Stops"
+msgstr "Paradas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_route__stop_locations
+#, fuzzy
+msgid "Stops locations in route"
+msgstr "Localizacións de parada na ruta"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__street
+#, fuzzy
+msgid "Street"
+msgstr "Rúa"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__street2
+#, fuzzy
+msgid "Street2"
+msgstr "Rúa2"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_purchase_currency_id
+#, fuzzy
+msgid "Supplier Currency"
+msgstr "Moeda do provedor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__supplier_rank
+#, fuzzy
+msgid "Supplier Rank"
+msgstr "Rango de provedor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__group_tms_uom
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "TMS Units of Measure"
+msgstr "Unidades de medida do TMS"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_team_view_kanban
+#, fuzzy
+msgid "TRIPS"
+msgstr "VIAXES"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__category_id
+#: model:ir.ui.menu,name:tms.menu_config_fleet_vehicles_tags
+#, fuzzy
+msgid "Tags"
+msgstr "Etiquetas"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_kanban
+#, fuzzy
+msgid "Tasks Analysis"
+msgstr "Análise de tarefas"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__vat
+#, fuzzy
+msgid "Tax ID"
+msgstr "NIF"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__vat_label
+#, fuzzy
+msgid "Tax ID Label"
+msgstr "Etiqueta de identificación fiscal"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__tms_team_id
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_order_search
+#, fuzzy
+msgid "Team"
+msgstr "Equipo"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_team_view_form
+#, fuzzy
+msgid "Team Name"
+msgstr "Nome do equipo"
+
+#. module: tms
+#: model:ir.model.constraint,message:tms.constraint_tms_team_name_uniq
+#, fuzzy
+msgid "Team name already exists!"
+msgstr "O nome do equipo xa existe!"
+
+#. module: tms
+#: model:ir.actions.act_window,name:tms.action_tms_config_team
+#: model:ir.actions.act_window,name:tms.action_tms_dash_team
+#: model:ir.model.fields,field_description:tms.field_tms_stage__tms_team_ids
+#: model:ir.ui.menu,name:tms.menu_tms_config_team
+#: model:ir.ui.menu,name:tms.menu_tms_dash_team
+#, fuzzy
+msgid "Teams"
+msgstr "Equipos"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__res_partner__location_type__terrestrial
+#: model:ir.model.fields.selection,name:tms.selection__tms_driver__driver_type__terrestrial
+#, fuzzy
+msgid "Terrestrial"
+msgstr "Terrestre"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__country_code
+#, fuzzy
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+"O código ISO do país en dous caracteres.\n"
+"Pode utilizar este campo para unha busca rápida."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__vat
+#, fuzzy
+msgid ""
+"The Tax Identification Number. Values here will be validated based on the "
+"country format. You can use '/' to indicate that the partner is not subject "
+"to tax."
+msgstr ""
+"O número de identificación fiscal. Os valores establecidos aquí validaranse "
+"segundo o formato do país. Pode utilizar \"/\" para indicar que o contacto "
+"non está suxeito a impostos."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_account_position_id
+#, fuzzy
+msgid ""
+"The fiscal position determines the taxes/accounts used for this contact."
+msgstr ""
+"A posición fiscal determina os impostos/contas utilizados para este contacto."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__user_id
+#, fuzzy
+msgid "The internal user in charge of this contact."
+msgstr "O usuario interno a cargo deste contacto."
+
+#. module: tms
+#: model:ir.model.constraint,message:tms.constraint_tms_insurance_unique_policy_number_per_insurer
+#, fuzzy
+msgid "The policy number must be unique for each insurer!"
+msgstr "O número de póliza debe ser único para cada aseguradora!"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__company_registry
+#, fuzzy
+msgid ""
+"The registry number of the company. Use it if it is different from the Tax "
+"ID. It must be unique across all partners of a same country"
+msgstr ""
+"O número de rexistro da empresa. Úseo se é diferente do NIF. Debe ser único "
+"para todos os contactos do mesmo país"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_stock_customer
+#, fuzzy
+msgid ""
+"The stock location used as destination when sending goods to this contact."
+msgstr ""
+"A localización de existencias utilizada como destino ao enviar mercadorías a "
+"este contacto."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_stock_supplier
+#, fuzzy
+msgid ""
+"The stock location used as source when receiving goods from this contact."
+msgstr ""
+"A localización de existencias utilizada como orixe ao recibir produtos deste "
+"contacto."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_account_payable_id
+#, fuzzy
+msgid ""
+"This account will be used instead of the default one as the payable account "
+"for the current partner"
+msgstr ""
+"Utilizarase esta conta no canto da predeterminada como a conta a pagar do "
+"contacto actual"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_account_receivable_id
+#, fuzzy
+msgid ""
+"This account will be used instead of the default one as the receivable "
+"account for the current partner"
+msgstr ""
+"Utilizarase esta conta no canto da predeterminada como a conta a cobrar do "
+"contacto actual"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_purchase_currency_id
+#, fuzzy
+msgid ""
+"This currency will be used, instead of the default one, for purchases from "
+"the current partner"
+msgstr ""
+"Utilizarase esta moeda en lugar da predeterminada para as compras do "
+"contacto actual"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__email_normalized
+#, fuzzy
+msgid ""
+"This field is used to search on email address as the primary email field can"
+" contain more than strictly an email address."
+msgstr ""
+"Este campo utilízase para buscar no enderezo de correo electrónico, xa que o "
+"campo de correo electrónico principal pode conter máis dun enderezo de "
+"correo electrónico."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_supplier_payment_term_id
+#, fuzzy
+msgid ""
+"This payment term will be used instead of the default one for purchase "
+"orders and vendor bills"
+msgstr ""
+"Utilizarase esta condición de pagamento en lugar da predeterminada para os "
+"pedidos de compra e as facturas de provedor."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_payment_term_id
+#, fuzzy
+msgid ""
+"This payment term will be used instead of the default one for sales orders "
+"and customer invoices"
+msgstr ""
+"Utilizarase esta condición de pagamento en lugar da predeterminada para os "
+"pedidos de venda e as facturas de clientes"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__property_product_pricelist
+#, fuzzy
+msgid ""
+"This pricelist will be used, instead of the default one, for sales to the "
+"current partner"
+msgstr ""
+"Utilizarase esta tarifa con este contacto en lugar da tarifa predeterminada"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_stage__fold
+#, fuzzy
+msgid ""
+"This stage is folded in the kanban view when there are no record in that "
+"stage to display."
+msgstr ""
+"Esta etapa prégase na vista kanban cando non hai ningún rexistro nesa etapa "
+"para mostrar."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__time_uom
+#, fuzzy
+msgid "Time Uom"
+msgstr "Unidade de medida de tempo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__tz
+#, fuzzy
+msgid "Timezone"
+msgstr "Zona horaria"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__tz_offset
+#, fuzzy
+msgid "Timezone offset"
+msgstr "Desfase da zona horaria"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__title
+#, fuzzy
+msgid "Title"
+msgstr "Título"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__tms_distance_uom
+#, fuzzy
+msgid "Tms Distance Uom"
+msgstr "Unidade de medida de distancia do TMS"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__tms_length_uom
+#, fuzzy
+msgid "Tms Length Uom"
+msgstr "Unidade de medida de lonxitude do TMS"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__tms_speed_uom
+#, fuzzy
+msgid "Tms Speed Uom"
+msgstr "Unidade de medida de velocidade do TMS"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_fleet_vehicle__tms_team_id
+#: model:ir.model.fields,field_description:tms.field_tms_crew__tms_team_id
+#: model:ir.model.fields,field_description:tms.field_tms_driver__tms_team_id
+#, fuzzy
+msgid "Tms Team"
+msgstr "Equipo TMS"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__tms_time_uom
+#, fuzzy
+msgid "Tms Time Uom"
+msgstr "Unidade de medida de tempo do TMS"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__tms_weight_uom
+#, fuzzy
+msgid "Tms Weight Uom"
+msgstr "Unidade de medida de peso do TMS"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__total_invoiced
+#, fuzzy
+msgid "Total Invoiced"
+msgstr "Total facturado"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__debit
+#, fuzzy
+msgid "Total Payable"
+msgstr "Total por pagar"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__credit
+#, fuzzy
+msgid "Total Receivable"
+msgstr "Total a cobrar"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__credit
+#, fuzzy
+msgid "Total amount this customer owes you."
+msgstr "Importe total que o cliente lle debe."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__debit
+#, fuzzy
+msgid "Total amount you have to pay to this vendor."
+msgstr "Importe total a pagar a este provedor."
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.root
+#: model_terms:ir.ui.view,arch_db:tms.fleet_vehicle_inherit_view_form
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Transport"
+msgstr "Transporte"
+
+#. module: tms
+#: model:ir.module.category,name:tms.tms
+#, fuzzy
+msgid "Transport Management System"
+msgstr "Sistema de xestión do transporte"
+
+#. module: tms
+#: model:ir.model,name:tms.model_tms_crew
+#, fuzzy
+msgid "Transport Management System Crew"
+msgstr "Tripulación do sistema de xestión do transporte"
+
+#. module: tms
+#: model:ir.model,name:tms.model_tms_order
+#, fuzzy
+msgid "Transport Management System Order"
+msgstr "Pedido do sistema de xestión do transporte"
+
+#. module: tms
+#: model:ir.model,name:tms.model_tms_route
+#, fuzzy
+msgid "Transport Management System Route"
+msgstr "Ruta do sistema de xestión do transporte"
+
+#. module: tms
+#: model:ir.model,name:tms.model_tms_stage
+#, fuzzy
+msgid "Transport Management System Stage"
+msgstr "Etapa do sistema de xestión do transporte"
+
+#. module: tms
+#: model:ir.model,name:tms.model_tms_team
+#, fuzzy
+msgid "Transport Management System Team"
+msgstr "Equipo do sistema de xestión do transporte"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_partner__tms_location
+#: model:ir.model.fields,field_description:tms.field_res_users__tms_location
+#: model:ir.model.fields,field_description:tms.field_tms_driver__tms_location
+#, fuzzy
+msgid "Transport location"
+msgstr "Localización de transporte"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__tms_stage__stage_type__order
+#, fuzzy
+msgid "Trip"
+msgstr "Viaxe"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__duration
+#, fuzzy
+msgid "Trip Duration"
+msgstr "Duración da viaxe"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#, fuzzy
+msgid "Trip Name"
+msgstr "Nome da viaxe"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_report_view_graph
+#, fuzzy
+msgid "Trip Reports"
+msgstr "Informes de viaxes"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_form
+#, fuzzy
+msgid "Trip Tracking"
+msgstr "Seguimento de viaxes"
+
+#. module: tms
+#: model:ir.model.constraint,message:tms.constraint_tms_order_name_uniq
+#, fuzzy
+msgid "Trip name already exists!"
+msgstr "Xa existe un nome de viaxe!"
+
+#. module: tms
+#: model:ir.actions.act_window,name:tms.action_tms_dash_order
+#: model:ir.actions.act_window,name:tms.action_tms_operation_trip
+#: model:ir.actions.act_window,name:tms.action_tms_report_order
+#: model:ir.model.fields,field_description:tms.field_tms_driver__trips_ids
+#: model:ir.ui.menu,name:tms.menu_tms_dash_order
+#: model:ir.ui.menu,name:tms.menu_tms_report_trip
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:tms.tms_crew_view_kanban
+#: model_terms:ir.ui.view,arch_db:tms.tms_order_view_pivot
+#, fuzzy
+msgid "Trips"
+msgstr "Viaxes"
+
+#. module: tms
+#: model:ir.actions.act_window,name:tms.action_tms_order_kanban
+#, fuzzy
+msgid "Trips Kanban"
+msgstr "Kanban de viaxes"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__driver_type
+#: model:ir.model.fields,field_description:tms.field_tms_stage__stage_type
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_stage_search
+#, fuzzy
+msgid "Type"
+msgstr "Tipo"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__activity_exception_decoration
+#: model:ir.model.fields,help:tms.field_tms_order__activity_exception_decoration
+#, fuzzy
+msgid "Type of the exception activity on record."
+msgstr "Tipo de actividade de excepción no rexistro."
+
+#. module: tms
+#: model:ir.ui.menu,name:tms.menu_config_fleet_services_types
+#, fuzzy
+msgid "Types"
+msgstr "Tipos"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "Units"
+msgstr "Unidades"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "UoM"
+msgstr "UdM"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_stage__custom_color
+#, fuzzy
+msgid "Use Hex Code only Ex:-#FFFFFF"
+msgstr "Utilice só código hexadecimal Ex: - # FFFFFF"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__barcode
+#, fuzzy
+msgid "Use a barcode to identify this contact."
+msgstr "Use o código de barras para identificar este contacto."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__route
+#, fuzzy
+msgid "Use predefined route"
+msgstr "Usar ruta predefinida"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_stage__sequence
+#, fuzzy
+msgid "Used to order stages. Lower is first."
+msgstr "Emprégase para ordenar as etapas. O valor máis baixo vai primeiro."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_team__sequence
+#, fuzzy
+msgid "Used to sort teams. Lower is better."
+msgstr "Úsase para clasificar equipos. Máis baixo é mellor."
+
+#. module: tms
+#: model:res.groups,name:tms.group_tms_user
+#, fuzzy
+msgid "User"
+msgstr "Usuario"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__user_ids
+#, fuzzy
+msgid "Users"
+msgstr "Usuarios"
+
+#. module: tms
+#: model:ir.model,name:tms.model_fleet_vehicle
+#: model:ir.model.fields,field_description:tms.field_tms_insurance__vehicle_ids
+#: model:ir.model.fields,field_description:tms.field_tms_order__vehicle_id
+#: model:ir.model.fields,field_description:tms.field_tms_team__vehicle_ids
+#: model_terms:ir.ui.view,arch_db:tms.tms_crew_view_form
+#, fuzzy
+msgid "Vehicle"
+msgstr "Vehículo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_order__vehicle_ids_domain
+#, fuzzy
+msgid "Vehicle Ids Domain"
+msgstr "Dominio de ID de vehículos"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_res_config_settings__vehicle_insurance_security_days
+#, fuzzy
+msgid "Vehicle Insurance security days"
+msgstr "Días de seguridade do seguro do vehículo"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__vehicles_ids
+#: model:ir.ui.menu,name:tms.menu_fleet_vehicle
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:tms.tms_insurance_view_form
+#: model_terms:ir.ui.view,arch_db:tms.tms_team_view_form
+#, fuzzy
+msgid "Vehicles"
+msgstr "Vehículos"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_team__vehicle_count
+#, fuzzy
+msgid "Vehicles Count"
+msgstr "Número de vehículos"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_stock_supplier
+#, fuzzy
+msgid "Vendor Location"
+msgstr "Localización de provedor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__property_supplier_payment_term_id
+#, fuzzy
+msgid "Vendor Payment Terms"
+msgstr "Condicións de pagamento do provedor"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__website
+#, fuzzy
+msgid "Website Link"
+msgstr "Ligazón ao sitio web"
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__website_message_ids
+#: model:ir.model.fields,field_description:tms.field_tms_order__website_message_ids
+#, fuzzy
+msgid "Website Messages"
+msgstr "Mensaxes do sitio web"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__website_message_ids
+#: model:ir.model.fields,help:tms.field_tms_order__website_message_ids
+#, fuzzy
+msgid "Website communication history"
+msgstr "Historial de comunicación do sitio web"
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__tz
+#, fuzzy
+msgid ""
+"When printing documents and exporting/importing data, time values are computed according to this timezone.\n"
+"If the timezone is not set, UTC (Coordinated Universal Time) is used.\n"
+"Anywhere else, time values are computed according to the time offset of your web client."
+msgstr ""
+"Ao imprimir documentos e exportar e importar datos, os valores de datas e "
+"horas calcúlanse con base nesta zona horaria.\n"
+"Se non se fixou unha zona horaria, úsase UTC (Tempo Universal Coordinado).\n"
+"En calquera outro sitio, os valores calcúlanse de acordo co desfase do seu "
+"navegador."
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.tms_stage_form_view
+#, fuzzy
+msgid ""
+"You can add a description to help your coworkers\n"
+"                            understand the meaning and purpose of the stage."
+msgstr ""
+"Pode engadir unha descrición para axudar aos seus compañeiros\n"
+"                            a entender o significado e a finalidade da etapa."
+
+#. module: tms
+#. odoo-python
+#: code:addons/tms/models/tms_stage.py:0
+#, fuzzy
+msgid "You cannot delete default stages."
+msgstr "Non pode eliminar as etapas predeterminadas."
+
+#. module: tms
+#. odoo-python
+#: code:addons/tms/models/tms_order.py:0
+#, fuzzy
+msgid "You must create an TMS order stage first."
+msgstr "Primeiro debe crear unha etapa de pedido do TMS."
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__zip
+#, fuzzy
+msgid "Zip"
+msgstr "C.P."
+
+#. module: tms
+#: model:ir.model.fields,help:tms.field_tms_driver__days_sales_outstanding
+#, fuzzy
+msgid ""
+"[(Total Receivable/Total Revenue) * number of days since the first invoice] "
+"for this customer"
+msgstr ""
+"[(Total a cobrar/Ingreso total)* número de días desde a primeira factura] "
+"para este cliente."
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "e.g. Hours"
+msgstr "p. ex. Horas"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "e.g. kg"
+msgstr "p. ex. kg"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "e.g. km"
+msgstr "p. ex. km"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+#, fuzzy
+msgid "e.g. km/h"
+msgstr "p. ex. km/h"
+
+#. module: tms
+#: model_terms:ir.ui.view,arch_db:tms.res_config_settings_view_form
+msgid "e.g. m"
+msgstr ""
+
+#. module: tms
+#: model:ir.model.fields,field_description:tms.field_tms_driver__invoice_edi_format
+#, fuzzy
+msgid "eInvoice format"
+msgstr "Formato eInvoice"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__tms_driver__distance_traveled_uom__km
+#: model_terms:ir.ui.view,arch_db:tms.view_tms_route_form
+#, fuzzy
+msgid "km"
+msgstr "km"
+
+#. module: tms
+#: model:uom.uom,name:tms.uom_kmh
+#, fuzzy
+msgid "km/h"
+msgstr "km/h"
+
+#. module: tms
+#: model:ir.model.fields.selection,name:tms.selection__tms_driver__distance_traveled_uom__mi
+#, fuzzy
+msgid "mi"
+msgstr "mi"
+
+#. module: tms
+#: model:uom.uom,name:tms.uom_mph
+#, fuzzy
+msgid "mph"
+msgstr "mph"

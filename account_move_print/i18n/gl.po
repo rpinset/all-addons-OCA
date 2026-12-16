@@ -1,0 +1,101 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_move_print
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+"PO-Revision-Date: 2026-12-15 17:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "<strong>Accounting Date:</strong>"
+msgstr "<strong>Data contable:</strong>"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "<strong>Company :</strong>"
+msgstr "<strong>Empresa :</strong>"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "<strong>Journal</strong>"
+msgstr "<strong>Diario</strong>"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "<strong>Partner</strong>"
+msgstr "<strong>Contacto</strong>"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "<strong>Reference:</strong>"
+msgstr "<strong>Referencia:</strong>"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "Account"
+msgstr "Conta"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "Amount in Currency"
+msgstr "Importe en moeda"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "Credit"
+msgstr "Haber"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "Debit"
+msgstr "Debe"
+
+#. module: account_move_print
+#: model:ir.actions.report,name:account_move_print.action_report_journal_entries
+#, fuzzy
+msgid "Journal Entries"
+msgstr "Asentos contables"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "Label"
+msgstr "Etiqueta"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "Originator Tax"
+msgstr "Imposto do orixinador"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "Partner"
+msgstr "Contacto"
+
+#. module: account_move_print
+#: model_terms:ir.ui.view,arch_db:account_move_print.report_journal_entry_document
+#, fuzzy
+msgid "Taxes"
+msgstr "Impostos"
