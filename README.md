@@ -1,9 +1,9 @@
 # all-addons-OCA — branch `14.0`
 
-Last build: **2026-12-13 05:46 UTC** (elapsed 121s)
+Last build: **2026-12-16 09:33 UTC** (elapsed 150s)
 
 - Repos integrated: **140**
-- Canonical modules: **2917**
+- Canonical modules: **2918**
 - Duplicate module names: **0**
 - Skipped repos (no branch / no module): **130**
 
@@ -87,7 +87,7 @@ Last build: **2026-12-13 05:46 UTC** (elapsed 121s)
 | [l10n-thailand](https://github.com/OCA/l10n-thailand) | 25 | 6dd956c 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [l10n-usa](https://github.com/OCA/l10n-usa) | 9 | 4e58c97 2026-01-12 OCA-git-bot [BOT] post-merge updates |
 | [maintenance](https://github.com/OCA/maintenance) | 31 | 80ed8ae 2026-10-01 mymage Translated using Weblate (Italian) |
-| [management-system](https://github.com/OCA/management-system) | 31 | c83a9d4 2026-11-15 mymage Translated using Weblate (Italian) |
+| [management-system](https://github.com/OCA/management-system) | 31 | dd659c9 2026-12-14 OCA-git-bot [BOT] post-merge updates |
 | [manufacture](https://github.com/OCA/manufacture) | 75 | 4a636d0 2026-12-11 OCA-git-bot [BOT] post-merge updates |
 | [manufacture-reporting](https://github.com/OCA/manufacture-reporting) | 7 | 91e83d0 2025-06-13 Betül Öğmen Translated using Weblate (Turkish) |
 | [margin-analysis](https://github.com/OCA/margin-analysis) | 7 | a7a0b8b 2025-06-17 mymage Translated using Weblate (Italian) |
@@ -109,7 +109,7 @@ Last build: **2026-12-13 05:46 UTC** (elapsed 121s)
 | [project-agile](https://github.com/OCA/project-agile) | 1 | 3a6b530 2026-11-15 mymage Translated using Weblate (Italian) |
 | [project-reporting](https://github.com/OCA/project-reporting) | 1 | 413b9d5 2025-02-02 oca-git-bot [IMP] update dotfiles |
 | [purchase-reporting](https://github.com/OCA/purchase-reporting) | 5 | 2222be5 2025-08-04 OCA-git-bot [BOT] post-merge updates |
-| [purchase-workflow](https://github.com/OCA/purchase-workflow) | 105 | e2978ce 2026-11-19 mymage Translated using Weblate (Italian) |
+| [purchase-workflow](https://github.com/OCA/purchase-workflow) | 106 | a08d77c 2026-12-15 OCA-git-bot [BOT] post-merge updates |
 | [queue](https://github.com/OCA/queue) | 12 | 0ebf974 2026-10-26 Weblate Update translation files |
 | [report-print-send](https://github.com/OCA/report-print-send) | 8 | abe01e8 2025-10-09 Betül Öğmen Translated using Weblate (Turkish) |
 | [reporting-engine](https://github.com/OCA/reporting-engine) | 24 | 9aa96a9 2025-11-25 mymage Translated using Weblate (Italian) |
