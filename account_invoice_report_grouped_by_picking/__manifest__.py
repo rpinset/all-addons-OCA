@@ -7,12 +7,12 @@
 {
     "name": "Account Invoice Grouped by Picking",
     "summary": "Print invoice lines grouped by picking",
-    "version": "16.0.1.1.9",
+    "version": "16.0.1.2.0",
     "category": "Accounting & Finance",
     "website": "https://github.com/OCA/account-invoice-reporting",
     "author": "Tecnativa, " "Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "depends": ["stock_picking_invoice_link"],
-    "data": ["views/report_invoice.xml"],
+    "data": ["views/report_invoice.xml", "views/account_journal_views.xml"],
     "installable": True,
 }

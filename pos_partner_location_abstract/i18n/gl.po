@@ -1,0 +1,154 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* pos_partner_location_abstract
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Language: gl\n"
+"PO-Revision-Date: 2026-12-14 22:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/xml/PartnerMapEdit.xml:0
+#, fuzzy, python-format
+msgid "Address"
+msgstr "Enderezo"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/js/PartnerDetailsMapEdit.esm.js:0
+#, fuzzy, python-format
+msgid "An unknown error prevents us from loading product information."
+msgstr "Un erro descoñecido impide cargar a información do produto."
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/js/PartnerDetailsMapEdit.esm.js:0
+#, fuzzy, python-format
+msgid "Cannot access map functions!"
+msgstr "Non se pode acceder ás funcións do mapa!"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/js/PartnerDetailsMapEdit.esm.js:0
+#, fuzzy, python-format
+msgid "Cannot access product information screen if offline."
+msgstr ""
+"Non pode acceder á pantalla de información do produto se non está en liña."
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/xml/PartnerMapEdit.xml:0
+#, fuzzy, python-format
+msgid "Close"
+msgstr "Pechar"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/xml/PartnerMapEdit.xml:0
+#, fuzzy, python-format
+msgid "Confirm"
+msgstr "Confirmar"
+
+#. module: pos_partner_location_abstract
+#: model:ir.model,name:pos_partner_location_abstract.model_res_partner
+#, fuzzy
+msgid "Contact"
+msgstr "Contacto"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/xml/PartnerMapEdit.xml:0
+#, fuzzy, python-format
+msgid "Customer"
+msgstr "Cliente"
+
+#. module: pos_partner_location_abstract
+#: model:ir.model.fields,field_description:pos_partner_location_abstract.field_pos_config__geolocalize_tech_name
+#, fuzzy
+msgid "Geolocalize Tech Name"
+msgstr "Nome técnico da xeolocalización"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/xml/PartnerDetailsEdit.xml:0
+#, fuzzy, python-format
+msgid "Lat"
+msgstr "Lat"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/xml/PartnerDetailsEdit.xml:0
+#, fuzzy, python-format
+msgid "Latitude"
+msgstr "Latitude"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/xml/PartnerMapEdit.xml:0
+#, fuzzy, python-format
+msgid "Location"
+msgstr "Localización"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/xml/PartnerDetailsEdit.xml:0
+#, fuzzy, python-format
+msgid "Long"
+msgstr "Long"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/xml/PartnerDetailsEdit.xml:0
+#, fuzzy, python-format
+msgid "Longitude"
+msgstr "Lonxitude"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/js/PartnerDetailsMapEdit.esm.js:0
+#, fuzzy, python-format
+msgid "Map Error"
+msgstr "Erro do mapa"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/js/PartnerDetailsMapEdit.esm.js:0
+#, fuzzy, python-format
+msgid "Network Error"
+msgstr "Erro de rede"
+
+#. module: pos_partner_location_abstract
+#: model:ir.model,name:pos_partner_location_abstract.model_pos_config
+#, fuzzy
+msgid "Point of Sale Configuration"
+msgstr "Configuración do TPV"
+
+#. module: pos_partner_location_abstract
+#: model:ir.model,name:pos_partner_location_abstract.model_pos_session
+#, fuzzy
+msgid "Point of Sale Session"
+msgstr "Sesión do punto de venda"
+
+#. module: pos_partner_location_abstract
+#: model:ir.model.fields,field_description:pos_partner_location_abstract.field_res_partner__qr_code_url
+#: model:ir.model.fields,field_description:pos_partner_location_abstract.field_res_users__qr_code_url
+#, fuzzy
+msgid "Qr Code Url"
+msgstr "URL do código QR"
+
+#. module: pos_partner_location_abstract
+#. odoo-javascript
+#: code:addons/pos_partner_location_abstract/static/src/js/PartnerDetailsMapEdit.esm.js:0
+#, fuzzy, python-format
+msgid "Unknown error"
+msgstr "Erro descoñecido"

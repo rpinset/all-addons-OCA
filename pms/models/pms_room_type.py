@@ -51,6 +51,13 @@ class PmsRoomType(models.Model):
         index=True,
         check_pms_properties=True,
     )
+    room_type_image_ids = fields.One2many(
+        string="Images",
+        help="Images of the room type, common or of a property",
+        comodel_name="pms.room.type.image",
+        inverse_name="room_type_id",
+        check_pms_properties=True,
+    )
     room_amenity_ids = fields.Many2many(
         string="Room Type Amenities",
         help="List of amenities included in room type",
@@ -388,6 +395,32 @@ class PmsRoomType(models.Model):
         ).mapped("capacity")
         return min(capacities) if any(capacities) else 0
 
+    def get_room_type_images(self, pms_property_id):
+        """
+        :param pms_property_id: int
+        :return: the images of current type shown in the property, its own ones
+                 and the common ones, in order
+        """
+        self.ensure_one()
+        # Sorted explicitly: images created in the same transaction stay in the
+        # cache in creation order.
+        return self.room_type_image_ids.filtered(
+            lambda image: not image.pms_property_id
+            or image.pms_property_id.id == pms_property_id
+        ).sorted(lambda image: (image.sequence, image.id))
+
+    def get_room_type_size(self, pms_property_id):
+        """
+        :param pms_property_id: int
+        :return: the minimum size in square meters of the rooms of current type
+                 in the property, 0 when none has it
+        """
+        self.ensure_one()
+        sizes = self.room_ids.filtered(
+            lambda r: r.pms_property_id.id == pms_property_id and r.size_m2
+        ).mapped("size_m2")
+        return min(sizes) if sizes else 0.0
+
     def _get_occupancy_rule(self, pricelist):
         """The occupancy modifiers this pricelist holds for the room type."""
         self.ensure_one()
@@ -426,7 +459,8 @@ class PmsRoomType(models.Model):
         A room type derives its price from its base room type in the
         pricelists it is set to derive in, or in all of them when none is set.
         This is only where the derivation applies: the engine still uses a
-        rule of the pricelist covering the room type whenever there is one.
+        rule of the pricelist for the variant or the product of the room type
+        whenever there is one.
         Callers only rely on the result being empty or not, so the variation
         can come from elsewhere (e.g. a rule per pricelist) in the future.
         It is the same whoever asks: the configuration is read as stored.
