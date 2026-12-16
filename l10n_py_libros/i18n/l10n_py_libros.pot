@@ -433,6 +433,14 @@ msgstr ""
 #. module: l10n_py_libros
 #. odoo-python
 #: code:addons/l10n_py_libros/models/l10n_py_libro.py:0
+msgid ""
+"El lote manual %(lote)s no admite varios sub-lotes en este período; quite el"
+" override o genere un valor por sub-lote a mano."
+msgstr ""
+
+#. module: l10n_py_libros
+#. odoo-python
+#: code:addons/l10n_py_libros/models/l10n_py_libro.py:0
 msgid "El lote manual debe tener hasta 5 caracteres alfanuméricos."
 msgstr ""
 
@@ -1341,14 +1349,6 @@ msgstr ""
 #. module: l10n_py_libros
 #: model:ir.model.fields,help:l10n_py_libros.field_l10n_py_libro__website_message_ids
 msgid "Website communication history"
-msgstr ""
-
-#. module: l10n_py_libros
-#. odoo-python
-#: code:addons/l10n_py_libros/models/l10n_py_libro.py:0
-msgid ""
-"XXXXX manual não suporta múltiplos sub-lotes neste período; limpe o override"
-" ou gere um valor por sub-lote manualmente depois."
 msgstr ""
 
 #. module: l10n_py_libros

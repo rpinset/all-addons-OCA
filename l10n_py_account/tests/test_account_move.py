@@ -566,6 +566,30 @@ class TestAccountMove(TransactionCase):
         )
         self.assertTrue(invoice.l10n_py_amount_total_words)
 
+    def test_total_in_words_includes_cents(self):
+        """Amount in words must keep the cents, not int() truncation.
+
+        PYG has 0 decimal places so a 100.5 invoice never reaches the cents
+        branch. Drive the compute with USD (2 decimals) instead.
+        """
+        usd = self.env.ref("base.USD")
+        usd.active = True
+        move = self.AccountMove.new({"currency_id": usd.id})
+        move.amount_total = 100.50
+        move._compute_l10n_py_amount_total_words()
+        self.assertIn("50/100", move.l10n_py_amount_total_words or "")
+
+    def test_total_in_words_rounds_overflow_cents(self):
+        """0.995 USD must round to the next unit, not 100/100."""
+        usd = self.env.ref("base.USD")
+        usd.active = True
+        move = self.AccountMove.new({"currency_id": usd.id})
+        move.amount_total = 10.995
+        move._compute_l10n_py_amount_total_words()
+        words = move.l10n_py_amount_total_words or ""
+        self.assertNotIn("/100", words)
+        self.assertIn("once", words.lower())
+
     def test_pyg_conversion(self):
         """F03/F023: Factura USD con tipo de cambio → total en PYG"""
         invoice = self._create_invoice(

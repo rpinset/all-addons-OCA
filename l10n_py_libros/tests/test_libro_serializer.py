@@ -72,8 +72,10 @@ class TestLibroSerializer(LibroCommonCase):
     def test_lote_manual_override_com_multiplos_sublotes_rejeitado(self):
         libro = self._create_libro("egresos", lote_manual_override="ABCDE")
         self._bulk_create_egresos_lines(libro, 5001)
-        with self.assertRaises(UserError):
+        with self.assertRaises(UserError) as err:
             libro.action_download_zip()
+        self.assertIn("ABCDE", str(err.exception))
+        self.assertNotIn("XXXXX", str(err.exception))
 
     def test_nome_arquivo_955_e_956(self):
         libro_955 = self._create_libro("egresos", obligacion="955", year=2026, month=1)
@@ -84,6 +86,13 @@ class TestLibroSerializer(LibroCommonCase):
         self.assertTrue(
             libro_956._get_file_basename("E0000").startswith("80009401_REG_2026_")
         )
+
+    def test_956_forces_month_zero(self):
+        """Annual 956 books ignore the default calendar month on the form."""
+        libro = self._create_libro("egresos", obligacion="956", year=2026)
+        self.assertEqual(libro.month, 0)
+        libro.write({"obligacion": "956", "month": 6})
+        self.assertEqual(libro.month, 0)
 
     def test_separador_csv_e_delimitador_txt(self):
         libro_coma = self._create_libro("egresos", separador="coma")

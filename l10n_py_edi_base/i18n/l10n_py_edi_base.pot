@@ -1489,6 +1489,14 @@ msgstr ""
 #. odoo-python
 #: code:addons/l10n_py_edi_base/models/account_move.py:0
 msgid ""
+"La factura no tiene número de documento asignado; no se puede transmitir un "
+"número de borrador."
+msgstr ""
+
+#. module: l10n_py_edi_base
+#. odoo-python
+#: code:addons/l10n_py_edi_base/models/account_move.py:0
+msgid ""
 "La fecha estimada de facturación no puede exceder el mes siguiente al de "
 "emisión."
 msgstr ""
@@ -2214,6 +2222,14 @@ msgstr ""
 #. odoo-python
 #: code:addons/l10n_py_edi_base/models/l10n_py_associated_document.py:0
 msgid "Solo documentos electrónicos pueden tener CDC."
+msgstr ""
+
+#. module: l10n_py_edi_base
+#. odoo-python
+#: code:addons/l10n_py_edi_base/models/account_move.py:0
+msgid ""
+"Solo se pueden enviar a EDI facturas publicadas. El número de documento se "
+"asigna al publicar."
 msgstr ""
 
 #. module: l10n_py_edi_base

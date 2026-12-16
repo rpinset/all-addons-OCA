@@ -11,3 +11,6 @@ from . import test_export_invoice_lines
 from . import test_export_validation
 from . import test_gravado_parcial_guard
 from . import test_customer_doc_type
+from . import test_send_edi_posted
+from . import test_line_without_product
+from . import test_payment_condition

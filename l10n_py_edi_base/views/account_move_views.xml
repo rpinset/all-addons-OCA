@@ -116,7 +116,7 @@
                     string="Enviar a EDI"
                     type="object"
                     class="oe_highlight"
-                    invisible="l10n_py_edi_status in ['sent', 'accepted', 'processing']"
+                    invisible="state != 'posted' or l10n_py_edi_status in ['sent', 'accepted', 'processing']"
                 />
                 <button
                     name="action_retry_edi"

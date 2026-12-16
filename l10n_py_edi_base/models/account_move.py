@@ -832,42 +832,42 @@ class AccountMove(models.Model):
         return customer_data
 
     def _prepare_payment_condition(self):
-        """Preparar condición de pago"""
-        payment_condition = {
-            "tipo": (
-                2 if self.invoice_payment_term_id else 1
-            ),  # 1: Contado, 2: Crédito
+        """Preparar condición de pago."""
+        payment_condition: dict = {
+            # 1: Contado, 2: Crédito
+            "tipo": 2 if self.invoice_payment_term_id else 1,
         }
 
         if self.invoice_payment_term_id:
-            # Es crédito
+            # `account.payment.term.line.days` was removed in 17.0. Odoo already
+            # computes the due dates on the move's payment-term lines, so read
+            # them from there instead of re-deriving the term arithmetic.
+            term_lines = (
+                self.line_ids.filtered(lambda line: line.display_type == "payment_term")
+                .filtered("date_maturity")
+                .sorted("date_maturity")
+            )
+
+            invoice_date = self.invoice_date or self.date or fields.Date.today()
+            first_due = term_lines[0].date_maturity if term_lines else invoice_date
+            plazo_days = max((first_due - invoice_date).days, 0)
+
             payment_condition["credito"] = {
-                "tipo": 1,  # 1: Plazo, 2: Cuotas
-                "plazo": (
-                    f"{self.invoice_payment_term_id.line_ids[0].days} días"
-                    if self.invoice_payment_term_id.line_ids
-                    else "0 días"
-                ),
-                "cuotas": len(self.invoice_payment_term_id.line_ids),
+                # 1: Plazo (one instalment), 2: Cuotas (several)
+                "tipo": 2 if len(term_lines) > 1 else 1,
+                "plazo": f"{plazo_days} días",
+                "cuotas": len(term_lines),
+                "infoCuotas": [
+                    {
+                        "moneda": self.currency_id.name,
+                        # `amount_currency` is the amount in the invoice
+                        # currency, which is what `moneda` declares.
+                        "monto": abs(line.amount_currency),
+                        "vencimiento": line.date_maturity.strftime("%Y-%m-%d"),
+                    }
+                    for line in term_lines
+                ],
             }
-
-            # Preparar información de cuotas
-            cuotas = []
-            if self.invoice_date and self.invoice_payment_term_id.line_ids:
-                for line in self.invoice_payment_term_id.line_ids:
-                    due_date = self.invoice_date + relativedelta(days=line.days)
-                    cuotas.append(
-                        {
-                            "moneda": self.currency_id.name,
-                            "monto": (
-                                self.amount_total
-                                / len(self.invoice_payment_term_id.line_ids)
-                            ),
-                            "vencimiento": due_date.strftime("%Y-%m-%d"),
-                        }
-                    )
-
-            payment_condition["credito"]["infoCuotas"] = cuotas
         else:
             # Es contado
             payment_condition["entregas"] = [
@@ -926,10 +926,15 @@ class AccountMove(models.Model):
                 base_gravada = line.price_total / (1 + iva_rate / 100)
                 liquidacion_iva = line.price_total - base_gravada
 
+            if line.product_id:
+                codigo = line.product_id.default_code or f"PROD-{line.product_id.id}"
+            else:
+                # Línea libre sin producto: código interno estable por línea,
+                # en vez del "PROD-False" que salía de un recordset vacío.
+                codigo = f"SERV-{line.id}"
+
             item = {
-                "codigo": (
-                    line.product_id.default_code or f"PROD-{line.product_id.id}"
-                ),
+                "codigo": codigo,
                 # Odoo antepone "[CÓDIGO] " al nombre de línea y permite saltos
                 # de línea; el SET valida un patrón en dDesProSer, así que se
                 # quita el prefijo y se colapsan los espacios/saltos.
@@ -1260,13 +1265,11 @@ class AccountMove(models.Model):
         for line in self.invoice_line_ids.filtered(
             lambda line: line.display_type not in ("line_section", "line_note")
         ):
-            if hasattr(line.product_id, "l10n_py_ncm_code"):
-                if not line.product_id.l10n_py_ncm_code:
-                    errors.append(
-                        self.env._(
-                            "El producto %s no tiene código NCM", line.product_id.name
-                        )
-                    )
+            label = line.name or line.product_id.display_name
+            # `l10n_py_ncm_code` lives on `product.template`, so `hasattr` is
+            # true even on an empty recordset; check the product itself.
+            if line.product_id and not line.product_id.l10n_py_ncm_code:
+                errors.append(self.env._("El producto %s no tiene código NCM", label))
             # "Gravado parcial" (iAfecIVA=4) no tiene, hoy, ningún cálculo
             # real de la proporción gravada/exenta (dPropIVA) -- generar
             # el DE con este tipo emitiría un dPropIVA incorrecto de forma
@@ -1283,7 +1286,7 @@ class AccountMove(models.Model):
                             "proporción gravada/exenta). Use otro tipo de "
                             "afectación o configure el cálculo antes de "
                             "generar el documento electrónico.",
-                            product=line.product_id.name,
+                            product=label,
                             tax=tax.name,
                         )
                     )
@@ -1398,6 +1401,21 @@ class AccountMove(models.Model):
     def action_send_edi(self):
         """Enviar documento a sistema EDI"""
         self.ensure_one()
+
+        if self.state != "posted":
+            raise UserError(
+                self.env._(
+                    "Solo se pueden enviar a EDI facturas publicadas. "
+                    "El número de documento se asigna al publicar."
+                )
+            )
+        if not self.l10n_py_invoice_number:
+            raise UserError(
+                self.env._(
+                    "La factura no tiene número de documento asignado; "
+                    "no se puede transmitir un número de borrador."
+                )
+            )
 
         # Validar datos
         self._validate_edi_data()
