@@ -6,12 +6,16 @@
 
 {
     "name": "Delivery costs in purchases",
-    "version": "19.0.1.0.3",
+    "version": "19.0.1.1.0",
     "development_status": "Production/Stable",
     "category": "Operations/Purchase",
     "website": "https://github.com/OCA/delivery-carrier",
     "author": "Tecnativa, Odoo Community Association (OCA)",
     "license": "AGPL-3",
     "depends": ["purchase_stock", "stock_delivery"],
-    "data": ["views/purchase_order_view.xml", "views/stock_picking_view.xml"],
+    "data": [
+        "views/purchase_order_view.xml",
+        "views/stock_picking_view.xml",
+        "wizards/res_config_settings_views.xml",
+    ],
 }

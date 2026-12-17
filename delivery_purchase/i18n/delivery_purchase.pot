@@ -14,6 +14,22 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: delivery_purchase
+#: model:ir.model.fields,field_description:delivery_purchase.field_res_config_settings__no_create_delivery_line_on_po
+msgid "Avoid Creation Of Delivery Line On Purchase Order"
+msgstr ""
+
+#. module: delivery_purchase
+#: model_terms:ir.ui.view,arch_db:delivery_purchase.res_config_settings_view_form
+msgid ""
+"Avoid delivery line creation on purchase order when validating the picking."
+msgstr ""
+
+#. module: delivery_purchase
+#: model:ir.model,name:delivery_purchase.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: delivery_purchase
 #: model:ir.model.fields,field_description:delivery_purchase.field_purchase_order__carrier_id
 msgid "Delivery Method"
 msgstr ""
@@ -27,6 +43,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_purchase.field_delivery_carrier__display_name
 #: model:ir.model.fields,field_description:delivery_purchase.field_purchase_order__display_name
 #: model:ir.model.fields,field_description:delivery_purchase.field_purchase_order_line__display_name
+#: model:ir.model.fields,field_description:delivery_purchase.field_res_config_settings__display_name
 #: model:ir.model.fields,field_description:delivery_purchase.field_stock_picking__display_name
 msgid "Display Name"
 msgstr ""
@@ -53,6 +70,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_purchase.field_delivery_carrier__id
 #: model:ir.model.fields,field_description:delivery_purchase.field_purchase_order__id
 #: model:ir.model.fields,field_description:delivery_purchase.field_purchase_order_line__id
+#: model:ir.model.fields,field_description:delivery_purchase.field_res_config_settings__id
 #: model:ir.model.fields,field_description:delivery_purchase.field_stock_picking__id
 msgid "ID"
 msgstr ""
@@ -78,11 +96,28 @@ msgid "Purchase Order Line"
 msgstr ""
 
 #. module: delivery_purchase
+#: model:ir.model.fields,field_description:delivery_purchase.field_res_config_settings__recompute_delivery_price_on_picking
+msgid "Recompute Delivery Price When Validate Picking"
+msgstr ""
+
+#. module: delivery_purchase
+#: model_terms:ir.ui.view,arch_db:delivery_purchase.res_config_settings_view_form
+msgid ""
+"Recompute shipping costs when validating the picking with the quantity "
+"received."
+msgstr ""
+
+#. module: delivery_purchase
 #. odoo-python
 #: code:addons/delivery_purchase/models/stock_picking.py:0
 msgid ""
 "Shipment sent to carrier %(carrier_name)s for shipping with tracking number "
 "%(tracking_ref)s<br/>Cost: %(carrier_price)s %(currency_name)s"
+msgstr ""
+
+#. module: delivery_purchase
+#: model_terms:ir.ui.view,arch_db:delivery_purchase.res_config_settings_view_form
+msgid "Shipping"
 msgstr ""
 
 #. module: delivery_purchase
