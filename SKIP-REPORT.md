@@ -1,6 +1,6 @@
 # Skipped repos — branch `20.0`
 
-Generated 2026-12-16 09:39 UTC
+Generated 2026-12-17 10:09 UTC
 
 Total skipped: **195**
 

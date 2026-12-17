@@ -222,6 +222,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
+[account_chart_update](account_chart_update/) | 20.0.1.0.0 |  | Wizard to update a company's account chart from a template
 [account_check_deposit](account_check_deposit/) | 20.0.1.0.0 |  | Manage deposit of checks to the bank
 [account_journal_restrict_mode](account_journal_restrict_mode/) | 20.0.1.0.0 |  | Lock All Posted Entries of Journals.
 [account_lock_date_update](account_lock_date_update/) | 20.0.1.0.0 |  | Update accounting lock dates without access to technical settings
@@ -534,6 +535,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [account_statement_import_base](account_statement_import_base/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Base module for Bank Statement Import
+[account_statement_import_file](account_statement_import_file/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Import Statement Files
 [account_statement_import_online](account_statement_import_online/) | 20.0.1.0.0 | <a href='https://github.com/alexey-pelykh'><img src='https://github.com/alexey-pelykh.png' width='32' height='32' style='border-radius:50%;' alt='alexey-pelykh'/></a> | Online bank statements update
 
 [//]: # (end addons)
@@ -680,7 +682,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [account_credit_control](account_credit_control/) | 20.0.1.0.0 |  | Account Credit Control
-[account_financial_risk](account_financial_risk/) | 20.0.1.0.0 | <a href='https://github.com/carlosdauden'><img src='https://github.com/carlosdauden.png' width='32' height='32' style='border-radius:50%;' alt='carlosdauden'/></a> | Manage customer risk
+[account_financial_risk](account_financial_risk/) | 20.0.1.0.2 | <a href='https://github.com/carlosdauden'><img src='https://github.com/carlosdauden.png' width='32' height='32' style='border-radius:50%;' alt='carlosdauden'/></a> | Manage customer risk
 [sale_financial_risk](sale_financial_risk/) | 20.0.1.0.0 |  | Manage partner risk in sales orders
 [sale_financial_risk_info](sale_financial_risk_info/) | 20.0.1.0.0 |  | Adds risk consumption info in sales orders.
 [stock_financial_risk](stock_financial_risk/) | 20.0.1.0.0 |  | Manage partner risk in stock moves
@@ -1736,7 +1738,13 @@ and promote its widespread use.
 
 <!-- /!\ do not modify above this line -->
 
-l10n-paraguay
+Odoo localization for Paraguay.
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Join%20the%20community%20group-25D366?logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/DYQsWvod78nGjsHnP5yMXB)
+
+Questions, reviews and the coordination of the work on this repository happen in
+the WhatsApp group above. Everyone using or contributing to the Paraguayan
+localization is welcome.
 
 <!-- /!\ do not modify below this line -->
 
@@ -2035,10 +2043,12 @@ addon | version | maintainers | summary
 [mail_attach_existing_attachment](mail_attach_existing_attachment/) | 20.0.1.0.0 |  | Adding attachment on the object by sending this one
 [mail_forward](mail_forward/) | 20.0.1.0.0 | <a href='https://github.com/carlos-lopez-tecnativa'><img src='https://github.com/carlos-lopez-tecnativa.png' width='32' height='32' style='border-radius:50%;' alt='carlos-lopez-tecnativa'/></a> | Forward messages from the chatter of any document to other users.
 [mail_gateway](mail_gateway/) | 20.0.1.0.0 |  | Base module for gateway communications
+[mail_gateway_telegram](mail_gateway_telegram/) | 20.0.1.0.0 |  | Set a gateway for telegram
 [mail_message_search](mail_message_search/) | 20.0.1.0.0 | <a href='https://github.com/yostashiro'><img src='https://github.com/yostashiro.png' width='32' height='32' style='border-radius:50%;' alt='yostashiro'/></a> <a href='https://github.com/aungkokolin1997'><img src='https://github.com/aungkokolin1997.png' width='32' height='32' style='border-radius:50%;' alt='aungkokolin1997'/></a> | Mail Message Search
 [mail_partner_opt_out](mail_partner_opt_out/) | 20.0.1.0.0 |  | Add the partner's email to the blackmailed list
 [mail_post_defer](mail_post_defer/) | 20.0.1.0.0 | <a href='https://github.com/Yajo'><img src='https://github.com/Yajo.png' width='32' height='32' style='border-radius:50%;' alt='Yajo'/></a> | Faster and cancellable outgoing messages
 [mail_show_follower](mail_show_follower/) | 20.0.1.0.0 | <a href='https://github.com/yajo'><img src='https://github.com/yajo.png' width='32' height='32' style='border-radius:50%;' alt='yajo'/></a> | Show CC document followers in mails.
+[mail_suggested_recipient_unchecked](mail_suggested_recipient_unchecked/) | 20.0.1.0.0 | <a href='https://github.com/victoralmau'><img src='https://github.com/victoralmau.png' width='32' height='32' style='border-radius:50%;' alt='victoralmau'/></a> | Mail suggested recipient unchecked
 [mail_template_domain](mail_template_domain/) | 20.0.1.0.0 |  | Filter mail templates by domain on the active record
 
 [//]: # (end addons)
@@ -3145,6 +3155,7 @@ addon | version | maintainers | summary
 [auth_oauth_multi_token](auth_oauth_multi_token/) | 20.0.1.0.0 |  | Allow multiple connection with the same OAuth account
 [impersonate_login](impersonate_login/) | 20.0.1.0.0 | <a href='https://github.com/Kev-Roche'><img src='https://github.com/Kev-Roche.png' width='32' height='32' style='border-radius:50%;' alt='Kev-Roche'/></a> | tools
 [vault](vault/) | 20.0.1.0.0 |  | Password vault integration in Odoo
+[vault_share](vault_share/) | 20.0.1.0.0 |  | Implementation of a mechanism to share secrets
 
 [//]: # (end addons)
 
@@ -3782,6 +3793,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [base_tier_validation](base_tier_validation/) | 20.0.1.0.0 | <a href='https://github.com/LoisRForgeFlow'><img src='https://github.com/LoisRForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='LoisRForgeFlow'/></a> | Implement a validation process based on tiers.
+[purchase_tier_validation](purchase_tier_validation/) | 20.0.1.0.0 |  | Extends the functionality of Purchase Orders to support a tier validation process.
 
 [//]: # (end addons)
 
