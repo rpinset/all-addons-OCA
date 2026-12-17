@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `17.0`
 
-Last build: **2026-12-16 09:37 UTC** (elapsed 111s)
+Last build: **2026-12-17 10:06 UTC** (elapsed 169s)
 
 - Repos integrated: **130**
 - Canonical modules: **2039**
@@ -18,7 +18,7 @@ Last build: **2026-12-16 09:37 UTC** (elapsed 111s)
 | [account-financial-reporting](https://github.com/OCA/account-financial-reporting) | 9 | dc42bad 2026-11-25 mymage Translated using Weblate (Italian) |
 | [account-financial-tools](https://github.com/OCA/account-financial-tools) | 33 | 8a83b97 2026-11-15 mymage Translated using Weblate (Italian) |
 | [account-fiscal-rule](https://github.com/OCA/account-fiscal-rule) | 9 | fdda244 2026-11-09 mymage Translated using Weblate (Italian) |
-| [account-invoice-reporting](https://github.com/OCA/account-invoice-reporting) | 8 | fe61f32 2026-11-10 mymage Translated using Weblate (Italian) |
+| [account-invoice-reporting](https://github.com/OCA/account-invoice-reporting) | 8 | 6d84e35 2026-12-16 Weblate Update translation files |
 | [account-invoicing](https://github.com/OCA/account-invoicing) | 44 | 593b170 2026-11-24 OCA-git-bot [BOT] post-merge updates |
 | [account-payment](https://github.com/OCA/account-payment) | 17 | b124bbf 2026-11-18 mymage Translated using Weblate (Italian) |
 | [account-reconcile](https://github.com/OCA/account-reconcile) | 7 | 5f81263 2026-12-14 OCA-git-bot [BOT] post-merge updates |
