@@ -1,5 +1,5 @@
 import {beforeEach, describe, expect, test} from "@odoo/hoot";
-import {InternalTransferScreen} from "@barcode_stock/js/screens/internal_transfer_screen.esm";
+import {InternalTransferScreen} from "@barcode_stock/components/internal_transfer_screen/internal_transfer_screen.esm";
 import {patchTranslations} from "@web/../tests/web_test_helpers";
 
 const LOTS = [

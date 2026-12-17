@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="barcode_inventory.InventoryCountScreen">
+        <div class="barcode-scanner-employee-screen">
+            <header class="barcode-scanner-employee-header">
+                <button
+                    class="barcode-scanner-employee-back-button"
+                    t-on-click="goBack"
+                >
+                    <i class="fa fa-arrow-left" />
+                </button>
+                <h1 class="barcode-scanner-employee-header-title">
+                    <t t-esc="state.locationName || 'Inventory Count'" />
+                </h1>
+            </header>
+
+            <main class="barcode-scanner-employee-main">
+                <!-- Tap to add a product by hand, like the back office. -->
+                <button
+                    class="barcode-scanner-employee-search-box"
+                    style="width:100%; border:none; text-align:left; cursor:pointer;"
+                    t-att-disabled="state.applying"
+                    t-on-click="addProduct"
+                >
+                    <i class="fa fa-plus barcode-scanner-employee-search-icon" />
+                    <span style="color:#8a8a8a;">Scan, or add a product...</span>
+                </button>
+
+                <h2 class="barcode-scanner-employee-section-title">
+                    COUNT — SCAN OR TYPE THE COUNTED QTY
+                </h2>
+                <!-- Bottom padding so the last line can scroll clear of the
+                     floating camera button (fixed, bottom-right), which would
+                     otherwise sit on top of that line's delete button. -->
+                <div
+                    class="barcode-scanner-employee-list"
+                    style="padding-bottom: 6rem;"
+                >
+                    <t t-if="state.loading">
+                        <div class="text-center p-4">Loading stock...</div>
+                    </t>
+                    <t t-else="">
+                        <t t-foreach="state.lines" t-as="line" t-key="line._id">
+                            <div
+                                class="barcode-scanner-employee-card"
+                                t-att-id="'inv-count-line-' + line._id"
+                                t-attf-style="transition: background-color .4s ease; {{ line._flash ? 'background-color:#fff5cc; box-shadow:0 0 0 2px #ffd54a inset;' : '' }}"
+                            >
+                                <div class="barcode-scanner-employee-info">
+                                    <span class="barcode-scanner-employee-name">
+                                        <t t-esc="line.product_name" />
+                                    </span>
+                                    <span class="barcode-scanner-employee-role">
+                                        <t t-if="line.lot_fixed">
+                                            <i class="fa fa-tag" />
+                                            <t t-esc="line.lot_name" /> ·
+                                        </t>
+                                        On hand: <t
+                                        t-esc="formatQty(line.theoretical_qty)"
+                                    />
+                                        <t t-if="line.uom">
+                                        <t t-esc="line.uom" />
+                                    </t>
+                                    </span>
+                                    <t t-if="needsLotInput(line)">
+                                        <input
+                                            type="text"
+                                            class="barcode-scanner-employee-search-input"
+                                            style="margin-top:6px; padding:6px 8px;"
+                                            placeholder="Lot / Serial number"
+                                            t-att-disabled="state.applying"
+                                            t-att-list="'lot-opts-' + line._id"
+                                            t-att-value="line.lot_name"
+                                            t-on-input="(ev) => this.setLotName(line, ev.target.value)"
+                                        />
+                                        <datalist t-att-id="'lot-opts-' + line._id">
+                                            <t
+                                                t-foreach="line.lot_options"
+                                                t-as="ln"
+                                                t-key="ln"
+                                            >
+                                                <option t-att-value="ln" />
+                                            </t>
+                                        </datalist>
+                                    </t>
+                                </div>
+                                <div
+                                    class="barcode-scanner-employee-status"
+                                    style="display:flex; flex-direction:row; align-items:center; gap:10px;"
+                                >
+                                    <div
+                                        style="display:flex; flex-direction:column; align-items:center; gap:2px;"
+                                    >
+                                        <input
+                                            type="number"
+                                            inputmode="decimal"
+                                            min="0"
+                                            step="any"
+                                            t-att-disabled="state.applying"
+                                            class="barcode-scanner-employee-search-input"
+                                            style="width:90px; text-align:center; padding:6px 8px;"
+                                            t-att-placeholder="formatQty(line.theoretical_qty)"
+                                            t-att-value="line.counted"
+                                            t-on-input="(ev) => this.setCounted(line, ev.target.value)"
+                                        />
+                                        <span
+                                            t-if="diff(line) !== null"
+                                            class="barcode-scanner-inventory-difference"
+                                            t-att-class="diffClass(line)"
+                                            t-esc="formatDiff(diff(line))"
+                                        />
+                                    </div>
+                                    <button
+                                        class="btn btn-link p-0"
+                                        style="color:#b42318; font-size:1rem;"
+                                        t-att-disabled="state.applying"
+                                        t-on-click="() => this.removeLine(line)"
+                                    >
+                                        <i class="fa fa-trash" />
+                                    </button>
+                                </div>
+                            </div>
+                        </t>
+                        <div
+                            t-if="state.lines.length === 0"
+                            class="text-center p-4"
+                            style="color: #666;"
+                        >No stock here yet — scan or add a product.</div>
+                    </t>
+                </div>
+            </main>
+
+            <footer class="barcode-scanner-employee-footer">
+                <button
+                    class="barcode-scanner-employee-confirm-button"
+                    t-on-click="apply"
+                    t-att-disabled="state.applying || countedLines.length === 0"
+                    t-att-style="(state.applying || countedLines.length === 0) ? 'opacity: 0.5; cursor: not-allowed;' : ''"
+                >
+                    <t t-if="state.applying">Applying...</t>
+                    <t t-else="">Apply Adjustment (<t
+                        t-esc="countedLines.length"
+                    />)</t>
+                </button>
+            </footer>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+
+    <!-- Delivery zone in the operation's Information tab, changeable. -->
+    <t
+        t-name="barcode_stock_partner_delivery_zone.PickingInfoTab"
+        t-inherit="barcode_scanner.PickingInfoTab"
+        t-inherit-mode="extension"
+    >
+        <xpath
+            expr="//div[hasclass('barcode-scanner-card')]/div[hasclass('barcode-scanner-info-row')][1]"
+            position="after"
+        >
+            <div class="barcode-scanner-info-row mt-3">
+                <div
+                    class="barcode-scanner-icon-box-small barcode-scanner-background-purple-light"
+                >
+                    <i class="fa fa-map-signs" />
+                </div>
+                <div class="barcode-scanner-info-text w-100">
+                    <span class="barcode-scanner-eyebrow">Delivery Zone</span>
+                    <div class="barcode-scanner-select-wrapper mt-1">
+                        <select
+                            class="barcode-scanner-select"
+                            t-att-disabled="zoneState.saving or zoneState.failed"
+                            t-on-change="onDeliveryZoneChange"
+                        >
+                            <option
+                                value=""
+                                t-att-selected="!zoneState.zone"
+                            >No zone</option>
+                            <t
+                                t-foreach="deliveryZoneOptions"
+                                t-as="zone"
+                                t-key="zone.id"
+                            >
+                                <option
+                                    t-att-value="zone.id"
+                                    t-att-selected="isDeliveryZoneSelected(zone)"
+                                    t-esc="zone.name"
+                                />
+                            </t>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+    </t>
+
+</templates>

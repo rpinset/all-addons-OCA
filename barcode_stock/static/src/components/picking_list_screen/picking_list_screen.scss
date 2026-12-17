@@ -1,0 +1,201 @@
+// Odoo-style filter controls for the picking list: dropdown menus for filters
+// and grouping, removable facet chips, and the ★ default-filter toggle. Reuses
+// the shared design tokens defined by barcode_scanner.
+.barcode-scanner-search-section {
+    .barcode-scanner-filter-tools {
+        position: relative;
+        z-index: 20;
+    }
+
+    .barcode-scanner-filter-toolbar {
+        position: relative;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .barcode-scanner-filter-tool-button {
+        height: 36px;
+        border-radius: 18px;
+        border: none;
+        padding: 0 14px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        white-space: nowrap;
+        cursor: pointer;
+        background: var(--barcode-scanner-surface-container-high);
+        color: var(--barcode-scanner-on-surface-variant);
+
+        .fa-caret-down {
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        &.has-value {
+            background: var(--barcode-scanner-surface-container-low);
+            color: var(--barcode-scanner-on-surface);
+        }
+
+        &.active {
+            background: var(--barcode-scanner-primary-container);
+            color: var(--barcode-scanner-on-surface);
+        }
+    }
+
+    .barcode-scanner-filter-tool-count {
+        min-width: 18px;
+        height: 18px;
+        padding: 0 5px;
+        border-radius: 9px;
+        background: var(--barcode-scanner-primary);
+        color: #fff;
+        font-size: 0.7rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .barcode-scanner-filter-tool-spacer {
+        flex: 1;
+    }
+
+    .barcode-scanner-star-button {
+        width: 36px;
+        padding: 0;
+        justify-content: center;
+
+        .fa {
+            font-size: 1rem;
+        }
+
+        &.active {
+            color: var(--barcode-scanner-primary);
+            background: var(--barcode-scanner-surface-container-low);
+        }
+    }
+
+    // Active-filter / grouping facet chips.
+    .barcode-scanner-filter-facets {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+    }
+
+    .barcode-scanner-filter-facet {
+        display: inline-flex;
+        align-items: center;
+        height: 30px;
+        border-radius: 15px;
+        padding: 0 4px 0 12px;
+        gap: 4px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        background: var(--barcode-scanner-primary-container);
+        color: var(--barcode-scanner-on-surface);
+
+        &.barcode-scanner-filter-facet-group {
+            background: var(--barcode-scanner-tertiary-container);
+        }
+    }
+
+    .barcode-scanner-filter-facet-remove {
+        width: 22px;
+        height: 22px;
+        border: none;
+        border-radius: 50%;
+        background: transparent;
+        color: inherit;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0.75;
+
+        &:hover {
+            opacity: 1;
+            background: rgba(0, 0, 0, 0.08);
+        }
+    }
+
+    // Dropdown menu opened by the toolbar buttons.
+    .barcode-scanner-filter-menu {
+        position: absolute;
+        top: calc(100% + 8px);
+        left: 0;
+        min-width: 240px;
+        // Interpolated so libsass emits the CSS min() verbatim instead of trying to
+        // evaluate its own min() function (which rejects calc()).
+        max-width: #{"min(320px, calc(100vw - 3rem))"};
+        max-height: 60vh;
+        overflow-y: auto;
+        background: var(--barcode-scanner-surface);
+        border: 1px solid var(--barcode-scanner-outline-variant);
+        border-radius: var(--barcode-scanner-radius-lg);
+        box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+        padding: 8px;
+        z-index: 50;
+    }
+
+    .barcode-scanner-filter-menu-section + .barcode-scanner-filter-menu-section {
+        margin-top: 4px;
+        padding-top: 8px;
+        border-top: 1px solid var(--barcode-scanner-outline-variant);
+    }
+
+    .barcode-scanner-filter-menu-title {
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--barcode-scanner-on-surface-variant);
+        padding: 6px 10px;
+    }
+
+    .barcode-scanner-filter-menu-option {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border: none;
+        background: transparent;
+        color: var(--barcode-scanner-on-surface);
+        font-size: 0.9rem;
+        font-weight: 500;
+        text-align: left;
+        padding: 10px;
+        border-radius: var(--barcode-scanner-radius-default);
+        cursor: pointer;
+
+        .fa {
+            font-size: 0.95rem;
+            color: var(--barcode-scanner-on-surface-variant);
+            width: 18px;
+            text-align: center;
+        }
+
+        &:hover {
+            background: var(--barcode-scanner-surface-container-high);
+        }
+
+        &.selected {
+            color: var(--barcode-scanner-primary);
+            font-weight: 600;
+
+            .fa {
+                color: var(--barcode-scanner-primary);
+            }
+        }
+    }
+
+    .barcode-scanner-filter-menu-custom-date {
+        padding: 6px 10px 10px 38px;
+
+        .barcode-scanner-filter-date-input {
+            width: 100%;
+        }
+    }
+}

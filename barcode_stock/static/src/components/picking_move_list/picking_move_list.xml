@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="barcode_scanner.PickingMoveList" owl="1">
+        <t t-if="props.moves.length > 0">
+            <t t-foreach="props.moves" t-as="move" t-key="move.id">
+                <t t-if="showMove(move)">
+                    <PickingMoveCard
+                        move="move"
+                        moveLines="props.moveLines"
+                        stats="getMoveStats(move)"
+                        highlighted="props.highlightedMoveId === move.id"
+                        onClick="() => props.onOpenWizard(move)"
+                    />
+                </t>
+            </t>
+        </t>
+        <t t-else="">
+            <div
+                class="barcode-scanner-call-to-action-banner"
+                style="background: var(--barcode-scanner-success-bg);"
+            >
+                <i
+                    class="fa fa-check-circle barcode-scanner-call-to-action-icon"
+                    style="color: var(--barcode-scanner-success);"
+                />
+                <div class="barcode-scanner-call-to-action-text">
+                    <strong
+                        style="color: var(--barcode-scanner-success);"
+                    >All operations completed</strong>
+                    <span
+                        style="color: var(--barcode-scanner-on-surface-variant);"
+                    >There are no pending products for this picking.</span>
+                </div>
+            </div>
+        </t>
+    </t>
+</templates>

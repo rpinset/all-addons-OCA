@@ -1,6 +1,6 @@
 {
     "name": "Barcode Stock Partner Delivery Zone",
-    "version": "18.0.1.0.0",
+    "version": "18.0.2.0.0",
     "category": "Inventory/Inventory",
     "summary": "Filter and group the warehouse app's operations by delivery zone",
     "author": "Binhex, Odoo Community Association (OCA)",
@@ -12,10 +12,9 @@
         "partner_delivery_zone",
     ],
     "assets": {
-        "web.assets_backend": [
-            "barcode_stock_partner_delivery_zone/static/src/xml/delivery_zone_templates.xml",
-            "barcode_stock_partner_delivery_zone/static/src/js/picking_list_delivery_zone.esm.js",
-            "barcode_stock_partner_delivery_zone/static/src/js/picking_info_delivery_zone.esm.js",
+        "barcode_scanner.assets": [
+            "barcode_stock_partner_delivery_zone/static/src/**/*.esm.js",
+            "barcode_stock_partner_delivery_zone/static/src/**/*.xml",
         ],
         "web.assets_unit_tests": [
             "barcode_stock_partner_delivery_zone/static/tests/**/*",

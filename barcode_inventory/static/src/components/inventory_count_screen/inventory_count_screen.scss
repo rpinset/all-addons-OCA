@@ -1,0 +1,18 @@
+// Difference between the counted quantity and the stock, under the count.
+.barcode-scanner-inventory-difference {
+    font-size: 0.8rem;
+    font-weight: 600;
+
+    &.barcode-scanner-inventory-difference-up {
+        color: var(--barcode-scanner-success);
+    }
+
+    &.barcode-scanner-inventory-difference-down {
+        color: var(--barcode-scanner-error);
+    }
+
+    &.barcode-scanner-inventory-difference-none {
+        color: var(--barcode-scanner-on-surface-variant);
+        font-weight: normal;
+    }
+}

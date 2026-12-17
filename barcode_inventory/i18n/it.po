@@ -18,7 +18,7 @@ msgstr ""
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid ""
 "%(name)s is already counted: set its serial number before counting another "
 "one."
@@ -30,31 +30,31 @@ msgstr ""
 #. odoo-javascript
 #. odoo-python
 #: code:addons/barcode_inventory/models/stock_inventory.py:0
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "%(name)s is not a storable product: it has no stock to count."
 msgstr "%(name)s non è un prodotto stoccabile: non ha giacenza da contare."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_product_selector_screen/inventory_product_selector_screen.xml:0
 msgid "Add Product"
 msgstr "Aggiungi prodotto"
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.xml:0
 msgid "Apply Adjustment ("
 msgstr "Applica rettifica ("
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "Apply anyway"
 msgstr "Applica comunque"
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.xml:0
 msgid "Applying..."
 msgstr "Applicazione in corso..."
 
@@ -66,20 +66,20 @@ msgstr "Conteggio codice a barre: %(location)s"
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.xml:0
 msgid "COUNT — SCAN OR TYPE THE COUNTED QTY"
 msgstr "CONTEGGIO — SCANSIONA O DIGITA LA Q.TÀ CONTATA"
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "Count at least one product before applying."
 msgstr "Contare almeno un prodotto prima di applicare."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/tiles/inventory_menu_tiles.esm.js:0
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_location_screen/inventory_location_screen.xml:0
+#: code:addons/barcode_inventory/static/src/tiles/inventory_menu_tiles.esm.js:0
 msgid "Inventory Adjustment"
 msgstr "Rettifica di inventario"
 
@@ -90,68 +90,68 @@ msgstr "Gruppo di rettifica di inventario"
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "Inventory adjusted: %(n)s product(s)."
 msgstr "Inventario rettificato: %(n)s prodotto/i."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_location_screen/inventory_location_screen.xml:0
 msgid "Loading locations..."
 msgstr "Caricamento ubicazioni..."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_product_selector_screen/inventory_product_selector_screen.xml:0
 msgid "Loading products..."
 msgstr "Caricamento prodotti..."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.xml:0
 msgid "Loading stock..."
 msgstr "Caricamento giacenze..."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.xml:0
 msgid "Lot / Serial number"
 msgstr "Lotto / Numero di serie"
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_location_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_location_screen/inventory_location_screen.esm.js:0
 msgid "No internal location matches “%(code)s”."
 msgstr "Nessuna ubicazione interna corrisponde a “%(code)s”."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_location_screen/inventory_location_screen.xml:0
 msgid "No internal locations found."
 msgstr "Nessuna ubicazione interna trovata."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_product_selector_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_product_selector_screen/inventory_product_selector_screen.esm.js:0
 msgid "No product matches “%(code)s”."
 msgstr "Nessun prodotto corrisponde a “%(code)s”."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_product_selector_screen/inventory_product_selector_screen.xml:0
 msgid "No products found."
 msgstr "Nessun prodotto trovato."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.xml:0
 msgid "No stock here yet — scan or add a product."
 msgstr "Nessuna giacenza qui al momento — scansiona o aggiungi un prodotto."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.xml:0
 msgid "On hand:"
 msgstr "A disposizione:"
 
@@ -165,13 +165,14 @@ msgstr "Uno dei prodotti scansionati non esiste più."
 #. odoo-javascript
 #. odoo-python
 #: code:addons/barcode_inventory/models/stock_inventory.py:0
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_location_screen/inventory_location_screen.xml:0
 msgid "Only inventory administrators can apply a count."
-msgstr "Solo gli amministratori dell'inventario possono applicare un conteggio."
+msgstr ""
+"Solo gli amministratori dell'inventario possono applicare un conteggio."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_product_selector_screen/inventory_product_selector_screen.xml:0
 msgid "PRODUCTS"
 msgstr "PRODOTTI"
 
@@ -187,7 +188,7 @@ msgstr ""
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_location_screen/inventory_location_screen.xml:0
 msgid "SELECT A LOCATION TO COUNT"
 msgstr "SELEZIONA UN'UBICAZIONE DA CONTARE"
 
@@ -199,25 +200,25 @@ msgstr "Scansionare almeno un prodotto da rettificare prima di applicare."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_location_screen/inventory_location_screen.xml:0
 msgid "Scan or search a location..."
 msgstr "Scansiona o cerca un'ubicazione..."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_product_selector_screen/inventory_product_selector_screen.xml:0
 msgid "Scan or search a product..."
 msgstr "Scansiona o cerca un prodotto..."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/xml/inventory_templates.xml:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.xml:0
 msgid "Scan, or add a product..."
 msgstr "Scansiona o aggiungi un prodotto..."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "Serial number %(lot)s is already counted."
 msgstr "Il numero di serie %(lot)s è già stato contato."
 
@@ -230,7 +231,7 @@ msgstr ""
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "Set the lot/serial for %(name)s before applying."
 msgstr "Impostare il lotto/numero di serie per %(name)s prima di applicare."
 
@@ -238,15 +239,15 @@ msgstr "Impostare il lotto/numero di serie per %(name)s prima di applicare."
 #. odoo-python
 #: code:addons/barcode_inventory/models/stock_inventory.py:0
 msgid ""
-"Several lots/serial numbers of %(name)s match %(lot)s: type it exactly as it"
-" is written."
+"Several lots/serial numbers of %(name)s match %(lot)s: type it exactly as it "
+"is written."
 msgstr ""
 "Diversi numeri di lotto/serie di %(name)s corrispondono a %(lot)s: digitarlo "
 "esattamente come è scritto."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "Stock changed"
 msgstr "Giacenza modificata"
 
@@ -270,13 +271,13 @@ msgstr "La quantità contata per %(name)s non può essere negativa."
 #. odoo-javascript
 #. odoo-python
 #: code:addons/barcode_inventory/models/stock_inventory.py:0
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "The counted quantity for %(name)s is not a number."
 msgstr "La quantità contata per %(name)s non è un numero."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "The quantity on the label of %(name)s cannot be read."
 msgstr "Impossibile leggere la quantità sull'etichetta di %(name)s."
 
@@ -288,25 +289,26 @@ msgstr "L'ubicazione selezionata non è più valida."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "The stock changed here while you counted:"
 msgstr "La giacenza qui è cambiata durante il conteggio:"
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "Wait until the count is applied to scan again."
-msgstr "Attendere che il conteggio sia applicato prima di scansionare di nuovo."
+msgstr ""
+"Attendere che il conteggio sia applicato prima di scansionare di nuovo."
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "Your counted quantities will be set all the same. Apply the count?"
 msgstr ""
 "Le quantità contate verranno comunque impostate. Applicare il conteggio?"
 
 #. module: barcode_inventory
 #. odoo-javascript
-#: code:addons/barcode_inventory/static/src/js/screens/inventory_count_screen.esm.js:0
+#: code:addons/barcode_inventory/static/src/components/inventory_count_screen/inventory_count_screen.esm.js:0
 msgid "• %(what)s: %(shown)s %(uom)s when counting, %(now)s now"
 msgstr "• %(what)s: %(shown)s %(uom)s durante il conteggio, %(now)s ora"

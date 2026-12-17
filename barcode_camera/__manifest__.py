@@ -1,6 +1,6 @@
 {
     "name": "Barcode Camera",
-    "version": "18.0.1.0.0",
+    "version": "18.0.2.0.0",
     "category": "Hidden",
     "summary": "Scan barcodes with the device camera in the Barcode app",
     "author": "Binhex, Odoo Community Association (OCA)",
@@ -11,10 +11,10 @@
         "barcode_scanner",
     ],
     "assets": {
-        "web.assets_backend": [
-            "barcode_camera/static/src/scss/barcode_camera.scss",
-            "barcode_camera/static/src/xml/camera_fab.xml",
-            "barcode_camera/static/src/js/camera_fab.esm.js",
+        "barcode_scanner.assets": [
+            "barcode_camera/static/src/components/**/*.esm.js",
+            "barcode_camera/static/src/components/**/*.xml",
+            "barcode_camera/static/src/components/**/*.scss",
         ],
         "web.assets_unit_tests": [
             "barcode_camera/static/tests/**/*",

@@ -2,8 +2,8 @@ import {Component, xml} from "@odoo/owl";
 import {animationFrame, click, edit, press} from "@odoo/hoot-dom";
 import {describe, expect, test} from "@odoo/hoot";
 import {mountWithCleanup, serverState} from "@web/../tests/web_test_helpers";
-import {DebugWidget} from "@barcode_scanner/js/debug_widget.esm";
-import {useBarcode} from "@barcode_scanner/js/hooks/use_barcode.esm";
+import {DebugWidget} from "@barcode_scanner/components/debug_widget/debug_widget.esm";
+import {useBarcode} from "@barcode_scanner/hooks/use_barcode.esm";
 
 class Screen extends Component {
     static template = xml`<div class="o-screen"/><DebugWidget/>`;

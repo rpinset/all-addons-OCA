@@ -18,48 +18,48 @@ msgstr ""
 
 #. module: barcode_stock_partner_delivery_zone
 #. odoo-javascript
-#: code:addons/barcode_stock_partner_delivery_zone/static/src/js/picking_list_delivery_zone.esm.js:0
+#: code:addons/barcode_stock_partner_delivery_zone/static/src/components/picking_list_screen/picking_list_screen.esm.js:0
 msgid "%(zone)s (archived)"
 msgstr "%(zone)s (in archivio)"
 
 #. module: barcode_stock_partner_delivery_zone
 #. odoo-javascript
-#: code:addons/barcode_stock_partner_delivery_zone/static/src/js/picking_list_delivery_zone.esm.js:0
+#: code:addons/barcode_stock_partner_delivery_zone/static/src/components/picking_list_screen/picking_list_screen.esm.js:0
 msgid "All"
 msgstr "Tutte"
 
 #. module: barcode_stock_partner_delivery_zone
 #. odoo-javascript
-#: code:addons/barcode_stock_partner_delivery_zone/static/src/js/picking_list_delivery_zone.esm.js:0
-#: code:addons/barcode_stock_partner_delivery_zone/static/src/xml/delivery_zone_templates.xml:0
+#: code:addons/barcode_stock_partner_delivery_zone/static/src/components/picking_info_tab/picking_info_tab.xml:0
+#: code:addons/barcode_stock_partner_delivery_zone/static/src/components/picking_list_screen/picking_list_screen.esm.js:0
+#: code:addons/barcode_stock_partner_delivery_zone/static/src/components/picking_list_screen/picking_list_screen.xml:0
 msgid "Delivery Zone"
 msgstr "Zona di consegna"
 
 #. module: barcode_stock_partner_delivery_zone
 #. odoo-javascript
-#: code:addons/barcode_stock_partner_delivery_zone/static/src/js/picking_info_delivery_zone.esm.js:0
+#: code:addons/barcode_stock_partner_delivery_zone/static/src/components/picking_info_tab/picking_info_tab.esm.js:0
 msgid "Delivery zone updated."
 msgstr "Zona di consegna aggiornata."
 
 #. module: barcode_stock_partner_delivery_zone
 #. odoo-javascript
-#: code:addons/barcode_stock_partner_delivery_zone/static/src/js/picking_list_delivery_zone.esm.js:0
-#: code:addons/barcode_stock_partner_delivery_zone/static/src/xml/delivery_zone_templates.xml:0
+#: code:addons/barcode_stock_partner_delivery_zone/static/src/components/picking_info_tab/picking_info_tab.xml:0
+#: code:addons/barcode_stock_partner_delivery_zone/static/src/components/picking_list_screen/picking_list_screen.esm.js:0
 msgid "No zone"
 msgstr "Nessuna zona"
 
 #. module: barcode_stock_partner_delivery_zone
 #. odoo-javascript
-#: code:addons/barcode_stock_partner_delivery_zone/static/src/js/picking_list_delivery_zone.esm.js:0
+#: code:addons/barcode_stock_partner_delivery_zone/static/src/components/picking_list_screen/picking_list_screen.esm.js:0
 msgid ""
-"The delivery zones could not be read: the operations are listed without "
-"them."
+"The delivery zones could not be read: the operations are listed without them."
 msgstr ""
 "Le zone di consegna non possono essere lette: le operazioni sono elencate "
 "senza di esse."
 
 #. module: barcode_stock_partner_delivery_zone
 #. odoo-javascript
-#: code:addons/barcode_stock_partner_delivery_zone/static/src/js/picking_list_delivery_zone.esm.js:0
+#: code:addons/barcode_stock_partner_delivery_zone/static/src/components/picking_list_screen/picking_list_screen.esm.js:0
 msgid "Unknown zone"
 msgstr "Zona sconosciuta"

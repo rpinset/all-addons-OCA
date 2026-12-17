@@ -18,97 +18,103 @@ msgstr ""
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/api.esm.js:0
+#: code:addons/barcode_scanner/static/src/assets_backend/barcode_scanner_app.esm.js:0
+msgid "%s couldn't be loaded"
+msgstr ""
+
+#. module: barcode_scanner
+#. odoo-javascript
+#: code:addons/barcode_scanner/static/src/services/api_service.esm.js:0
 msgid "An error occurred while calling the server."
 msgstr "Si è verificato un errore durante la chiamata al server."
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/api.esm.js:0
+#: code:addons/barcode_scanner/static/src/services/api_service.esm.js:0
 msgid "An error occurred while creating records."
 msgstr "Si è verificato un errore durante la creazione dei record."
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/api.esm.js:0
+#: code:addons/barcode_scanner/static/src/services/api_service.esm.js:0
 msgid "An error occurred while deleting records."
 msgstr "Si è verificato un errore durante la cancellazione dei record."
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/api.esm.js:0
+#: code:addons/barcode_scanner/static/src/services/api_service.esm.js:0
 msgid "An error occurred while fetching data."
 msgstr "Si è verificato un errore durante la ricezione dei dati."
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/api.esm.js:0
+#: code:addons/barcode_scanner/static/src/services/api_service.esm.js:0
 msgid "An error occurred while grouping data."
 msgstr "Si è verificato un errore durante il raggruppamento dei dati."
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/api.esm.js:0
+#: code:addons/barcode_scanner/static/src/services/api_service.esm.js:0
 msgid "An error occurred while reading records."
 msgstr "Si è verificato un errore durante la lettura dei record."
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/api.esm.js:0
+#: code:addons/barcode_scanner/static/src/services/api_service.esm.js:0
 msgid "An error occurred while saving records."
 msgstr "Si è verificato un errore durante il salvataggio dei record."
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/xml/barcode_scanner_templates.xml:0
+#: code:addons/barcode_scanner/static/src/components/main_screen/main_screen.xml:0
 msgid "Avatar"
 msgstr "Avatar"
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/xml/debug_widget.xml:0
+#: code:addons/barcode_scanner/static/src/components/debug_widget/debug_widget.xml:0
 msgid "Barcode"
 msgstr "Codice a barre"
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/hooks/use_barcode_dispatcher.esm.js:0
+#: code:addons/barcode_scanner/static/src/hooks/use_barcode_dispatcher.esm.js:0
 msgid "Barcode not recognized"
 msgstr "Codice a barre non riconosciuto"
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/xml/debug_widget.xml:0
+#: code:addons/barcode_scanner/static/src/components/debug_widget/debug_widget.xml:0
 msgid "Debug"
 msgstr "Debug"
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/screens/main_screen.esm.js:0
+#: code:addons/barcode_scanner/static/src/components/main_screen/main_screen.esm.js:0
 msgid "Good afternoon"
 msgstr "Buon pomeriggio"
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/screens/main_screen.esm.js:0
+#: code:addons/barcode_scanner/static/src/components/main_screen/main_screen.esm.js:0
 msgid "Good evening"
 msgstr "Buona sera"
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/js/screens/main_screen.esm.js:0
+#: code:addons/barcode_scanner/static/src/components/main_screen/main_screen.esm.js:0
 msgid "Good morning"
 msgstr "Buon giorno"
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/xml/barcode_scanner_templates.xml:0
+#: code:addons/barcode_scanner/static/src/components/main_screen/main_screen.xml:0
 msgid "Ready for today's distribution schedule."
 msgstr "Pronto per la schedulazione della distribuzione odierna."
 
 #. module: barcode_scanner
 #. odoo-javascript
-#: code:addons/barcode_scanner/static/src/xml/debug_widget.xml:0
+#: code:addons/barcode_scanner/static/src/components/debug_widget/debug_widget.xml:0
 msgid "Scan"
 msgstr "Leggi"
 

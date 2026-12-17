@@ -1,0 +1,223 @@
+// Quality tab of the reception screen. Reuses the shared design tokens (--barcode-scanner-*)
+// defined by barcode_scanner so the look matches the rest of the suite.
+
+.barcode-scanner-quality-tab {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.barcode-scanner-quality-empty {
+    padding: 16px;
+    border-radius: 12px;
+    background: var(--barcode-scanner-surface-container-low);
+    color: var(--barcode-scanner-on-surface-variant);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.barcode-scanner-quality-inspection {
+    background: var(--barcode-scanner-surface-container-lowest);
+    border: 1px solid var(--barcode-scanner-outline-variant);
+    border-radius: 12px;
+    padding: 16px;
+
+    .barcode-scanner-quality-inspection-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .barcode-scanner-quality-inspection-title {
+        font-size: 1.02rem;
+        font-weight: 600;
+        color: var(--barcode-scanner-on-surface);
+    }
+
+    .barcode-scanner-quality-inspection-subtitle {
+        margin-top: 4px;
+        font-size: 0.82rem;
+        color: var(--barcode-scanner-on-surface-variant);
+    }
+}
+
+.barcode-scanner-quality-badge {
+    padding: 3px 10px;
+    border-radius: 9999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    white-space: nowrap;
+    background: var(--barcode-scanner-surface-container-high);
+    color: var(--barcode-scanner-on-surface-variant);
+
+    &.barcode-scanner-quality-badge-passed {
+        background: var(--barcode-scanner-success-bg);
+        color: var(--barcode-scanner-success);
+    }
+
+    &.barcode-scanner-quality-badge-failed {
+        background: var(--barcode-scanner-danger-bg);
+        color: var(--barcode-scanner-error);
+    }
+}
+
+.barcode-scanner-quality-question {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--barcode-scanner-outline-variant);
+
+    .barcode-scanner-quality-question-name {
+        font-weight: 600;
+        color: var(--barcode-scanner-on-surface);
+    }
+
+    .barcode-scanner-quality-question-notes {
+        margin-top: 4px;
+        font-size: 0.8rem;
+        color: var(--barcode-scanner-on-surface-variant);
+    }
+}
+
+.barcode-scanner-quality-answer {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--barcode-scanner-outline-variant);
+    font-size: 0.9rem;
+
+    .barcode-scanner-quality-answer-passed {
+        color: var(--barcode-scanner-success);
+    }
+
+    .barcode-scanner-quality-answer-failed {
+        color: var(--barcode-scanner-error);
+    }
+
+    .barcode-scanner-quality-answer-name {
+        flex: 1;
+        color: var(--barcode-scanner-on-surface);
+    }
+
+    .barcode-scanner-quality-answer-value {
+        font-weight: 600;
+        color: var(--barcode-scanner-on-surface);
+        text-align: right;
+    }
+}
+
+.barcode-scanner-quality-choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.barcode-scanner-quality-choice {
+    padding: 10px 16px;
+    border-radius: 20px;
+    border: 1px solid var(--barcode-scanner-outline-variant);
+    background: var(--barcode-scanner-surface-container-low);
+    color: var(--barcode-scanner-on-surface);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    &.barcode-scanner-quality-choice-active {
+        background: var(--barcode-scanner-primary);
+        color: var(--barcode-scanner-on-primary);
+        border-color: var(--barcode-scanner-primary);
+    }
+}
+
+.barcode-scanner-quality-measure {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+
+    .barcode-scanner-quality-measure-input {
+        flex: 1;
+        height: 44px;
+        padding: 0 12px;
+        border-radius: 8px;
+        border: 1px solid var(--barcode-scanner-outline-variant);
+        background: var(--barcode-scanner-surface-container-lowest);
+        color: var(--barcode-scanner-on-surface);
+        font-size: 1rem;
+    }
+
+    .barcode-scanner-quality-measure-unit {
+        font-size: 0.9rem;
+        color: var(--barcode-scanner-on-surface-variant);
+    }
+}
+
+.barcode-scanner-quality-submit {
+    width: 100%;
+    height: 48px;
+    margin-top: 14px;
+    border: none;
+    border-radius: 12px;
+    background: var(--barcode-scanner-primary);
+    color: var(--barcode-scanner-on-primary);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:disabled {
+        opacity: 0.38;
+        cursor: not-allowed;
+    }
+}
+
+.barcode-scanner-quality-evidence {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--barcode-scanner-outline-variant);
+}
+
+.barcode-scanner-quality-photo-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px 16px;
+    border-radius: 12px;
+    border: 1px solid var(--barcode-scanner-outline-variant);
+    background: var(--barcode-scanner-surface-container-low);
+    color: var(--barcode-scanner-on-surface);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    .barcode-scanner-quality-photo-input {
+        display: none;
+    }
+}
+
+.barcode-scanner-quality-photo-count {
+    font-size: 0.82rem;
+    color: var(--barcode-scanner-on-surface-variant);
+}
+
+.barcode-scanner-quality-reset {
+    width: 100%;
+    height: 44px;
+    margin-top: 14px;
+    border: 1px solid var(--barcode-scanner-outline-variant);
+    border-radius: 12px;
+    background: var(--barcode-scanner-surface-container-low);
+    color: var(--barcode-scanner-on-surface);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:disabled {
+        opacity: 0.38;
+        cursor: not-allowed;
+    }
+}

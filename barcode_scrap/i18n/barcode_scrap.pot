@@ -21,116 +21,116 @@ msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_product_selector_screen/scrap_product_selector_screen.xml:0
 msgid "Add Product"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "Choose the lot/serial"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Choose where the scrapped goods go."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "Destination:"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_product_selector_screen/scrap_product_selector_screen.xml:0
 msgid "IN THIS LOCATION"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "In this location:"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_location_screen/scrap_location_screen.xml:0
 msgid "Loading locations..."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_product_selector_screen/scrap_product_selector_screen.xml:0
 msgid "Loading products..."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "Loading stock..."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "Lot / Serial number"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "New reason"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_location_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_location_screen/scrap_location_screen.esm.js:0
 msgid "No internal location matches “%(code)s”."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_location_screen/scrap_location_screen.xml:0
 msgid "No internal locations found."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_product_selector_screen.esm.js:0
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_product_selector_screen/scrap_product_selector_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "No product matches “%(code)s”."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_product_selector_screen/scrap_product_selector_screen.xml:0
 msgid "No products found."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "No scrap location is configured for this company."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Not enough stock"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "Not in this location"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "Nothing to scrap yet — scan or add a product."
 msgstr ""
 
@@ -142,7 +142,7 @@ msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_product_selector_screen/scrap_product_selector_screen.xml:0
 msgid "PRODUCTS"
 msgstr ""
 
@@ -156,25 +156,25 @@ msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "Reason name"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "SCAN THE GOODS TO SCRAP"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "SCRAP REASON"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_location_screen/scrap_location_screen.xml:0
 msgid "SELECT THE LOCATION TO SCRAP FROM"
 msgstr ""
 
@@ -182,81 +182,82 @@ msgstr ""
 #. odoo-javascript
 #. odoo-python
 #: code:addons/barcode_scrap/models/stock_scrap.py:0
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Scan at least one product to scrap."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_location_screen/scrap_location_screen.xml:0
 msgid "Scan or search a location..."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_product_selector_screen/scrap_product_selector_screen.xml:0
 msgid "Scan or search a product..."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "Scan, or add a product..."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 #: model:ir.model,name:barcode_scrap.model_stock_scrap
 msgid "Scrap"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Scrap %(n)s products"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Scrap %(qty)s %(uom)s"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/tiles/scrap_menu_tiles.esm.js:0
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_location_screen/scrap_location_screen.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
+#: code:addons/barcode_scrap/static/src/tiles/scrap_menu_tiles.esm.js:0
 msgid "Scrap Products"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Scrap anyway"
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Scrapped %(n)s products."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Scrapped %(qty)s %(uom)s of %(name)s."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/xml/scrap_templates.xml:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.xml:0
 msgid "Scrapping..."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Serial number %(lot)s is already on the list."
 msgstr ""
 
@@ -268,13 +269,13 @@ msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Set the lot/serial for %(name)s before scrapping."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Set the quantity to scrap for %(name)s."
 msgstr ""
 
@@ -288,7 +289,7 @@ msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "The full quantity will be scrapped. Scrap anyway?"
 msgstr ""
 
@@ -336,7 +337,7 @@ msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "This location does not hold enough stock for:"
 msgstr ""
 
@@ -348,13 +349,13 @@ msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid "Wait until the scrap is done to scan again."
 msgstr ""
 
 #. module: barcode_scrap
 #. odoo-javascript
-#: code:addons/barcode_scrap/static/src/js/screens/scrap_screen.esm.js:0
+#: code:addons/barcode_scrap/static/src/components/scrap_screen/scrap_screen.esm.js:0
 msgid ""
 "• %(what)s: %(requested)s %(uom)s to scrap, %(available)s here (stock will "
 "be %(remaining)s)"

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+
+    <!-- Delivery Zone section in the operation list's Filters menu. -->
+    <t
+        t-name="barcode_stock_partner_delivery_zone.PickingListScreen"
+        t-inherit="barcode_scanner.PickingListScreen"
+        t-inherit-mode="extension"
+    >
+        <xpath
+            expr="//div[@t-if=&quot;state.openMenu === 'filters'&quot;]"
+            position="inside"
+        >
+            <div class="barcode-scanner-filter-menu-section">
+                <div class="barcode-scanner-filter-menu-title">Delivery Zone</div>
+                <t
+                    t-foreach="zoneFilterOptions"
+                    t-as="opt"
+                    t-key="opt.value === null ? 'all' : opt.value"
+                >
+                    <button
+                        type="button"
+                        class="barcode-scanner-filter-menu-option"
+                        t-att-class="{selected: isZoneOptionSelected(opt.value)}"
+                        t-on-click="() => this.setZoneFilter(opt.value)"
+                    >
+                        <i
+                            class="fa"
+                            t-att-class="isZoneOptionSelected(opt.value) ? 'fa-dot-circle-o' : 'fa-circle-o'"
+                        />
+                        <span t-esc="opt.label" />
+                    </button>
+                </t>
+            </div>
+        </xpath>
+    </t>
+
+
+    <!-- The operation's delivery zone on its card. -->
+    <t
+        t-name="barcode_stock_partner_delivery_zone.GroupRenderer"
+        t-inherit="barcode_scanner.GroupRenderer"
+        t-inherit-mode="extension"
+    >
+        <!-- Zone groups are keyed by id: their header shows the zone's name. -->
+        <xpath
+            expr="//h2[hasclass('barcode-scanner-group-title')]/t[@t-esc='groupKey']"
+            position="attributes"
+        >
+            <attribute name="t-esc">component.getGroupTitle(groupKey)</attribute>
+        </xpath>
+        <xpath
+            expr="//div[hasclass('barcode-scanner-picking-meta-left')]"
+            position="inside"
+        >
+            <t t-if="p.delivery_zone_id">
+                <i class="fa fa-map-signs barcode-scanner-meta-icon ms-2" />
+                <span class="barcode-scanner-meta-text" t-esc="p.delivery_zone_id[1]" />
+            </t>
+        </xpath>
+    </t>
+</templates>

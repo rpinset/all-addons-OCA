@@ -24,7 +24,7 @@ msgstr "%(name)s non può essere acquistato."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid ""
 "%(name)s confirmed -- set the lot/serial of %(products)s on the receipt."
 msgstr ""
@@ -33,13 +33,13 @@ msgstr ""
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "ADD PRODUCT"
 msgstr "AGGIUNGI PRODOTTO"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/product_selector_screen/product_selector_screen.xml:0
 msgid "Add Product"
 msgstr "Aggiungi prodotto"
 
@@ -51,49 +51,49 @@ msgstr "Aggiungere almeno un prodotto all'ordine."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "BUYER"
 msgstr "ACQUIRENTE"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "CONFIRM ORDER"
 msgstr "CONFERMA ORDINE"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/buyer_selector_screen/buyer_selector_screen.xml:0
 msgid "Confirm Buyer"
 msgstr "Conferma acquirente"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/location_selector_screen/location_selector_screen.xml:0
 msgid "Confirm Location"
 msgstr "Conferma ubicazione"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/supplier_selector_screen/supplier_selector_screen.xml:0
 msgid "Confirm Supplier"
 msgstr "Conferma fornitore"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "Create Purchase Order"
 msgstr "Crea ordine di acquisto"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "DESTINATION"
 msgstr "DESTINAZIONE"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Destination location selected: %(name)s"
 msgstr "Ubicazione di destinazione selezionata: %(name)s"
 
@@ -104,43 +104,43 @@ msgstr "Ubicazione finale"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/location_selector_screen/location_selector_screen.xml:0
 msgid "INCOMING LOCATIONS"
 msgstr "UBICAZIONI IN ENTRATA"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "ITEMS"
 msgstr "ARTICOLI"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "LOT"
 msgstr "LOTTO"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/location_selector_screen/location_selector_screen.xml:0
 msgid "Loading locations..."
 msgstr "Caricamento ubicazioni..."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/product_selector_screen/product_selector_screen.xml:0
 msgid "Loading products..."
 msgstr "Caricamento prodotti..."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/supplier_selector_screen/supplier_selector_screen.xml:0
 msgid "Loading suppliers..."
 msgstr "Caricamento fornitori..."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/buyer_selector_screen/buyer_selector_screen.xml:0
 msgid "Loading users..."
 msgstr "Caricamento utenti..."
 
@@ -151,37 +151,37 @@ msgstr "Lotto/Numero di serie letto"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/location_selector_screen/location_selector_screen.xml:0
 msgid "No locations found."
 msgstr "Nessuna ubicazione trovata."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/product_selector_screen/product_selector_screen.xml:0
 msgid "No products found."
 msgstr "Nessun prodotto trovato."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "No products yet. Scan or add one."
 msgstr "Nessun prodotto al momento. Scansionane o aggiungine uno."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/supplier_selector_screen/supplier_selector_screen.xml:0
 msgid "No suppliers found."
 msgstr "Nessun fornitore trovato."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/buyer_selector_screen/buyer_selector_screen.xml:0
 msgid "No users found."
 msgstr "Nessun utente trovato."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "ORDER LINES"
 msgstr "RIGHE ORDINE"
 
@@ -193,31 +193,31 @@ msgstr "Uno dei prodotti scansionati non esiste più."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "PRICE"
 msgstr "PREZZO"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/product_selector_screen/product_selector_screen.xml:0
 msgid "PRODUCTS"
 msgstr "PRODOTTI"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Please add at least one product."
 msgstr "Aggiungere almeno un prodotto."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Please select a supplier."
 msgstr "Selezionare un fornitore."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Product not found."
 msgstr "Prodotto non trovato."
 
@@ -233,121 +233,121 @@ msgstr "Riga ordine di acquisto"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/tiles/purchase_menu_tiles.esm.js:0
+#: code:addons/barcode_purchase/static/src/tiles/purchase_menu_tiles.esm.js:0
 msgid "Purchase Orders"
 msgstr "Ordini di acquisto"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Purchase order %(name)s confirmed."
 msgstr "Ordine di acquisto %(name)s confermato."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Purchase order %(name)s created -- it is waiting for approval."
 msgstr "Ordine di acquisto %(name)s creato -- in attesa di approvazione."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Purchase order %(name)s saved as a draft."
 msgstr "Ordine di acquisto %(name)s salvato in bozza."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Purchase order %(name)s was created but is still a draft."
 msgstr "L'ordine di acquisto %(name)s è stato creato ma è ancora in bozza."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "QTY"
 msgstr "Q.TÀ"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "SKU:"
 msgstr "SKU:"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "SUBTOTAL"
 msgstr "SUBTOTALE"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "Save Draft"
 msgstr "Salva bozza"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/supplier_selector_screen/supplier_selector_screen.xml:0
 msgid "Search by name or city..."
 msgstr "Cerca per nome o città..."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/buyer_selector_screen/buyer_selector_screen.xml:0
 msgid "Search by name or login..."
 msgstr "Cerca per nome o login..."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/product_selector_screen/product_selector_screen.xml:0
 msgid "Search by name or reference..."
 msgstr "Cerca per nome o riferimento..."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/location_selector_screen/location_selector_screen.xml:0
 msgid "Search locations..."
 msgstr "Cerca ubicazioni..."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/buyer_selector_screen/buyer_selector_screen.xml:0
 msgid "Select Buyer"
 msgstr "Seleziona acquirente"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/location_selector_screen/location_selector_screen.xml:0
 msgid "Select Destination"
 msgstr "Seleziona destinazione"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/supplier_selector_screen/supplier_selector_screen.xml:0
 msgid "Select Supplier"
 msgstr "Seleziona fornitore"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "Select buyer"
 msgstr "Seleziona acquirente"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "Select location"
 msgstr "Seleziona ubicazione"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "Select supplier"
 msgstr "Seleziona fornitore"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Serial number %(lot)s is already on the list."
 msgstr "Il numero di serie %(lot)s è già nell'elenco."
 
@@ -359,7 +359,7 @@ msgstr "Il numero di serie %(lot)s di %(name)s rappresenta una singola unità."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Set these lots on the receipt by hand: %(lots)s"
 msgstr "Impostare manualmente questi lotti sulla ricezione: %(lots)s"
 
@@ -393,42 +393,42 @@ msgstr "Il fornitore selezionato non esiste più."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/buyer_selector_screen/buyer_selector_screen.xml:0
 msgid "USERS"
 msgstr "UTENTI"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "VENDOR"
 msgstr "FORNITORE"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "VENDOR REFERENCE"
 msgstr "RIFERIMENTO FORNITORE"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/supplier_selector_screen/supplier_selector_screen.xml:0
 msgid "VENDORS"
 msgstr "FORNITORI"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "Validate automatically"
 msgstr "Convalida automaticamente"
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/js/screens/purchase_screen.esm.js:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.esm.js:0
 msgid "Wait until the order is saved to scan again."
 msgstr "Attendere che l'ordine sia salvato prima di scansionare di nuovo."
 
 #. module: barcode_purchase
 #. odoo-javascript
-#: code:addons/barcode_purchase/static/src/xml/purchase_templates.xml:0
+#: code:addons/barcode_purchase/static/src/components/purchase_screen/purchase_screen.xml:0
 msgid "e.g. PO-2023-001"
 msgstr "es. PO-2023-001"

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="barcode_scanner.PickingDoneList" owl="1">
+        <t t-if="doneLines.length">
+            <t t-foreach="doneLines" t-as="line" t-key="line.id">
+                <PickingDoneCard
+                    line="line"
+                    highlighted="props.highlightedMoveId === line.move_id[0]"
+                    onDelete="props.onDeleteLine"
+                />
+            </t>
+        </t>
+        <t t-else="">
+            <div
+                class="barcode-scanner-call-to-action-banner"
+                style="background: var(--barcode-scanner-surface-container-low);"
+            >
+                <i
+                    class="fa fa-inbox barcode-scanner-call-to-action-icon"
+                    style="color: var(--barcode-scanner-on-surface-variant);"
+                />
+                <div class="barcode-scanner-call-to-action-text">
+                    <strong
+                        style="color: var(--barcode-scanner-on-surface);"
+                    >No confirmed scans yet</strong>
+                    <span
+                        style="color: var(--barcode-scanner-on-surface-variant);"
+                    >Process products from the To Do tab to build the done log here.</span>
+                </div>
+            </div>
+        </t>
+    </t>
+</templates>

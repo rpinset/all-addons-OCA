@@ -18,13 +18,13 @@ msgstr ""
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "Attach photo evidence"
 msgstr "Allega evidenza fotografica"
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "Back to draft"
 msgstr "Reimposta a bozza"
 
@@ -36,7 +36,7 @@ msgstr "Scegli una delle risposte proposte per %(question)s."
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "Confirm inspection"
 msgstr "Conferma ispezione"
 
@@ -63,43 +63,43 @@ msgstr "Inserire il valore misurato per %(question)s."
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "Failed"
 msgstr "Non superato"
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/js/components/quality_tab.esm.js:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.esm.js:0
 msgid "Inspection %(name)s failed."
 msgstr "L'ispezione %(name)s è fallita."
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/js/components/quality_tab.esm.js:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.esm.js:0
 msgid "Inspection %(name)s is back to draft."
 msgstr "L'ispezione %(name)s è reimpostata a bozza."
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/js/components/quality_tab.esm.js:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.esm.js:0
 msgid "Inspection %(name)s passed."
 msgstr "L'ispezione %(name)s è superata."
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "Loading inspections…"
 msgstr "Caricamento ispezioni…"
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "No quality inspection for this reception."
 msgstr "Nessun controllo di qualità per questa ricezione."
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "Only Quality Control users can run the inspections."
 msgstr "Solo gli utenti del controllo qualità possono eseguire le ispezioni."
 
@@ -122,25 +122,25 @@ msgstr ""
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "Passed"
 msgstr "Superata"
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "Pending"
 msgstr "In attesa"
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/js/components/quality_tab.esm.js:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.esm.js:0
 msgid "Photo attached."
 msgstr "Foto allegata."
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/picking_screen/picking_screen.xml:0
 msgid "Quality"
 msgstr "Qualità"
 
@@ -165,7 +165,7 @@ msgstr "L'ispezione non esiste."
 #. odoo-javascript
 #. odoo-python
 #: code:addons/barcode_stock_quality/models/qc_inspection.py:0
-#: code:addons/barcode_stock_quality/static/src/js/components/quality_tab.esm.js:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.esm.js:0
 msgid "The photo could not be read."
 msgstr "La foto non può essere letta."
 
@@ -189,7 +189,7 @@ msgstr "Questa ispezione non può essere modificata in questo stato."
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "To review"
 msgstr "Da revisionare"
 
@@ -200,13 +200,13 @@ msgstr "Trasferimento"
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid "photo(s)"
 msgstr "Foto"
 
 #. module: barcode_stock_quality
 #. odoo-javascript
-#: code:addons/barcode_stock_quality/static/src/xml/quality_templates.xml:0
+#: code:addons/barcode_stock_quality/static/src/components/quality_tab/quality_tab.xml:0
 msgid ""
 "·\n"
 "                    Lot/Serial:"

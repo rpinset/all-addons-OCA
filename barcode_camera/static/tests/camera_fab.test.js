@@ -1,17 +1,17 @@
+import {Component, useState, xml} from "@odoo/owl";
+import {animationFrame, click, waitFor, waitForNone} from "@odoo/hoot-dom";
+import {describe, expect, test} from "@odoo/hoot";
 import {
     getService,
     mockService,
     mountWithCleanup,
     patchWithCleanup,
 } from "@web/../tests/web_test_helpers";
-import {Component, useState, xml} from "@odoo/owl";
-import {animationFrame, click, waitFor, waitForNone} from "@odoo/hoot-dom";
-import {describe, expect, test} from "@odoo/hoot";
 import {BarcodeDialog} from "@web/core/barcode/barcode_dialog";
-import {CameraFab} from "@barcode_camera/js/camera_fab.esm";
-import {barcodeAppWidgets} from "@barcode_scanner/js/registries.esm";
+import {CameraWidget} from "@barcode_camera/components/camera_widget/camera_widget.esm";
+import {barcodeAppWidgets} from "@barcode_scanner/registries.esm";
 import {browser} from "@web/core/browser/browser";
-import {useBarcodeHandler} from "@barcode_scanner/js/hooks/use_barcode_handler.esm";
+import {useBarcodeHandler} from "@barcode_scanner/hooks/use_barcode_handler.esm";
 
 // A browser that can open the camera.
 function withCamera() {
@@ -28,7 +28,7 @@ function withCamera() {
  */
 function cameraFab({reading = 1, dialog = () => undefined} = {}) {
     withCamera();
-    const fab = Object.create(CameraFab.prototype);
+    const fab = Object.create(CameraWidget.prototype);
     const scans = [];
     const dialogs = [];
     fab.env = {
@@ -70,8 +70,8 @@ class Reader extends Component {
 }
 
 class AppScreen extends Component {
-    static template = xml`<Reader t-if="state.reading" onScan="props.onScan"/><CameraFab/>`;
-    static components = {Reader, CameraFab};
+    static template = xml`<Reader t-if="state.reading" onScan="props.onScan"/><CameraWidget/>`;
+    static components = {Reader, CameraWidget};
     static props = {onScan: Function};
     setup() {
         this.state = useState({reading: false});
@@ -80,7 +80,7 @@ class AppScreen extends Component {
 
 describe("BarcodeCamera", () => {
     test("the button joins the app through the widgets registry", () => {
-        expect(barcodeAppWidgets.get("camera_fab").component).toBe(CameraFab);
+        expect(barcodeAppWidgets.get("camera_widget").component).toBe(CameraWidget);
     });
 
     test("the button follows the screens reading scans, and feeds them", async () => {
@@ -98,23 +98,23 @@ describe("BarcodeCamera", () => {
             props: {onScan: (barcode) => scanned.push(barcode)},
         });
         // The warehouse picker, say, reads no scan.
-        expect(".barcode-camera-fab").toHaveCount(0);
+        expect(".barcode-camera-widget").toHaveCount(0);
 
         // The screen counts once mounted; the button follows on the next render.
         screen.state.reading = true;
-        await waitFor(".barcode-camera-fab");
+        await waitFor(".barcode-camera-widget");
         expect(getService("barcodeScannerBarcode").readers.count).toBe(1);
-        expect(".barcode-camera-fab").toHaveAttribute("aria-label", "Camera scan");
-        expect(".barcode-camera-fab").toHaveAttribute("title", "Camera scan");
+        expect(".barcode-camera-widget").toHaveAttribute("aria-label", "Camera scan");
+        expect(".barcode-camera-widget").toHaveAttribute("title", "Camera scan");
 
-        await click(".barcode-camera-fab");
+        await click(".barcode-camera-widget");
         await animationFrame();
         expect(opened).toEqual([BarcodeDialog]);
         expect(scanned).toEqual(["9501101020917"]);
-        expect(".barcode-camera-fab").toHaveCount(1);
+        expect(".barcode-camera-widget").toHaveCount(1);
 
         screen.state.reading = false;
-        await waitForNone(".barcode-camera-fab");
+        await waitForNone(".barcode-camera-widget");
         expect(getService("barcodeScannerBarcode").readers.count).toBe(0);
     });
 

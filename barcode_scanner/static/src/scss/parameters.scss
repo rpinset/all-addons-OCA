@@ -1,0 +1,34 @@
+:root {
+    --barcode-scanner-surface: #{$barcode-scanner-surface};
+    --barcode-scanner-surface-container-low: #{$barcode-scanner-surface-container-low};
+    --barcode-scanner-surface-container-high: #{$barcode-scanner-surface-container-high};
+    --barcode-scanner-on-surface: #{$barcode-scanner-on-surface};
+    --barcode-scanner-on-surface-variant: #{$barcode-scanner-on-surface-variant};
+    --barcode-scanner-primary: #{$barcode-scanner-primary};
+    --barcode-scanner-primary-container: #{$barcode-scanner-primary-container};
+    --barcode-scanner-on-primary: #{$barcode-scanner-on-primary};
+    --barcode-scanner-secondary: #{$barcode-scanner-secondary};
+    --barcode-scanner-tertiary: #{$barcode-scanner-tertiary};
+    --barcode-scanner-tertiary-container: #{$barcode-scanner-tertiary-container};
+    --barcode-scanner-error: #{$barcode-scanner-error};
+    --barcode-scanner-outline: #{$barcode-scanner-outline};
+    --barcode-scanner-outline-variant: #{$barcode-scanner-outline-variant};
+    --barcode-scanner-background: #{$barcode-scanner-background};
+    --barcode-scanner-surface-container-lowest: #{$barcode-scanner-surface-container-lowest};
+    --barcode-scanner-radius-default: #{$barcode-scanner-radius-default};
+    --barcode-scanner-radius-sm: #{$barcode-scanner-radius-sm};
+    --barcode-scanner-radius-md: #{$barcode-scanner-radius-md};
+    --barcode-scanner-radius-lg: #{$barcode-scanner-radius-lg};
+    --barcode-scanner-radius-xl: #{$barcode-scanner-radius-xl};
+    --barcode-scanner-primary-dark: #{$barcode-scanner-primary-dark};
+    --barcode-scanner-shadow: #{$barcode-scanner-shadow};
+    --barcode-scanner-error-container: #{$barcode-scanner-error-container};
+    --barcode-scanner-on-error-container: #{$barcode-scanner-on-error-container};
+    --barcode-scanner-success: #{$barcode-scanner-success};
+    --barcode-scanner-success-bg: #{$barcode-scanner-success-bg};
+    --barcode-scanner-warning: #{$barcode-scanner-warning};
+    --barcode-scanner-warning-bg: #{$barcode-scanner-warning-bg};
+    --barcode-scanner-info: #{$barcode-scanner-info};
+    --barcode-scanner-info-bg: #{$barcode-scanner-info-bg};
+    --barcode-scanner-danger-bg: #{$barcode-scanner-error-bg};
+}

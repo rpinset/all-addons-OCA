@@ -1,0 +1,294 @@
+.barcode-scanner-purchase-order-screen {
+    position: absolute;
+    inset: 0;
+    background-color: var(--barcode-scanner-surface);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    .barcode-scanner-purchase-order-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1.2rem 1.5rem;
+        background: var(--barcode-scanner-surface-container-lowest);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+        margin-bottom: 1.5rem;
+    }
+    .barcode-scanner-purchase-order-back-button {
+        background: none;
+        border: none;
+        color: var(--barcode-scanner-primary);
+        font-size: 1.25rem;
+        min-height: 48px;
+        min-width: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .barcode-scanner-purchase-order-header-title {
+        margin: 0;
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--barcode-scanner-primary);
+        flex: 1;
+        text-align: center;
+    }
+
+    .barcode-scanner-purchase-order-main {
+        flex: 1;
+        padding: 0 1.5rem;
+        max-width: 600px;
+        margin: 0 auto;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        overflow-y: auto;
+    }
+
+    .barcode-scanner-purchase-order-card {
+        background: var(--barcode-scanner-surface-container-lowest);
+        border-radius: 12px;
+        padding: 1.25rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .barcode-scanner-purchase-order-field-group {
+        margin-bottom: 1.25rem;
+    }
+    .barcode-scanner-purchase-order-label {
+        display: block;
+        font-size: 0.7rem;
+        font-weight: 600;
+        color: var(--barcode-scanner-on-surface-variant);
+        letter-spacing: 0.05em;
+        margin-bottom: 0.5rem;
+    }
+    .barcode-scanner-purchase-order-input-box {
+        display: flex;
+        align-items: center;
+        background: var(--barcode-scanner-surface-container-low);
+        border-radius: 8px;
+        padding: 0.85rem 1rem;
+        border: 1px solid var(--barcode-scanner-surface-container-high);
+    }
+    .barcode-scanner-purchase-order-input-icon {
+        font-size: 1.1rem;
+        color: var(--barcode-scanner-primary);
+        margin-right: 12px;
+    }
+    .barcode-scanner-purchase-order-input-text {
+        flex: 1;
+        font-size: 0.95rem;
+        color: var(--barcode-scanner-on-surface);
+    }
+    .barcode-scanner-purchase-order-input-chevron {
+        color: var(--barcode-scanner-on-surface-variant);
+    }
+    .barcode-scanner-purchase-order-raw-input {
+        background: transparent;
+        border: none;
+        flex: 1;
+        font-size: 0.95rem;
+        color: var(--barcode-scanner-on-surface);
+        outline: none;
+    }
+    .barcode-scanner-purchase-order-raw-input::placeholder {
+        color: var(--barcode-scanner-on-surface-variant);
+    }
+
+    .barcode-scanner-purchase-order-grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .barcode-scanner-purchase-order-lines-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .barcode-scanner-purchase-order-badge {
+        background: var(--barcode-scanner-primary-container);
+        color: var(--barcode-scanner-on-primary-container);
+        font-size: 0.7rem;
+        font-weight: 700;
+        padding: 4px 8px;
+        border-radius: 4px;
+    }
+
+    .barcode-scanner-purchase-order-lines-container {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .barcode-scanner-purchase-order-line-card {
+        background: var(--barcode-scanner-surface-container-lowest);
+        border-radius: 12px;
+        padding: 1.25rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+    .barcode-scanner-purchase-order-line-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 1rem;
+    }
+    .barcode-scanner-purchase-order-line-title h4 {
+        margin: 0 0 4px 0;
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--barcode-scanner-on-surface);
+    }
+    .barcode-scanner-purchase-order-sku {
+        font-family: monospace;
+        font-size: 0.75rem;
+        color: var(--barcode-scanner-on-surface-variant);
+    }
+    .barcode-scanner-purchase-order-delete {
+        background: none;
+        border: none;
+        color: var(--barcode-scanner-error);
+        font-size: 1.2rem;
+        padding: 0;
+    }
+
+    .barcode-scanner-purchase-order-line-table {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+    }
+    .barcode-scanner-purchase-order-col {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+    .barcode-scanner-purchase-order-col-header {
+        font-size: 0.65rem;
+        font-weight: 700;
+        color: var(--barcode-scanner-on-surface-variant);
+    }
+    .barcode-scanner-purchase-order-col-val {
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: var(--barcode-scanner-on-surface);
+    }
+    .barcode-scanner-purchase-order-subtotal {
+        color: var(--barcode-scanner-primary);
+        font-weight: 800;
+        font-size: 1.05rem;
+    }
+    .barcode-scanner-purchase-order-input-inline {
+        background: transparent;
+        border: none;
+        outline: none;
+        width: 50px;
+        padding: 0;
+        border-bottom: 1px dashed var(--barcode-scanner-outline-variant);
+        color: var(--barcode-scanner-on-surface);
+    }
+    .barcode-scanner-purchase-order-input-inline:focus {
+        border-bottom: 1px solid var(--barcode-scanner-primary);
+    }
+
+    .barcode-scanner-purchase-order-add-button {
+        width: 100%;
+        background: transparent;
+        border: 2px dashed var(--barcode-scanner-outline-variant);
+        color: var(--barcode-scanner-primary);
+        border-radius: var(--barcode-scanner-radius-xl, 0.75rem);
+        padding: 1rem;
+        font-weight: 600;
+        font-size: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+    }
+
+    .barcode-scanner-purchase-order-checkbox-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 1rem;
+        padding: 0.5rem 0;
+    }
+    .barcode-scanner-purchase-order-checkbox {
+        appearance: none;
+        -webkit-appearance: none;
+        width: 22px;
+        height: 22px;
+        border: 2px solid var(--barcode-scanner-outline-variant);
+        border-radius: 4px;
+        background-color: var(--barcode-scanner-surface-container-lowest);
+        margin: 0;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s;
+    }
+    .barcode-scanner-purchase-order-checkbox:checked {
+        background-color: var(--barcode-scanner-primary);
+        border-color: var(--barcode-scanner-primary);
+    }
+    .barcode-scanner-purchase-order-checkbox:checked::after {
+        content: "\f00c"; // FontAwesome check
+        font-family: "FontAwesome";
+        color: var(--barcode-scanner-on-primary);
+        font-size: 13px;
+    }
+    .barcode-scanner-purchase-order-checkbox-label {
+        font-size: 0.95rem;
+        color: var(--barcode-scanner-on-surface-variant);
+        cursor: pointer;
+        user-select: none;
+    }
+
+    .barcode-scanner-purchase-order-footer {
+        flex-shrink: 0;
+        background: var(--barcode-scanner-surface-container-lowest);
+        padding: 1rem 1.5rem calc(env(safe-area-inset-bottom) + 1rem);
+        max-width: 600px;
+        margin: 0 auto;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.03);
+    }
+    .barcode-scanner-purchase-order-draft-button {
+        background: transparent;
+        border: none;
+        font-weight: 600;
+        color: var(--barcode-scanner-on-surface);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.95rem;
+    }
+    .barcode-scanner-purchase-order-confirm-button {
+        background: var(--barcode-scanner-primary);
+        color: var(--barcode-scanner-on-primary);
+        border: none;
+        border-radius: 8px;
+        padding: 0.8rem 1.5rem;
+        font-weight: 700;
+        font-size: 0.9rem;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .barcode-scanner-purchase-order-confirm-button:disabled {
+        opacity: 0.6;
+    }
+
+    // The purchase unit a line is ordered in, under its quantity.
+    .barcode-scanner-purchase-order-uom {
+        font-size: 0.75rem;
+        color: var(--barcode-scanner-on-surface-variant);
+    }
+}

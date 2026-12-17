@@ -1,0 +1,82 @@
+// Scrap reason chips. Reuses the shared design tokens (--barcode-scanner-*) defined by
+// barcode_scanner so the look matches the rest of the suite.
+
+.barcode-scanner-scrap-reasons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.barcode-scanner-scrap-reason {
+    padding: 10px 16px;
+    border-radius: 20px;
+    border: 1px solid var(--barcode-scanner-outline-variant);
+    background: var(--barcode-scanner-surface-container-low);
+    color: var(--barcode-scanner-on-surface);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    &.barcode-scanner-scrap-reason-active {
+        background: var(--barcode-scanner-primary);
+        color: var(--barcode-scanner-on-primary);
+        border-color: var(--barcode-scanner-primary);
+    }
+}
+
+// Destination row: where the scrapped goods go.
+.barcode-scanner-scrap-destination {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: var(--barcode-scanner-surface-container-low);
+    color: var(--barcode-scanner-on-surface);
+    font-size: 0.9rem;
+
+    .barcode-scanner-scrap-destination-label {
+        color: var(--barcode-scanner-on-surface-variant);
+    }
+
+    .barcode-scanner-scrap-destination-name {
+        font-weight: 600;
+    }
+
+    .barcode-scanner-scrap-destination-select {
+        flex: 1;
+        min-width: 0;
+        padding: 6px 8px;
+        border-radius: 8px;
+        border: 1px solid var(--barcode-scanner-outline-variant);
+        background: var(--barcode-scanner-surface-container-lowest);
+        color: var(--barcode-scanner-on-surface);
+        font-weight: 600;
+    }
+
+    &.barcode-scanner-scrap-destination-missing {
+        background: var(--barcode-scanner-danger-bg);
+        color: var(--barcode-scanner-error);
+    }
+}
+
+// Quick creation of a scrap reason.
+.barcode-scanner-scrap-reason-new {
+    border-style: dashed;
+    color: var(--barcode-scanner-on-surface-variant);
+}
+
+.barcode-scanner-scrap-reason-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+
+    .barcode-scanner-employee-search-input {
+        flex: 1;
+        min-width: 0;
+        padding: 8px 12px;
+    }
+}

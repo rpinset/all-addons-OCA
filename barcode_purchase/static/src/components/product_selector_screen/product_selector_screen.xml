@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="barcode_purchase.PurchaseProductSelectorScreen">
+        <div class="barcode-scanner-employee-screen">
+            <header class="barcode-scanner-employee-header">
+                <button
+                    class="barcode-scanner-employee-back-button"
+                    t-on-click="goBack"
+                >
+                    <i class="fa fa-arrow-left" />
+                </button>
+                <h1 class="barcode-scanner-employee-header-title">Add Product</h1>
+                <div style="width: 48px;" />
+            </header>
+
+            <main class="barcode-scanner-employee-main">
+                <div class="barcode-scanner-employee-search-box">
+                    <i class="fa fa-search barcode-scanner-employee-search-icon" />
+                    <input
+                        type="text"
+                        class="barcode-scanner-employee-search-input"
+                        placeholder="Search by name or reference..."
+                        t-model="state.search"
+                    />
+                </div>
+
+                <h2 class="barcode-scanner-employee-section-title">PRODUCTS</h2>
+
+                <div class="barcode-scanner-employee-list">
+                    <t t-if="state.loading">
+                        <div class="text-center p-4">Loading products...</div>
+                    </t>
+                    <t t-else="">
+                        <t
+                            t-foreach="filteredProducts"
+                            t-as="product"
+                            t-key="product.id"
+                        >
+                            <div
+                                class="barcode-scanner-employee-card"
+                                t-on-click="() => this.confirmSelection(product)"
+                            >
+                                <div class="barcode-scanner-employee-avatar-wrapper">
+                                    <div class="barcode-scanner-employee-avatar">
+                                        <t t-if="product.image_url">
+                                            <img
+                                                t-att-src="product.image_url"
+                                                t-on-error="() => this.onImageError(product)"
+                                            />
+                                        </t>
+                                        <t t-else="">
+                                            <div
+                                                class="barcode-scanner-employee-avatar-placeholder"
+                                            >
+                                                <i class="fa fa-cube" />
+                                            </div>
+                                        </t>
+                                    </div>
+                                </div>
+                                <div class="barcode-scanner-employee-info">
+                                    <span class="barcode-scanner-employee-name">
+                                        <t t-esc="product.display_name" />
+                                    </span>
+                                    <span class="barcode-scanner-employee-role">
+                                        <t t-esc="product.default_code || ''" />
+                                    </span>
+                                </div>
+                                <div class="barcode-scanner-employee-status">
+                                    <i
+                                        class="fa fa-plus-circle barcode-scanner-employee-icon-chevron"
+                                    />
+                                </div>
+                            </div>
+                        </t>
+                        <div
+                            t-if="filteredProducts.length === 0"
+                            class="text-center p-4 barcode-scanner-empty-text"
+                        >
+                            No products found.
+                        </div>
+                    </t>
+                </div>
+            </main>
+        </div>
+    </t>
+</templates>

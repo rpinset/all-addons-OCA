@@ -1,6 +1,6 @@
 {
     "name": "Barcode Stock Quality",
-    "version": "18.0.1.0.0",
+    "version": "18.0.2.0.0",
     "category": "Inventory/Inventory",
     "summary": "Run a reception's quality control inspections from the Barcode "
     "app, with photo evidence",
@@ -13,11 +13,10 @@
         "quality_control_stock_oca",
     ],
     "assets": {
-        "web.assets_backend": [
-            "barcode_stock_quality/static/src/scss/quality.scss",
-            "barcode_stock_quality/static/src/xml/quality_templates.xml",
-            "barcode_stock_quality/static/src/js/components/quality_tab.esm.js",
-            "barcode_stock_quality/static/src/js/patches/picking_screen_patch.esm.js",
+        "barcode_scanner.assets": [
+            "barcode_stock_quality/static/src/**/*.esm.js",
+            "barcode_stock_quality/static/src/**/*.xml",
+            "barcode_stock_quality/static/src/**/*.scss",
         ],
         "web.assets_unit_tests": [
             "barcode_stock_quality/static/tests/**/*",

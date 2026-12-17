@@ -30,3 +30,8 @@ msgstr "Riga ordine di vendita"
 #: model:ir.model,name:sale_stock_prebook_stock_available_to_promise_release.model_stock_move
 msgid "Stock Move"
 msgstr "Movimento di magazzino"
+
+#. module: sale_stock_prebook_stock_available_to_promise_release
+#: model:ir.model.fields,field_description:sale_stock_prebook_stock_available_to_promise_release.field_stock_move__used_for_sale_reservation
+msgid "Used For Sale Reservation"
+msgstr ""

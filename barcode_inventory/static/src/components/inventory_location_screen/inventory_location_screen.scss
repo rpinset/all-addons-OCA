@@ -1,0 +1,11 @@
+// Shown instead of the locations to an operator who cannot apply a count.
+.barcode-scanner-inventory-no-access {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--barcode-scanner-warning-bg);
+    color: var(--barcode-scanner-on-surface);
+    font-size: 0.9rem;
+}

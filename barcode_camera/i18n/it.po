@@ -18,6 +18,6 @@ msgstr ""
 
 #. module: barcode_camera
 #. odoo-javascript
-#: code:addons/barcode_camera/static/src/xml/camera_fab.xml:0
+#: code:addons/barcode_camera/static/src/components/camera_widget/camera_widget.xml:0
 msgid "Camera scan"
 msgstr "Scansione camera"
