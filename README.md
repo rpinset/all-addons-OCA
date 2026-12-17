@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `15.0`
 
-Last build: **2026-12-16 09:34 UTC** (elapsed 62s)
+Last build: **2026-12-17 10:03 UTC** (elapsed 72s)
 
 - Repos integrated: **117**
 - Canonical modules: **2101**
@@ -83,7 +83,7 @@ Last build: **2026-12-16 09:34 UTC** (elapsed 62s)
 | [multi-company](https://github.com/OCA/multi-company) | 19 | 3fb6716 2026-11-25 mymage Translated using Weblate (Italian) |
 | [odoo-pim](https://github.com/OCA/odoo-pim) | 1 | f40efd6 2025-02-02 oca-git-bot [IMP] update dotfiles |
 | [operating-unit](https://github.com/OCA/operating-unit) | 36 | 0e22e8c 2025-10-14 OCA-git-bot [BOT] post-merge updates |
-| [partner-contact](https://github.com/OCA/partner-contact) | 65 | 28a96a6 2026-11-25 mymage Translated using Weblate (Italian) |
+| [partner-contact](https://github.com/OCA/partner-contact) | 65 | c776d20 2026-12-17 OCA-git-bot [BOT] post-merge updates |
 | [payroll](https://github.com/OCA/payroll) | 3 | 28a1378 2026-11-25 mymage Translated using Weblate (Italian) |
 | [pos](https://github.com/OCA/pos) | 19 | 7c7068d 2026-11-09 mymage Translated using Weblate (Italian) |
 | [product-attribute](https://github.com/OCA/product-attribute) | 55 | 90c92b7 2026-09-11 Weblate Update translation files |
