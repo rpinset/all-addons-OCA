@@ -1,9 +1,9 @@
 # all-addons-OCA — branch `16.0`
 
-Last build: **2026-12-16 09:37 UTC** (elapsed 131s)
+Last build: **2026-12-17 10:04 UTC** (elapsed 84s)
 
 - Repos integrated: **144**
-- Canonical modules: **3193**
+- Canonical modules: **3194**
 - Duplicate module names: **0**
 - Skipped repos (no branch / no module): **126**
 
@@ -30,7 +30,7 @@ Last build: **2026-12-16 09:37 UTC** (elapsed 131s)
 | [brand](https://github.com/OCA/brand) | 15 | 17c3098 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
 | [business-requirement](https://github.com/OCA/business-requirement) | 2 | 42fa7fd 2026-02-11 mymage Translated using Weblate (Italian) |
 | [calendar](https://github.com/OCA/calendar) | 5 | cbb3540 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
-| [commission](https://github.com/OCA/commission) | 14 | 701fc06 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
+| [commission](https://github.com/OCA/commission) | 14 | c632dae 2026-12-16 OCA-git-bot [BOT] post-merge updates |
 | [community-data-files](https://github.com/OCA/community-data-files) | 11 | fa51adf 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
 | [connector](https://github.com/OCA/connector) | 6 | aa7837e 2026-05-23 Pablo Castelo Translated using Weblate (Galician) |
 | [connector-cmis](https://github.com/OCA/connector-cmis) | 1 | 339b1e2 2026-11-03 OCA-git-bot [BOT] post-merge updates |
@@ -67,7 +67,7 @@ Last build: **2026-12-16 09:37 UTC** (elapsed 131s)
 | [knowledge](https://github.com/OCA/knowledge) | 14 | 16350dc 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
 | [l10n-argentina](https://github.com/OCA/l10n-argentina) | 3 | f84edfa 2026-10-03 OCA-git-bot Merge PR #104 into 16.0 |
 | [l10n-belgium](https://github.com/OCA/l10n-belgium) | 13 | 7d743d8 2026-04-09 Weblate Update translation files |
-| [l10n-brazil](https://github.com/OCA/l10n-brazil) | 77 | 6b03249 2026-12-16 Weblate Update translation files |
+| [l10n-brazil](https://github.com/OCA/l10n-brazil) | 78 | 0bf03f2 2026-12-16 Weblate Update translation files |
 | [l10n-croatia](https://github.com/OCA/l10n-croatia) | 5 | a3e16a7 2025-02-02 oca-git-bot [IMP] update dotfiles |
 | [l10n-france](https://github.com/OCA/l10n-france) | 31 | b861aac 2026-12-14 OCA-git-bot [BOT] post-merge updates |
 | [l10n-germany](https://github.com/OCA/l10n-germany) | 4 | eb4bfc9 2026-12-01 OCA-git-bot Merge PR #282 into 16.0 |
@@ -77,7 +77,7 @@ Last build: **2026-12-16 09:37 UTC** (elapsed 131s)
 | [l10n-japan](https://github.com/OCA/l10n-japan) | 9 | 971c04c 2026-10-27 Yurika Mori Translated using Weblate (Japanese) |
 | [l10n-mexico](https://github.com/OCA/l10n-mexico) | 1 | 7d7a082 2025-02-02 oca-git-bot [IMP] update dotfiles |
 | [l10n-netherlands](https://github.com/OCA/l10n-netherlands) | 11 | 4322ad4 2026-10-02 Weblate Update translation files |
-| [l10n-paraguay](https://github.com/OCA/l10n-paraguay) | 5 | e82994f 2026-07-12 oca-ci [UPD] Update l10n_py_edi_sifen.pot |
+| [l10n-paraguay](https://github.com/OCA/l10n-paraguay) | 5 | 1d8eb37 2026-12-16 Luis Felipe Miléo [DOC] README: link to the community WhatsApp group (#182) |
 | [l10n-poland](https://github.com/OCA/l10n-poland) | 1 | f30f132 2025-02-02 oca-git-bot [IMP] update dotfiles |
 | [l10n-portugal](https://github.com/OCA/l10n-portugal) | 4 | 2bc0e57 2026-04-28 Daniel Duque Translated using Weblate (Spanish) |
 | [l10n-romania](https://github.com/OCA/l10n-romania) | 40 | 4ce2996 2026-03-15 OCA-git-bot [UPD] README.rst |
@@ -139,7 +139,7 @@ Last build: **2026-12-16 09:37 UTC** (elapsed 131s)
 | [stock-logistics-tracking](https://github.com/OCA/stock-logistics-tracking) | 2 | 0a461ee 2026-06-12 Denis Roussel (ACSONE) Merge pull request #61 from acsone/16.0-imp-copier |
 | [stock-logistics-transport](https://github.com/OCA/stock-logistics-transport) | 8 | 6663b91 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
 | [stock-logistics-warehouse](https://github.com/OCA/stock-logistics-warehouse) | 84 | 47b0d49 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
-| [stock-logistics-workflow](https://github.com/OCA/stock-logistics-workflow) | 119 | 7d88e3b 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
+| [stock-logistics-workflow](https://github.com/OCA/stock-logistics-workflow) | 119 | 828376c 2026-12-16 OCA-git-bot [BOT] post-merge updates |
 | [storage](https://github.com/OCA/storage) | 24 | 0983f58 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
 | [survey](https://github.com/OCA/survey) | 10 | 7e5de36 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
 | [sustainability](https://github.com/OCA/sustainability) | 8 | 1ad2ca4 2026-12-02 mymage Translated using Weblate (Italian) |
