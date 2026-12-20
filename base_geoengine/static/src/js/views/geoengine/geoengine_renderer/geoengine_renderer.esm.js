@@ -5,7 +5,6 @@
 /* global localStorage */
 /* global chroma */
 /* global geostats */
-/* global console */
 
 /**
  * Copyright 2023 ACSONE SA/NV
@@ -132,12 +131,6 @@ export class GeoengineRenderer extends Component {
                 ],
                 overlays: [this.overlay],
             });
-            this.map.on("moveend", () => {
-                const newZoom = this.map.getView().getZoom();
-                if (newZoom !== localStorage.getItem("ol-zoom")) {
-                    localStorage.setItem("ol-zoom", newZoom);
-                }
-            });
             this.addMoveEndListenerToMap();
             this.format = new ol.format.GeoJSON({
                 dataProjection: this.map.getView().getProjection(),
@@ -177,12 +170,19 @@ export class GeoengineRenderer extends Component {
         const backgroundLayers = backgrounds.map((background) => {
             switch (background.raster_type) {
                 case "osm": {
+                    const osmOptions = {};
+                    if (background.url) {
+                        const urls = background.url.split(",");
+                        if (urls.length > 0) {
+                            osmOptions.url = urls[0];
+                        }
+                    }
                     return new ol.layer.Tile({
                         title: background.name,
                         visible: !background.overlay,
                         type: "base",
                         opacity: background.opacity,
-                        source: new ol.source.OSM(),
+                        source: new ol.source.OSM(osmOptions),
                     });
                 }
                 case "wmts": {
@@ -1172,7 +1172,6 @@ export class GeoengineRenderer extends Component {
                 if (label_text === false) {
                     label_text = "";
                 }
-                console.log(feature.get("attributes").id);
                 styles_map[colors[color_idx]][0].text_.text_ = label_text.toString();
                 return styles_map[colors[color_idx]];
             },
