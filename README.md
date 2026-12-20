@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `12.0`
 
-Last build: **2026-12-17 10:01 UTC** (elapsed 164s)
+Last build: **2026-12-20 18:52 UTC** (elapsed 78s)
 
 - Repos integrated: **116**
 - Canonical modules: **2222**
