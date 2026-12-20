@@ -1,8 +1,8 @@
 # Skipped repos — branch `20.0`
 
-Generated 2026-12-17 10:09 UTC
+Generated 2026-12-20 18:59 UTC
 
-Total skipped: **195**
+Total skipped: **193**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
@@ -41,7 +41,7 @@ Count: **28**
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
-Count: **167**
+Count: **165**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -58,7 +58,6 @@ Count: **167**
 | [calendar](https://github.com/OCA/calendar) | [20.0](https://github.com/OCA/calendar/tree/20.0) | No directory with __manifest__.py at repo root |
 | [cim](https://github.com/OCA/cim) | [20.0](https://github.com/OCA/cim/tree/20.0) | No directory with __manifest__.py at repo root |
 | [commission](https://github.com/OCA/commission) | [20.0](https://github.com/OCA/commission/tree/20.0) | No directory with __manifest__.py at repo root |
-| [connector](https://github.com/OCA/connector) | [20.0](https://github.com/OCA/connector/tree/20.0) | No directory with __manifest__.py at repo root |
 | [connector-accountedge](https://github.com/OCA/connector-accountedge) | [20.0](https://github.com/OCA/connector-accountedge/tree/20.0) | No directory with __manifest__.py at repo root |
 | [connector-cmis](https://github.com/OCA/connector-cmis) | [20.0](https://github.com/OCA/connector-cmis/tree/20.0) | No directory with __manifest__.py at repo root |
 | [connector-ecommerce](https://github.com/OCA/connector-ecommerce) | [20.0](https://github.com/OCA/connector-ecommerce/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -108,7 +107,6 @@ Count: **167**
 | [l10n-canada](https://github.com/OCA/l10n-canada) | [20.0](https://github.com/OCA/l10n-canada/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-chile](https://github.com/OCA/l10n-chile) | [20.0](https://github.com/OCA/l10n-chile/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-china](https://github.com/OCA/l10n-china) | [20.0](https://github.com/OCA/l10n-china/tree/20.0) | No directory with __manifest__.py at repo root |
-| [l10n-colombia](https://github.com/OCA/l10n-colombia) | [20.0](https://github.com/OCA/l10n-colombia/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-costa-rica](https://github.com/OCA/l10n-costa-rica) | [20.0](https://github.com/OCA/l10n-costa-rica/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-croatia](https://github.com/OCA/l10n-croatia) | [20.0](https://github.com/OCA/l10n-croatia/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-ecuador](https://github.com/OCA/l10n-ecuador) | [20.0](https://github.com/OCA/l10n-ecuador/tree/20.0) | No directory with __manifest__.py at repo root |

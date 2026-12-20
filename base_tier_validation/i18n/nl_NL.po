@@ -1017,7 +1017,9 @@ msgstr "Operation has been <b>Goedgekeurd</b>!"
 #. module: base_tier_validation
 #. odoo-javascript
 #: code:addons/base_tier_validation/static/src/components/tier_review_menu/tier_review_menu.xml:0
+#: model:ir.model.fields.selection,name:base_tier_validation.selection__account_move__validation_status__pending
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__purchase_order__validation_status__pending
+#: model:ir.model.fields.selection,name:base_tier_validation.selection__sale_order__validation_status__pending
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__tier_review__status__pending
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__tier_validation__validation_status__pending
 msgid "Pending"
@@ -1039,7 +1041,9 @@ msgid "Reject"
 msgstr "Weiger"
 
 #. module: base_tier_validation
+#: model:ir.model.fields.selection,name:base_tier_validation.selection__account_move__validation_status__rejected
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__purchase_order__validation_status__rejected
+#: model:ir.model.fields.selection,name:base_tier_validation.selection__sale_order__validation_status__rejected
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__tier_review__status__rejected
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__tier_validation__validation_status__rejected
 msgid "Rejected"
@@ -1352,7 +1356,9 @@ msgid "Validate Reject"
 msgstr "Valideren weigeren"
 
 #. module: base_tier_validation
+#: model:ir.model.fields.selection,name:base_tier_validation.selection__account_move__validation_status__validated
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__purchase_order__validation_status__validated
+#: model:ir.model.fields.selection,name:base_tier_validation.selection__sale_order__validation_status__validated
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__tier_validation__validation_status__validated
 msgid "Validated"
 msgstr "Gevalideerd"
@@ -1397,7 +1403,9 @@ msgid "Validations"
 msgstr "Validaties"
 
 #. module: base_tier_validation
+#: model:ir.model.fields.selection,name:base_tier_validation.selection__account_move__validation_status__waiting
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__purchase_order__validation_status__waiting
+#: model:ir.model.fields.selection,name:base_tier_validation.selection__sale_order__validation_status__waiting
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__tier_review__status__waiting
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__tier_validation__validation_status__waiting
 msgid "Waiting"
@@ -1428,7 +1436,9 @@ msgid ""
 msgstr ""
 
 #. module: base_tier_validation
+#: model:ir.model.fields.selection,name:base_tier_validation.selection__account_move__validation_status__no
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__purchase_order__validation_status__no
+#: model:ir.model.fields.selection,name:base_tier_validation.selection__sale_order__validation_status__no
 #: model:ir.model.fields.selection,name:base_tier_validation.selection__tier_validation__validation_status__no
 msgid "Without validation"
 msgstr "Zonder validatie"

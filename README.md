@@ -1,11 +1,11 @@
 # all-addons-OCA — branch `20.0`
 
-Last build: **2026-12-17 10:09 UTC** (elapsed 82s)
+Last build: **2026-12-20 18:59 UTC** (elapsed 78s)
 
-- Repos integrated: **75**
-- Canonical modules: **391**
+- Repos integrated: **77**
+- Canonical modules: **407**
 - Duplicate module names: **0**
-- Skipped repos (no branch / no module): **195**
+- Skipped repos (no branch / no module): **193**
 
 ## Integrated repos
 
@@ -20,28 +20,30 @@ Last build: **2026-12-17 10:09 UTC** (elapsed 82s)
 | [account-invoicing](https://github.com/OCA/account-invoicing) | 9 | b92420c 2026-12-08 oca-ci [UPD] Update account_billing.pot |
 | [account-payment](https://github.com/OCA/account-payment) | 4 | 05d0f09 2026-12-16 Weblate Update translation files |
 | [account-reconcile](https://github.com/OCA/account-reconcile) | 1 | d8b8e47 2026-12-02 oca-ci [UPD] Update account_statement_base.pot |
-| [bank-payment-alternative](https://github.com/OCA/bank-payment-alternative) | 8 | 914d4f8 2026-12-03 oca-ci [UPD] Update account_payment_sepa_credit_transfer.pot |
-| [bank-statement-import](https://github.com/OCA/bank-statement-import) | 3 | 728ed5a 2026-12-17 oca-ci [UPD] Update account_statement_import_file.pot |
+| [bank-payment-alternative](https://github.com/OCA/bank-payment-alternative) | 8 | a07ceaf 2026-12-17 Weblate Update translation files |
+| [bank-statement-import](https://github.com/OCA/bank-statement-import) | 4 | 274808b 2026-12-19 oca-ci [UPD] Update account_statement_import_ofx.pot |
 | [brand](https://github.com/OCA/brand) | 1 | 6974447 2026-12-03 oca-ci [UPD] Update product_brand.pot |
 | [community-data-files](https://github.com/OCA/community-data-files) | 2 | 7d2b0d6 2026-12-04 oca-ci [UPD] Update base_iso3166.pot |
+| [connector](https://github.com/OCA/connector) | 1 | 7e7f273 2026-12-17 oca-ci [UPD] Update component.pot |
 | [credit-control](https://github.com/OCA/credit-control) | 5 | 132de81 2026-12-17 Weblate Update translation files |
-| [crm](https://github.com/OCA/crm) | 4 | 35e1563 2026-12-08 oca-ci [UPD] Update crm_won_restrict_per_stage.pot |
+| [crm](https://github.com/OCA/crm) | 6 | ca65653 2026-12-18 oca-ci [UPD] Update crm_partner_assign.pot |
 | [currency](https://github.com/OCA/currency) | 1 | ed9d89e 2026-12-07 oca-ci [UPD] Update currency_rate_update.pot |
 | [ddmrp](https://github.com/OCA/ddmrp) | 10 | 1c19361 2026-12-03 oca-ci [UPD] Update ddmrp_product_replace.pot |
 | [delivery-carrier](https://github.com/OCA/delivery-carrier) | 3 | 95a22c6 2026-12-11 oca-ci [UPD] Update delivery_carrier_account.pot |
-| [dms](https://github.com/OCA/dms) | 7 | fb8ecf0 2026-12-11 mymage Translated using Weblate (Italian) |
-| [e-commerce](https://github.com/OCA/e-commerce) | 3 | 526ca9e 2026-12-11 mymage Translated using Weblate (Italian) |
+| [dms](https://github.com/OCA/dms) | 7 | 30ec6e1 2026-12-17 Weblate Update translation files |
+| [e-commerce](https://github.com/OCA/e-commerce) | 3 | fae2583 2026-12-18 Weblate Update translation files |
 | [event](https://github.com/OCA/event) | 5 | 4cf4267 2026-12-03 oca-ci [UPD] Update event_registration_mass_mailing.pot |
 | [fleet](https://github.com/OCA/fleet) | 3 | 79b148c 2026-12-09 oca-ci [UPD] Update fleet_vehicle_log_fuel.pot |
-| [helpdesk](https://github.com/OCA/helpdesk) | 1 | b938ea4 2026-12-11 oca-ci [UPD] Update helpdesk_mgmt.pot |
+| [helpdesk](https://github.com/OCA/helpdesk) | 2 | 53fce29 2026-12-17 oca-ci [UPD] Update helpdesk_mgmt_project.pot |
 | [hr-attendance](https://github.com/OCA/hr-attendance) | 1 | 9b0d3bf 2026-12-04 oca-ci [UPD] Update hr_attendance_rfid.pot |
 | [intrastat-extrastat](https://github.com/OCA/intrastat-extrastat) | 3 | 5c54eb4 2026-12-07 oca-ci [UPD] Update product_harmonized_system_stock.pot |
-| [knowledge](https://github.com/OCA/knowledge) | 6 | 77c0feb 2026-12-12 Matjaz Mozetic Translated using Weblate (Slovenian) |
+| [knowledge](https://github.com/OCA/knowledge) | 7 | 01f7804 2026-12-17 oca-ci [UPD] Update document_page_product.pot |
 | [l10n-austria](https://github.com/OCA/l10n-austria) | 1 | dcf6b45 2026-12-06 oca-ci [UPD] Update l10n_at_pos_rksv.pot |
 | [l10n-belgium](https://github.com/OCA/l10n-belgium) | 3 | e8191ef 2026-11-06 Stéphane Bidoul Exclude uninstallable addons from pre-commit |
-| [l10n-brazil](https://github.com/OCA/l10n-brazil) | 7 | e81a71c 2026-12-14 oca-ci [UPD] Update l10n_br_fiscal_certificate.pot |
+| [l10n-brazil](https://github.com/OCA/l10n-brazil) | 7 | d7ca9c7 2026-12-19 Weblate Update translation files |
+| [l10n-colombia](https://github.com/OCA/l10n-colombia) | 2 | 5a987f8 2026-12-20 oca-ci [UPD] Update l10n_co_electronic_invoice_self.pot |
 | [l10n-finland](https://github.com/OCA/l10n-finland) | 2 | e70abc4 2026-12-10 Jarmo Kortetjärvi Merge pull request #134 from ahkio/20.0-fw-l10n_fi_edicode-import-operator |
-| [l10n-france](https://github.com/OCA/l10n-france) | 7 | 415c3bb 2026-12-07 Weblate Update translation files |
+| [l10n-france](https://github.com/OCA/l10n-france) | 9 | 809480a 2026-12-20 oca-ci [UPD] Update account_statement_import_fr_cfonb.pot |
 | [l10n-iran](https://github.com/OCA/l10n-iran) | 2 | dc41479 2026-10-16 OCA-git-bot [BOT] post-merge updates |
 | [l10n-japan](https://github.com/OCA/l10n-japan) | 7 | b49a796 2026-12-12 oca-ci [UPD] Update l10n_jp_kana_hr_employee_name.pot |
 | [l10n-macedonia](https://github.com/OCA/l10n-macedonia) | 1 | 874b4f1 2026-12-12 oca-ci [UPD] Update l10n_mk_currency_rate_update.pot |
@@ -50,7 +52,7 @@ Last build: **2026-12-17 10:09 UTC** (elapsed 82s)
 | [l10n-romania](https://github.com/OCA/l10n-romania) | 37 | 1c2e44f 2026-12-06 Weblate Update translation files |
 | [l10n-spain](https://github.com/OCA/l10n-spain) | 2 | 253ce4c 2026-12-05 Pedro M. Baeza Merge pull request #5383 from Tecnativa/20.0-imp-update-dotfiles-v1.48 |
 | [l10n-thailand](https://github.com/OCA/l10n-thailand) | 2 | 4940289 2026-11-14 Saran @ Ecosoft Merge pull request #637 from ecosoft-odoo/20.0-upd-copier |
-| [mail](https://github.com/OCA/mail) | 11 | 9003393 2026-12-16 oca-ci [UPD] Update mail_gateway_telegram.pot |
+| [mail](https://github.com/OCA/mail) | 11 | 107bd6c 2026-12-19 Weblate Update translation files |
 | [maintenance](https://github.com/OCA/maintenance) | 4 | 716808c 2026-12-14 oca-ci [UPD] Update base_maintenance_group.pot |
 | [management-system](https://github.com/OCA/management-system) | 1 | e148934 2026-12-07 OCA-git-bot Merge PR #893 into 20.0 |
 | [manufacture](https://github.com/OCA/manufacture) | 8 | 6ec34bf 2026-12-04 oca-ci [UPD] Update mrp_multi_level_estimate.pot |
@@ -62,7 +64,7 @@ Last build: **2026-12-17 10:09 UTC** (elapsed 82s)
 | [partner-contact](https://github.com/OCA/partner-contact) | 11 | 9c28e78 2026-12-15 oca-ci [UPD] Update partner_firstname.pot |
 | [pos](https://github.com/OCA/pos) | 1 | a78259d 2026-11-27 oca-ci [UPD] Update pos_config_logo.pot |
 | [product-attribute](https://github.com/OCA/product-attribute) | 10 | d4425c8 2026-12-16 oca-ci [UPD] Update product_sticker.pot |
-| [project](https://github.com/OCA/project) | 9 | 3600d00 2026-12-06 Pedro M. Baeza Merge pull request #1906 from OCA/renovate/20.0-git+https-github.com-oca-oca-addons-repo-template-1.x |
+| [project](https://github.com/OCA/project) | 10 | 775a5e2 2026-12-18 oca-ci [UPD] Update project_task_ancestor.pot |
 | [purchase-reporting](https://github.com/OCA/purchase-reporting) | 1 | c85a5cc 2026-12-03 oca-ci [UPD] Update purchase_order_report_hide_tax.pot |
 | [purchase-workflow](https://github.com/OCA/purchase-workflow) | 8 | e0503f3 2026-12-08 mymage Translated using Weblate (Italian) |
 | [queue](https://github.com/OCA/queue) | 8 | 18e83f2 2026-12-07 OCA-git-bot [BOT] post-merge updates |
@@ -83,7 +85,7 @@ Last build: **2026-12-17 10:09 UTC** (elapsed 82s)
 | [stock-logistics-warehouse](https://github.com/OCA/stock-logistics-warehouse) | 4 | 5f43e9e 2026-12-11 oca-ci [UPD] Update stock_location_position.pot |
 | [stock-logistics-workflow](https://github.com/OCA/stock-logistics-workflow) | 7 | 5814e94 2026-12-08 mymage Translated using Weblate (Italian) |
 | [storage](https://github.com/OCA/storage) | 25 | 2d7e37b 2026-12-02 mymage chore(l10n): update Italian translation |
-| [tier-validation](https://github.com/OCA/tier-validation) | 2 | c9b7d99 2026-12-16 oca-ci [UPD] Update purchase_tier_validation.pot |
-| [timesheet](https://github.com/OCA/timesheet) | 7 | 03209ca 2026-12-12 mymage Translated using Weblate (Italian) |
-| [web](https://github.com/OCA/web) | 18 | b756c8b 2026-12-14 Weblate Update translation files |
+| [tier-validation](https://github.com/OCA/tier-validation) | 5 | 6818b2d 2026-12-19 oca-ci [UPD] Update base_tier_validation_board.pot |
+| [timesheet](https://github.com/OCA/timesheet) | 8 | ac985a0 2026-12-17 oca-ci [UPD] Update hr_timesheet_time_control.pot |
+| [web](https://github.com/OCA/web) | 19 | 6af7275 2026-12-18 oca-ci [UPD] Update web_widget_mpld3_chart.pot |
 

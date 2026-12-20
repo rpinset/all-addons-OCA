@@ -8,7 +8,7 @@
     "license": "AGPL-3",
     "author": "Akretion, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/l10n-brazil",
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.1.0",
     "development_status": "Beta",
     "maintainers": ["renatonlima", "rvalyi"],
     "depends": [
@@ -19,6 +19,7 @@
         # security
         "security/ir.access.csv",
         "security/l10n_br_account_security.xml",
+        "data/mail_activity_type.xml",
         # Views
         "views/account_tax_view.xml",
         "views/fiscal_operation_view.xml",

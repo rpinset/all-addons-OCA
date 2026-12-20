@@ -4,7 +4,7 @@
 
 {
     "name": "Account Payment Base OCA - Sale",
-    "version": "20.0.1.0.0",
+    "version": "20.0.1.1.0",
     "category": "Banking addons",
     "license": "AGPL-3",
     "summary": "Adds payment method on sale orders",

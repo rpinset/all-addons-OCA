@@ -1,6 +1,6 @@
 # Build report — `20.0`
 
-Generated 2026-12-17 10:09 UTC
+Generated 2026-12-20 18:59 UTC
 
 ## Skipped repos
 
@@ -23,7 +23,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [calendar](https://github.com/OCA/calendar) | `no_module` | No directory with __manifest__.py at repo root |
 | [cim](https://github.com/OCA/cim) | `no_module` | No directory with __manifest__.py at repo root |
 | [commission](https://github.com/OCA/commission) | `no_module` | No directory with __manifest__.py at repo root |
-| [connector](https://github.com/OCA/connector) | `no_module` | No directory with __manifest__.py at repo root |
 | [connector-accountedge](https://github.com/OCA/connector-accountedge) | `no_module` | No directory with __manifest__.py at repo root |
 | [connector-cmis](https://github.com/OCA/connector-cmis) | `no_module` | No directory with __manifest__.py at repo root |
 | [connector-ecommerce](https://github.com/OCA/connector-ecommerce) | `no_module` | No directory with __manifest__.py at repo root |
@@ -74,7 +73,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [l10n-canada](https://github.com/OCA/l10n-canada) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-chile](https://github.com/OCA/l10n-chile) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-china](https://github.com/OCA/l10n-china) | `no_module` | No directory with __manifest__.py at repo root |
-| [l10n-colombia](https://github.com/OCA/l10n-colombia) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-costa-rica](https://github.com/OCA/l10n-costa-rica) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-croatia](https://github.com/OCA/l10n-croatia) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-ecuador](https://github.com/OCA/l10n-ecuador) | `no_module` | No directory with __manifest__.py at repo root |

@@ -76,7 +76,7 @@ msgid ""
 "   !! changes will be overwritten.                   !!\n"
 "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n"
 "   !! source digest: "
-"sha256:a568de9f7c984afa3198fd7a9d2ed2924bd8eeee27e448e95b2f8d8235a54b2d\n"
+"sha256:2783ee0ea654a3e255645e8a486d389292dc997973522622a3d5baffd4e5926a\n"
 "   !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n"
 "\n"
 ".. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png\n"
@@ -205,6 +205,15 @@ msgid ""
 "wizard to list files in kanban view. This can be used (example\n"
 "dms_attachment_link module) to add a button in kanban view with the\n"
 "action we need.\n"
+"\n"
+"File Size\n"
+"=========\n"
+"\n"
+"You can configure a maximum file size (25 MB by default) under\n"
+"*Documents -> Configuration -> General Settings -> File Upload*\n"
+"\n"
+"Setting the value to 0 disables the size limit. In this case, the\n"
+"effective limit will depend on the configuration of the reverse proxy.\n"
 "\n"
 "Usage\n"
 "=====\n"
@@ -1062,8 +1071,8 @@ msgstr "پسوندهای پرونده ممنوعه را تعریف کنید"
 
 #. module: dms
 #: model_terms:ir.ui.view,arch_db:dms.res_config_settings_view_form
-msgid "Define the maximum upload size of a file in MB"
-msgstr "حداکثر اندازه بارگذاری یک پرونده را به مگابایت تعریف کنید"
+msgid "Define the maximum upload size of a file in MB (0 MB - No limit)"
+msgstr ""
 
 #. module: dms
 #: model:ir.model.fields,help:dms.field_res_config_settings__documents_forbidden_extensions
@@ -2504,6 +2513,9 @@ msgstr "exe،msi"
 #, fuzzy
 msgid "mail.catchall.domain"
 msgstr "دامنه‌ای که ایمیل‌های بدون گیرنده خاص به آن ارسال می‌شود"
+
+#~ msgid "Define the maximum upload size of a file in MB"
+#~ msgstr "حداکثر اندازه بارگذاری یک پرونده را به مگابایت تعریف کنید"
 
 #~ msgid ""
 #~ "<i class=\"fa fa-archive\"/>\n"
