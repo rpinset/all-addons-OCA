@@ -17,9 +17,15 @@ msgstr ""
 "X-Generator: Weblate 5.15.2\n"
 
 #. module: base_tier_validation_correction
-#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
-msgid "<span class=\"oe_edit_only\">Name</span>"
-msgstr "<span class=\"oe_edit_only\">Naam</span>"
+#: model_terms:ir.actions.act_window,help:base_tier_validation_correction.tier_correction_action
+msgid ""
+"A correction finds the documents with waiting or pending reviews,\n"
+"                for example those of a colleague who left, and gives them "
+"new\n"
+"                reviewers. It can be applied and reverted by hand, or at "
+"dates\n"
+"                you schedule."
+msgstr ""
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_needaction
@@ -64,7 +70,6 @@ msgstr "Betrokken documenten"
 #. module: base_tier_validation_correction
 #: model:ir.actions.act_window,name:base_tier_validation_correction.view_affected_tier_reviews_action
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__review_ids
-#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "Affected Tier Reviews"
 msgstr "Betrokken niveaubeoordelingen"
 
@@ -119,6 +124,7 @@ msgstr "Annuleren"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__state__cancel
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
 msgid "Cancelled"
 msgstr "Geannuleerd"
 
@@ -139,6 +145,7 @@ msgstr "Sluiten"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__state__done
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
 msgid "Corrected"
 msgstr "Gecorrigeerd"
 
@@ -152,6 +159,11 @@ msgstr "Correctie"
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "Correction Details"
 msgstr "Correctiedetails"
+
+#. module: base_tier_validation_correction
+#: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__correction_state
+msgid "Correction Status"
+msgstr ""
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__correction_type
@@ -187,14 +199,8 @@ msgstr "Aangemaakt op"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
-msgid ""
-"Default new reviewers to be assigned to the correction. This value can be "
-"overwritten in\n"
-"                                Correction Detail."
+msgid "Current Reviewer(s)"
 msgstr ""
-"Standaard nieuwe beoordelaars die aan de correctie worden toegewezen. Deze "
-"waarde kan worden overschreven in de\n"
-"                                correctiedetails."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__name
@@ -210,19 +216,27 @@ msgid "Display Name"
 msgstr "Schermnaam"
 
 #. module: base_tier_validation_correction
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_item_view_form
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+msgid "Document"
+msgstr ""
+
+#. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__document_domain
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "Documents"
 msgstr "Documenten"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__state__draft
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
 msgid "Draft"
 msgstr "Concept"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
-msgid "Find documents with pending reviews by"
-msgstr "Zoek documenten met openstaande beoordelingen op"
+msgid "Find documents with open reviews"
+msgstr ""
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__old_reviewer_ids
@@ -245,6 +259,14 @@ msgstr "Volgers (Relaties)"
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
 msgstr "Font Awesome icoon, bijv. fa-tasks"
+
+#. module: base_tier_validation_correction
+#: model_terms:ir.actions.act_window,help:base_tier_validation_correction.tier_correction_action
+msgid ""
+"From a document under review, the\n"
+"                <em>Change Reviewer</em>\n"
+"                button starts a correction for that document."
+msgstr ""
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__has_message
@@ -305,8 +327,8 @@ msgstr "Laatst bijgewerkt op"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
-msgid "Make Correcton"
-msgstr "Correctie uitvoeren"
+msgid "Make Correction"
+msgstr ""
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_has_error
@@ -328,6 +350,16 @@ msgstr "Model"
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__my_activity_date_deadline
 msgid "My Activity Deadline"
 msgstr "Mijn activiteit deadline"
+
+#. module: base_tier_validation_correction
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
+msgid "My Corrections"
+msgstr ""
+
+#. module: base_tier_validation_correction
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+msgid "New Reviewer(s)"
+msgstr ""
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__new_reviewer_ids
@@ -353,6 +385,11 @@ msgstr "Volgende activiteitstype"
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_needaction_counter
 msgid "Number of Actions"
 msgstr "Aantal acties"
+
+#. module: base_tier_validation_correction
+#: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__document_count
+msgid "Number of Documents"
+msgstr ""
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_has_error_counter
@@ -385,6 +422,19 @@ msgstr ""
 "opgenomen."
 
 #. module: base_tier_validation_correction
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_item_view_form
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+msgid "Open Document"
+msgstr ""
+
+#. module: base_tier_validation_correction
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+msgid ""
+"Optional. Leave empty to include every document of this model\n"
+"                            with a review that is waiting or pending."
+msgstr ""
+
+#. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__old_reviewer_ids
 msgid "Original Reviewer(s)"
 msgstr "Oorspronkelijke beoordelaar(s)"
@@ -396,6 +446,7 @@ msgstr "Voorbereiden"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__state__prepare
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
 msgid "Preparing"
 msgstr "Voorbereiden"
 
@@ -406,6 +457,11 @@ msgid "Reassign Reviewer(s)"
 msgstr "Beoordelaar(s) opnieuw toewijzen"
 
 #. module: base_tier_validation_correction
+#: model_terms:ir.actions.act_window,help:base_tier_validation_correction.tier_correction_action
+msgid "Reassign the reviewers of open tier reviews"
+msgstr ""
+
+#. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__new_reviewer_ids
 msgid "Reassign these reviewers to the tier reviews of the found document"
 msgstr ""
@@ -414,8 +470,8 @@ msgstr ""
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
-msgid "Reassign to new value"
-msgstr "Opnieuw toewijzen aan nieuwe waarde"
+msgid "Reassign to"
+msgstr ""
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__reference
@@ -460,6 +516,7 @@ msgstr ""
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields.selection,name:base_tier_validation_correction.selection__tier_correction__state__revert
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
 msgid "Reverted"
 msgstr "Teruggedraaid"
 
@@ -477,11 +534,6 @@ msgstr "Beoordeling"
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
 msgid "Reviewer"
 msgstr "Beoordelaar"
-
-#. module: base_tier_validation_correction
-#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
-msgid "Reviewer(s)"
-msgstr "Beoordelaar(s)"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
@@ -515,6 +567,7 @@ msgstr "Toon betrokken niveaubeoordelingen"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__state
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
 msgid "Status"
 msgstr "Status"
 
@@ -552,24 +605,18 @@ msgstr ""
 "naar '%(reviewers)s'"
 
 #. module: base_tier_validation_correction
+#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
+msgid ""
+"The new reviewers for the documents found. You can still change\n"
+"                            them per document under Correction Details."
+msgstr ""
+
+#. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction_item__new_reviewer_ids
 msgid "These reviewers will overwrite the existing reviewer_ids in tier.review"
 msgstr ""
 "Deze beoordelaars zullen de bestaande reviewer_ids in tier.review "
 "overschrijven"
-
-#. module: base_tier_validation_correction
-#: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
-msgid ""
-"This is optional search criteria to find matched document into Correction "
-"Details.\n"
-"                                Only document with pending reviews will be "
-"listed."
-msgstr ""
-"Dit zijn optionele zoekcriteria om overeenkomende documenten te vinden in de "
-"correctiedetails.\n"
-"                                Alleen documenten met openstaande "
-"beoordelingen worden getoond."
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
@@ -628,6 +675,41 @@ msgstr "Website communicatiehistorie"
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "e.g. Correction for..."
 msgstr "bijv. Correctie voor..."
+
+#~ msgid "<span class=\"oe_edit_only\">Name</span>"
+#~ msgstr "<span class=\"oe_edit_only\">Naam</span>"
+
+#~ msgid ""
+#~ "Default new reviewers to be assigned to the correction. This value can be "
+#~ "overwritten in\n"
+#~ "                                Correction Detail."
+#~ msgstr ""
+#~ "Standaard nieuwe beoordelaars die aan de correctie worden toegewezen. "
+#~ "Deze waarde kan worden overschreven in de\n"
+#~ "                                correctiedetails."
+
+#~ msgid "Find documents with pending reviews by"
+#~ msgstr "Zoek documenten met openstaande beoordelingen op"
+
+#~ msgid "Make Correcton"
+#~ msgstr "Correctie uitvoeren"
+
+#~ msgid "Reassign to new value"
+#~ msgstr "Opnieuw toewijzen aan nieuwe waarde"
+
+#~ msgid "Reviewer(s)"
+#~ msgstr "Beoordelaar(s)"
+
+#~ msgid ""
+#~ "This is optional search criteria to find matched document into Correction "
+#~ "Details.\n"
+#~ "                                Only document with pending reviews will "
+#~ "be listed."
+#~ msgstr ""
+#~ "Dit zijn optionele zoekcriteria om overeenkomende documenten te vinden in "
+#~ "de correctiedetails.\n"
+#~ "                                Alleen documenten met openstaande "
+#~ "beoordelingen worden getoond."
 
 #~ msgid "Actual Correct"
 #~ msgstr "Werkelijke correctie"
