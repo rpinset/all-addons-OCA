@@ -1,9 +1,9 @@
 # all-addons-OCA — branch `17.0`
 
-Last build: **2026-12-17 10:06 UTC** (elapsed 169s)
+Last build: **2026-12-20 18:56 UTC** (elapsed 78s)
 
 - Repos integrated: **130**
-- Canonical modules: **2039**
+- Canonical modules: **2040**
 - Duplicate module names: **0**
 - Skipped repos (no branch / no module): **140**
 
@@ -44,7 +44,7 @@ Last build: **2026-12-17 10:06 UTC** (elapsed 169s)
 | [ddmrp](https://github.com/OCA/ddmrp) | 12 | 0426a2b 2026-12-03 OCA-git-bot [BOT] post-merge updates |
 | [delivery-carrier](https://github.com/OCA/delivery-carrier) | 35 | a048a90 2026-11-10 mymage Translated using Weblate (Italian) |
 | [dms](https://github.com/OCA/dms) | 5 | a9b3c4f 2026-12-11 OCA-git-bot [BOT] post-merge updates |
-| [e-commerce](https://github.com/OCA/e-commerce) | 36 | b16c76d 2026-11-10 mymage Translated using Weblate (Italian) |
+| [e-commerce](https://github.com/OCA/e-commerce) | 37 | 2126789 2026-12-17 OCA-git-bot [BOT] post-merge updates |
 | [e-learning](https://github.com/OCA/e-learning) | 2 | 4717d78 2026-12-01 OCA-git-bot [BOT] post-merge updates |
 | [edi](https://github.com/OCA/edi) | 12 | 327ea2d 2026-12-03 OCA-git-bot [BOT] post-merge updates |
 | [edi-ediversa](https://github.com/OCA/edi-ediversa) | 3 | 6406cdf 2025-10-19 OCA-git-bot [BOT] post-merge updates |
@@ -53,7 +53,7 @@ Last build: **2026-12-17 10:06 UTC** (elapsed 169s)
 | [event](https://github.com/OCA/event) | 23 | 1eb0bc8 2026-10-08 OCA-git-bot [BOT] post-merge updates |
 | [field-service](https://github.com/OCA/field-service) | 44 | 849e6ca 2026-12-14 Weblate Update translation files |
 | [fleet](https://github.com/OCA/fleet) | 7 | 1b89491 2026-11-28 mymage Translated using Weblate (Italian) |
-| [geospatial](https://github.com/OCA/geospatial) | 5 | 1bf16e3 2026-12-03 OCA-git-bot [BOT] post-merge updates |
+| [geospatial](https://github.com/OCA/geospatial) | 5 | c0dede2 2026-12-18 OCA-git-bot [BOT] post-merge updates |
 | [helpdesk](https://github.com/OCA/helpdesk) | 26 | 5eebe7c 2026-11-28 mymage Translated using Weblate (Italian) |
 | [hr](https://github.com/OCA/hr) | 24 | f4e0c5e 2026-11-15 mymage Translated using Weblate (Italian) |
 | [hr-attendance](https://github.com/OCA/hr-attendance) | 8 | fec8251 2026-10-22 mymage Translated using Weblate (Italian) |
@@ -71,12 +71,12 @@ Last build: **2026-12-17 10:06 UTC** (elapsed 169s)
 | [l10n-germany](https://github.com/OCA/l10n-germany) | 7 | f825a23 2026-12-01 Weblate Update translation files |
 | [l10n-iran](https://github.com/OCA/l10n-iran) | 2 | 2f2d009 2025-02-02 oca-git-bot [IMP] update dotfiles |
 | [l10n-japan](https://github.com/OCA/l10n-japan) | 7 | ab897cf 2026-11-03 OCA-git-bot [BOT] post-merge updates |
-| [l10n-mexico](https://github.com/OCA/l10n-mexico) | 5 | e138357 2026-07-02 Weblate Update translation files |
+| [l10n-mexico](https://github.com/OCA/l10n-mexico) | 5 | 65fabb7 2026-12-18 OCA-git-bot [BOT] post-merge updates |
 | [l10n-netherlands](https://github.com/OCA/l10n-netherlands) | 5 | 50a79f7 2026-11-16 OCA-git-bot Merge PR #470 into 17.0 |
 | [l10n-portugal](https://github.com/OCA/l10n-portugal) | 3 | 00dccfb 2026-04-07 OCA-git-bot Merge PR #158 into 17.0 |
 | [l10n-romania](https://github.com/OCA/l10n-romania) | 40 | a18495f 2026-11-25 mymage Translated using Weblate (Italian) |
 | [l10n-russia](https://github.com/OCA/l10n-russia) | 2 | 1b15529 2026-02-24 oca-ci [UPD] Update l10n_ru.pot |
-| [l10n-spain](https://github.com/OCA/l10n-spain) | 63 | dcdb36c 2026-12-11 OCA-git-bot [BOT] post-merge updates |
+| [l10n-spain](https://github.com/OCA/l10n-spain) | 63 | f8f74de 2026-12-18 Weblate Update translation files |
 | [l10n-switzerland](https://github.com/OCA/l10n-switzerland) | 5 | 6c6462c 2026-09-14 OCA-git-bot [BOT] post-merge updates |
 | [l10n-thailand](https://github.com/OCA/l10n-thailand) | 8 | 4e0a878 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [l10n-usa](https://github.com/OCA/l10n-usa) | 7 | 1746b5f 2026-06-29 Weblate Update translation files |
