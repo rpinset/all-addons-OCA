@@ -5,7 +5,7 @@
 {
     "name": "Product SupplierInfo Standard Price",
     "summary": "Product supplier easily connected to product's standard price",
-    "version": "16.0.1.0.0",
+    "version": "16.0.1.0.1",
     "category": "GRAP - Custom",
     "author": "GRAP, Odoo Community Association (OCA)",
     "maintainers": ["quentinDupont"],
@@ -20,10 +20,5 @@
     "data": [
         "views/view_product_supplierinfo.xml",
     ],
-    "assets": {
-        "web.assets_backend": [
-            "product_supplierinfo_standard_price/static/src/scss/**",
-        ],
-    },
     "installable": True,
 }
