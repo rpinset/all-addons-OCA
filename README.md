@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `15.0`
 
-Last build: **2026-12-20 18:56 UTC** (elapsed 157s)
+Last build: **2026-12-24 01:26 UTC** (elapsed 76s)
 
 - Repos integrated: **117**
 - Canonical modules: **2101**
@@ -75,7 +75,7 @@ Last build: **2026-12-20 18:56 UTC** (elapsed 157s)
 | [l10n-usa](https://github.com/OCA/l10n-usa) | 5 | 6453894 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [maintenance](https://github.com/OCA/maintenance) | 25 | 7fd4111 2026-10-01 mymage Translated using Weblate (Italian) |
 | [management-system](https://github.com/OCA/management-system) | 30 | 0c10e43 2026-11-25 mymage Translated using Weblate (Italian) |
-| [manufacture](https://github.com/OCA/manufacture) | 52 | 4c6e264 2026-08-06 OCA-git-bot [BOT] post-merge updates |
+| [manufacture](https://github.com/OCA/manufacture) | 52 | 1c3b4b8 2026-12-21 OCA-git-bot [BOT] post-merge updates |
 | [manufacture-reporting](https://github.com/OCA/manufacture-reporting) | 3 | 79c3928 2026-10-15 David Alonso (Solvos) Translated using Weblate (Spanish) |
 | [margin-analysis](https://github.com/OCA/margin-analysis) | 9 | 7da6cda 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [mis-builder](https://github.com/OCA/mis-builder) | 3 | 8f4a954 2026-07-20 Stéphane Bidoul Merge pull request #820 from acsone/15.0-update-dotfiles-202607 |
