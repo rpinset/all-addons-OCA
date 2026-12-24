@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `14.0`
 
-Last build: **2026-12-20 18:52 UTC** (elapsed 101s)
+Last build: **2026-12-24 01:24 UTC** (elapsed 137s)
 
 - Repos integrated: **140**
 - Canonical modules: **2918**
@@ -29,7 +29,7 @@ Last build: **2026-12-20 18:52 UTC** (elapsed 101s)
 | [brand](https://github.com/OCA/brand) | 12 | ff90db2 2026-11-15 mymage Translated using Weblate (Italian) |
 | [business-requirement](https://github.com/OCA/business-requirement) | 5 | 3084b17 2026-02-01 Matjaz Mozetic Translated using Weblate (Slovenian) |
 | [calendar](https://github.com/OCA/calendar) | 2 | f49cd17 2025-07-22 mymage Translated using Weblate (Italian) |
-| [commission](https://github.com/OCA/commission) | 18 | d747414 2026-11-15 mymage Translated using Weblate (Italian) |
+| [commission](https://github.com/OCA/commission) | 18 | c30985e 2026-12-21 OCA-git-bot [BOT] post-merge updates |
 | [community-data-files](https://github.com/OCA/community-data-files) | 11 | aca3110 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [connector](https://github.com/OCA/connector) | 6 | a58d3db 2025-07-22 mymage Translated using Weblate (Italian) |
 | [connector-cmis](https://github.com/OCA/connector-cmis) | 1 | 67736b8 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
