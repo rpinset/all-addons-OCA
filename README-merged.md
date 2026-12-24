@@ -226,6 +226,7 @@ addon | version | maintainers | summary
 [account_check_deposit](account_check_deposit/) | 20.0.1.0.0 |  | Manage deposit of checks to the bank
 [account_journal_restrict_mode](account_journal_restrict_mode/) | 20.0.1.0.0 |  | Lock All Posted Entries of Journals.
 [account_lock_date_update](account_lock_date_update/) | 20.0.1.0.0 |  | Update accounting lock dates without access to technical settings
+[account_move_line_purchase_info](account_move_line_purchase_info/) | 20.0.1.0.0 |  | Introduces the purchase order line to the journal items
 [account_move_line_tax_editable](account_move_line_tax_editable/) | 20.0.1.0.1 |  | Allows to edit taxes on non-posted account move lines
 [account_move_post_date_user](account_move_post_date_user/) | 20.0.1.0.0 | <a href='https://github.com/JordiMForgeFlow'><img src='https://github.com/JordiMForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='JordiMForgeFlow'/></a> | Trace journal entry posting date and user.
 [account_usability](account_usability/) | 20.0.1.0.0 | <a href='https://github.com/legalsylvain'><img src='https://github.com/legalsylvain.png' width='32' height='32' style='border-radius:50%;' alt='legalsylvain'/></a> | Adds missing menu entries for Account module and adds the option to enable Saxon Accounting
@@ -333,6 +334,7 @@ addon | version | maintainers | summary
 [account_invoice_triple_discount](account_invoice_triple_discount/) | 20.0.1.0.0 |  | Manage triple discount on invoice lines
 [account_move_auto_post_ref](account_move_auto_post_ref/) | 20.0.1.0.1 | <a href='https://github.com/rafaelbn'><img src='https://github.com/rafaelbn.png' width='32' height='32' style='border-radius:50%;' alt='rafaelbn'/></a> <a href='https://github.com/yajo'><img src='https://github.com/yajo.png' width='32' height='32' style='border-radius:50%;' alt='yajo'/></a> | Propagate customer ref when auto-generating next recurring invoice
 [portal_account_personal_data_only](portal_account_personal_data_only/) | 20.0.1.0.0 |  | Portal Accounting Personal Data Only
+[sale_credit_note_reversal](sale_credit_note_reversal/) | 20.0.1.0.0 |  | Allow to revert a credit note
 
 [//]: # (end addons)
 
@@ -538,6 +540,8 @@ addon | version | maintainers | summary
 [account_statement_import_file](account_statement_import_file/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Import Statement Files
 [account_statement_import_ofx](account_statement_import_ofx/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Import OFX Bank Statement
 [account_statement_import_online](account_statement_import_online/) | 20.0.1.0.0 | <a href='https://github.com/alexey-pelykh'><img src='https://github.com/alexey-pelykh.png' width='32' height='32' style='border-radius:50%;' alt='alexey-pelykh'/></a> | Online bank statements update
+[account_statement_import_online_ponto](account_statement_import_online_ponto/) | 20.0.1.0.0 |  | Online Bank Statements: MyPonto.com
+[account_statement_import_sheet_file](account_statement_import_sheet_file/) | 20.0.1.0.0 | <a href='https://github.com/alexey-pelykh'><img src='https://github.com/alexey-pelykh.png' width='32' height='32' style='border-radius:50%;' alt='alexey-pelykh'/></a> | Import TXT/CSV files as Bank Statements in Odoo
 
 [//]: # (end addons)
 
@@ -885,6 +889,7 @@ addon | version | maintainers | summary
 --- | --- | --- | ---
 [ddmrp](ddmrp/) | 20.0.1.0.0 | <a href='https://github.com/JordiBForgeFlow'><img src='https://github.com/JordiBForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='JordiBForgeFlow'/></a> <a href='https://github.com/LoisRForgeFlow'><img src='https://github.com/LoisRForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='LoisRForgeFlow'/></a> | Demand Driven Material Requirements Planning
 [ddmrp_adjustment](ddmrp_adjustment/) | 20.0.1.0.0 | <a href='https://github.com/JordiBForgeFlow'><img src='https://github.com/JordiBForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='JordiBForgeFlow'/></a> <a href='https://github.com/LoisRForgeFlow'><img src='https://github.com/LoisRForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='LoisRForgeFlow'/></a> | Allow to apply factor adjustments to buffers.
+[ddmrp_adjustment_matrix](ddmrp_adjustment_matrix/) | 20.0.1.0.0 | <a href='https://github.com/JordiBForgeFlow'><img src='https://github.com/JordiBForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='JordiBForgeFlow'/></a> <a href='https://github.com/LoisRForgeFlow'><img src='https://github.com/LoisRForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='LoisRForgeFlow'/></a> | Wizard to manage DDMRP Adjustments with a 2D matrix.
 [ddmrp_chatter](ddmrp_chatter/) | 20.0.1.0.0 |  | Adds chatter and activities to stock buffers.
 [ddmrp_coverage_days](ddmrp_coverage_days/) | 20.0.1.0.0 |  | Implements Coverage Days.
 [ddmrp_cron_actions_as_job](ddmrp_cron_actions_as_job/) | 20.0.1.0.0 |  | Run DDMRP Buffer Calculation as jobs
@@ -1626,7 +1631,7 @@ and promote its widespread use.
 
 [![Support the OCA](https://odoo-community.org/readme-banner-image)](https://odoo-community.org/get-involved?utm_source=repo-readme)
 
-# l10n-france
+# French localization
 [![Runboat](https://img.shields.io/badge/runboat-Try%20me-875A7B.png)](https://runboat.odoo-community.org/builds?repo=OCA/l10n-france&target_branch=20.0)
 [![Pre-commit Status](https://github.com/OCA/l10n-france/actions/workflows/pre-commit.yml/badge.svg?branch=20.0)](https://github.com/OCA/l10n-france/actions/workflows/pre-commit.yml?query=branch%3A20.0)
 [![Build Status](https://github.com/OCA/l10n-france/actions/workflows/test.yml/badge.svg?branch=20.0)](https://github.com/OCA/l10n-france/actions/workflows/test.yml?query=branch%3A20.0)
@@ -1635,7 +1640,7 @@ and promote its widespread use.
 
 <!-- /!\ do not modify above this line -->
 
-l10n-france
+Odoo modules for France
 
 <!-- /!\ do not modify below this line -->
 
@@ -1651,6 +1656,7 @@ addon | version | maintainers | summary
 [account_statement_import_fr_cfonb](account_statement_import_fr_cfonb/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Import CFONB bank statements files in Odoo
 [l10n_fr_account_payment_intl_credit_transfer](l10n_fr_account_payment_intl_credit_transfer/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Regulatory reporting codes for ISO 20022 credit transfer files
 [l10n_fr_cog](l10n_fr_cog/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Add Code Officiel Géographique (COG) on countries
+[l10n_fr_das2](l10n_fr_das2/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | DAS2 (France)
 [l10n_fr_department](l10n_fr_department/) | 20.0.1.0.0 | <a href='https://github.com/legalsylvain'><img src='https://github.com/legalsylvain.png' width='32' height='32' style='border-radius:50%;' alt='legalsylvain'/></a> <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Populate Database with French Departments (Départements)
 [l10n_fr_department_oversea](l10n_fr_department_oversea/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Populate Database with overseas French Departments (Départements d'outre-mer)
 [l10n_fr_hr_check_ssnid](l10n_fr_hr_check_ssnid/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Check validity of Social Security Numbers in French companies
@@ -2045,6 +2051,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
+[l10n_es_aeat](l10n_es_aeat/) | 20.0.1.0.0 | <a href='https://github.com/pedrobaeza'><img src='https://github.com/pedrobaeza.png' width='32' height='32' style='border-radius:50%;' alt='pedrobaeza'/></a> | Modulo base para declaraciones de la AEAT
 [l10n_es_bank](l10n_es_bank/) | 20.0.1.0.1 | <a href='https://github.com/carlosdauden'><img src='https://github.com/carlosdauden.png' width='32' height='32' style='border-radius:50%;' alt='carlosdauden'/></a> | Spanish bank entity code on bank accounts, taken from the IBAN
 [l10n_es_partner](l10n_es_partner/) | 20.0.1.1.0 | <a href='https://github.com/pedrobaeza'><img src='https://github.com/pedrobaeza.png' width='32' height='32' style='border-radius:50%;' alt='pedrobaeza'/></a> | Adaptación de los clientes y proveedores para España
 
@@ -2300,6 +2307,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
+[account_move_line_mrp_info](account_move_line_mrp_info/) | 20.0.1.0.0 |  | Account Move Line Mrp Info
 [mrp_multi_level](mrp_multi_level/) | 20.0.1.0.0 | <a href='https://github.com/JordiBForgeFlow'><img src='https://github.com/JordiBForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='JordiBForgeFlow'/></a> <a href='https://github.com/LoisRForgeFlow'><img src='https://github.com/LoisRForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='LoisRForgeFlow'/></a> | Adds an MRP Scheduler
 [mrp_multi_level_estimate](mrp_multi_level_estimate/) | 20.0.1.0.0 | <a href='https://github.com/LoisRForgeFlow'><img src='https://github.com/LoisRForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='LoisRForgeFlow'/></a> | Allows to consider demand estimates using MRP multi level.
 [mrp_production_unique_lot](mrp_production_unique_lot/) | 20.0.1.0.0 |  | Ensures that production lot numbers are unique and cannot be reused in another manufacturing order.
@@ -2511,6 +2519,7 @@ addon | version | maintainers | summary
 [crm_tag_multi_company](crm_tag_multi_company/) | 20.0.1.0.0 |  | This module add multi-company management to crm tag
 [crm_tag_multi_company_sale](crm_tag_multi_company_sale/) | 20.0.1.0.0 |  | Ensure multi-company check in sale order tag ids
 [mail_multicompany](mail_multicompany/) | 20.0.1.0.0 | <a href='https://github.com/luisg123v'><img src='https://github.com/luisg123v.png' width='32' height='32' style='border-radius:50%;' alt='luisg123v'/></a> | Email Gateway Multi company
+[mass_mailing_multi_company](mass_mailing_multi_company/) | 20.0.1.0.0 |  | Adds the company_id field to the models mailing.mailing, mailing.list and mailing.contact
 [partner_category_multi_company](partner_category_multi_company/) | 20.0.1.0.0 |  | This module add multi-company management to partner categories
 [partner_category_multi_company_analytic](partner_category_multi_company_analytic/) | 20.0.1.0.0 |  | Multi-company check in Partner categories
 [partner_multi_company](partner_multi_company/) | 20.0.1.0.0 |  | Select individually the partner visibility on each company
@@ -2563,9 +2572,9 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[attribute_set](attribute_set/) | 20.0.1.0.1 |  | Attribute Set
-[pim](pim/) | 20.0.1.0.0 |  | Product Information Management
-[product_attribute_set](product_attribute_set/) | 20.0.1.0.0 |  | Product Attribute Set
+[attribute_set](attribute_set/) | 20.0.1.0.2 |  | Attribute Set
+[pim](pim/) | 20.0.1.0.1 |  | Product Information Management
+[product_attribute_set](product_attribute_set/) | 20.0.1.0.1 |  | Product Attribute Set
 
 [//]: # (end addons)
 
@@ -2882,13 +2891,17 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [product_supplierinfo_purchase_contact](product_supplierinfo_purchase_contact/) | 20.0.1.0.0 | <a href='https://github.com/victoralmau'><img src='https://github.com/victoralmau.png' width='32' height='32' style='border-radius:50%;' alt='victoralmau'/></a> <a href='https://github.com/carlosdauden'><img src='https://github.com/carlosdauden.png' width='32' height='32' style='border-radius:50%;' alt='carlosdauden'/></a> | Add Purchase Contact in product supplier info
+[purchase_advance_payment](purchase_advance_payment/) | 20.0.1.0.0 | <a href='https://github.com/LoisRForgeFlow'><img src='https://github.com/LoisRForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='LoisRForgeFlow'/></a> | Allow to add advance payments on purchase orders
 [purchase_all_shipments](purchase_all_shipments/) | 20.0.1.0.0 |  | Purchase All Shipments
+[purchase_line_reassign](purchase_line_reassign/) | 20.0.1.0.0 |  | Purchase Line Reassign
 [purchase_lot](purchase_lot/) | 20.0.1.0.0 | <a href='https://github.com/florian-dacosta'><img src='https://github.com/florian-dacosta.png' width='32' height='32' style='border-radius:50%;' alt='florian-dacosta'/></a> | Purchase Lot
 [purchase_manual_delivery](purchase_manual_delivery/) | 20.0.1.0.0 |  | Create purchase receipts manually instead of on confirmation
+[purchase_open_qty](purchase_open_qty/) | 20.0.1.0.0 |  | Allows to identify the purchase orders that have quantities pending to invoice or to receive.
 [purchase_order_internal_note](purchase_order_internal_note/) | 20.0.1.0.0 |  | Adds an internal note to purchase orders, not printed in reports
 [purchase_order_line_menu](purchase_order_line_menu/) | 20.0.1.0.1 |  | Adds Purchase Order Lines Menu
 [purchase_order_line_price_unit_digits](purchase_order_line_price_unit_digits/) | 20.0.1.0.1 | <a href='https://github.com/chienandalu'><img src='https://github.com/chienandalu.png' width='32' height='32' style='border-radius:50%;' alt='chienandalu'/></a> <a href='https://github.com/rafaelbn'><img src='https://github.com/rafaelbn.png' width='32' height='32' style='border-radius:50%;' alt='rafaelbn'/></a> | Legacy digits visualization for price unit
 [purchase_order_uninvoiced_amount](purchase_order_uninvoiced_amount/) | 20.0.1.0.0 |  | Purchase Order Univoiced Amount
+[purchase_uom_discrete](purchase_uom_discrete/) | 20.0.1.0.0 |  | Round discrete purchase quantities up to whole numbers
 
 [//]: # (end addons)
 
@@ -3205,6 +3218,7 @@ addon | version | maintainers | summary
 [sale_multi_template_application](sale_multi_template_application/) | 20.0.1.0.0 |  | Sale multi template application
 [sale_order_archive](sale_order_archive/) | 20.0.1.0.0 |  | Archive Sale Orders
 [sale_order_line_menu](sale_order_line_menu/) | 20.0.1.0.0 |  | Adds a Sale Order Lines Menu
+[sale_order_line_no_print](sale_order_line_no_print/) | 20.0.1.0.0 | <a href='https://github.com/chienandalu'><img src='https://github.com/chienandalu.png' width='32' height='32' style='border-radius:50%;' alt='chienandalu'/></a> <a href='https://github.com/rafaelbn'><img src='https://github.com/rafaelbn.png' width='32' height='32' style='border-radius:50%;' alt='rafaelbn'/></a> | Hide order lines in reports
 [sale_order_split_strategy](sale_order_split_strategy/) | 20.0.1.0.0 | <a href='https://github.com/grindtildeath'><img src='https://github.com/grindtildeath.png' width='32' height='32' style='border-radius:50%;' alt='grindtildeath'/></a> | Define strategies to split sales orders
 [sale_order_type](sale_order_type/) | 20.0.1.0.0 |  | Sale Order Type
 [sale_partner_delay](sale_partner_delay/) | 20.0.1.0.0 |  | Add customer-specific delivery lead time
@@ -3415,6 +3429,7 @@ addon | version | maintainers | summary
 [base_cron_exclusion](base_cron_exclusion/) | 20.0.1.0.0 | <a href='https://github.com/LoisRForgeFlow'><img src='https://github.com/LoisRForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='LoisRForgeFlow'/></a> | Allow you to select scheduled actions that should not run simultaneously.
 [base_view_inheritance_extension](base_view_inheritance_extension/) | 20.0.1.0.0 | <a href='https://github.com/hbrunn'><img src='https://github.com/hbrunn.png' width='32' height='32' style='border-radius:50%;' alt='hbrunn'/></a> | Adds more operators for view inheritance
 [scheduler_error_mailer](scheduler_error_mailer/) | 20.0.1.0.0 |  | Scheduler Error Mailer
+[sentry](sentry/) | 20.0.1.0.0 | <a href='https://github.com/barsi'><img src='https://github.com/barsi.png' width='32' height='32' style='border-radius:50%;' alt='barsi'/></a> <a href='https://github.com/naglis'><img src='https://github.com/naglis.png' width='32' height='32' style='border-radius:50%;' alt='naglis'/></a> <a href='https://github.com/versada'><img src='https://github.com/versada.png' width='32' height='32' style='border-radius:50%;' alt='versada'/></a> <a href='https://github.com/moylop260'><img src='https://github.com/moylop260.png' width='32' height='32' style='border-radius:50%;' alt='moylop260'/></a> <a href='https://github.com/fernandahf'><img src='https://github.com/fernandahf.png' width='32' height='32' style='border-radius:50%;' alt='fernandahf'/></a> | Report Odoo errors to Sentry
 [tracking_manager](tracking_manager/) | 20.0.1.0.0 | <a href='https://github.com/Kev-Roche'><img src='https://github.com/Kev-Roche.png' width='32' height='32' style='border-radius:50%;' alt='Kev-Roche'/></a> <a href='https://github.com/sebastienbeau'><img src='https://github.com/sebastienbeau.png' width='32' height='32' style='border-radius:50%;' alt='sebastienbeau'/></a> | This module tracks all fields of a model, including one2many and many2many ones.
 [upgrade_analysis](upgrade_analysis/) | 20.0.1.1.0 | <a href='https://github.com/StefanRijnhart'><img src='https://github.com/StefanRijnhart.png' width='32' height='32' style='border-radius:50%;' alt='StefanRijnhart'/></a> <a href='https://github.com/legalsylvain'><img src='https://github.com/legalsylvain.png' width='32' height='32' style='border-radius:50%;' alt='legalsylvain'/></a> <a href='https://github.com/hbrunn'><img src='https://github.com/hbrunn.png' width='32' height='32' style='border-radius:50%;' alt='hbrunn'/></a> | Performs a difference analysis between modules installed on two different Odoo instances
 
@@ -3716,6 +3731,7 @@ addon | version | maintainers | summary
 --- | --- | --- | ---
 [stock_demand_estimate](stock_demand_estimate/) | 20.0.1.0.0 |  | Allows to create demand estimates.
 [stock_location_position](stock_location_position/) | 20.0.1.0.0 |  | Add coordinate attributes on stock location.
+[stock_picking_show_linked](stock_picking_show_linked/) | 20.0.1.0.0 |  | Access related pickings of chained routes from the picking view
 [stock_warehouse_calendar](stock_warehouse_calendar/) | 20.0.1.0.0 | <a href='https://github.com/JordiBForgeFlow'><img src='https://github.com/JordiBForgeFlow.png' width='32' height='32' style='border-radius:50%;' alt='JordiBForgeFlow'/></a> | Adds a calendar to the Warehouse
 [stock_warehouse_out_pull](stock_warehouse_out_pull/) | 20.0.1.0.0 | <a href='https://github.com/sebalix'><img src='https://github.com/sebalix.png' width='32' height='32' style='border-radius:50%;' alt='sebalix'/></a> | Restore delivery pull rules as in Odoo <= 17.0
 
