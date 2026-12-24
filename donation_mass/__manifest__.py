@@ -4,14 +4,14 @@
 
 {
     "name": "Donation Mass",
-    "version": "18.0.1.0.0",
+    "version": "18.0.1.1.0",
     "category": "Religion",
     "license": "AGPL-3",
     "summary": "Manage Mass",
     "author": "Barroux Abbey, Akretion, Odoo Community Association (OCA)",
     "maintainers": ["alexis-via"],
     "website": "https://github.com/OCA/vertical-abbey",
-    "depends": ["donation"],
+    "depends": ["donation", "web_timeline"],
     "data": [
         "security/mass_security.xml",
         "security/ir.model.access.csv",
