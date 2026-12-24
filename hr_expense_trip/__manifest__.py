@@ -3,10 +3,11 @@
 
 {
     "name": "Expense Trip",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.2",
     "category": "Human Resources",
     "author": "Odoo Community Association (OCA)",
     "maintainers": ["CRogos"],
+    "development_status": "Beta",
     "summary": "Add trip management to HR Expenses",
     "license": "LGPL-3",
     "website": "https://github.com/OCA/hr-expense",
