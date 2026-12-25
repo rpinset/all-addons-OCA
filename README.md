@@ -1,9 +1,9 @@
 # all-addons-OCA — branch `18.0`
 
-Last build: **2026-12-24 01:30 UTC** (elapsed 147s)
+Last build: **2026-12-25 10:55 UTC** (elapsed 172s)
 
 - Repos integrated: **161**
-- Canonical modules: **3249**
+- Canonical modules: **3250**
 - Duplicate module names: **0**
 - Skipped repos (no branch / no module): **109**
 
@@ -16,7 +16,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 147s)
 | [account-budgeting](https://github.com/OCA/account-budgeting) | 1 | fe504e3 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
 | [account-closing](https://github.com/OCA/account-closing) | 8 | 61b675b 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
 | [account-financial-reporting](https://github.com/OCA/account-financial-reporting) | 8 | d6507fe 2026-12-22 OCA-git-bot [BOT] post-merge updates |
-| [account-financial-tools](https://github.com/OCA/account-financial-tools) | 41 | 87650ec 2026-12-21 mymage Translated using Weblate (Italian) |
+| [account-financial-tools](https://github.com/OCA/account-financial-tools) | 41 | 1134506 2026-12-24 Guillaume Masson Translated using Weblate (French) |
 | [account-fiscal-rule](https://github.com/OCA/account-fiscal-rule) | 15 | 2af74bf 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
 | [account-invoice-reporting](https://github.com/OCA/account-invoice-reporting) | 17 | 2f51ea6 2026-12-16 OCA-git-bot [BOT] post-merge updates |
 | [account-invoicing](https://github.com/OCA/account-invoicing) | 79 | 44f932c 2026-12-16 OCA-git-bot [BOT] post-merge updates |
@@ -43,7 +43,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 147s)
 | [credit-control](https://github.com/OCA/credit-control) | 15 | fb6e52c 2026-12-21 OCA-git-bot [BOT] post-merge updates |
 | [crm](https://github.com/OCA/crm) | 31 | fe62d83 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
 | [crowdfunding](https://github.com/OCA/crowdfunding) | 4 | a033448 2026-09-25 mymage Translated using Weblate (Italian) |
-| [currency](https://github.com/OCA/currency) | 4 | 07253a7 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
+| [currency](https://github.com/OCA/currency) | 4 | 6a62c40 2026-12-24 Guillaume Masson Translated using Weblate (French) |
 | [data-protection](https://github.com/OCA/data-protection) | 4 | eaaa77d 2026-09-25 mymage Translated using Weblate (Italian) |
 | [ddmrp](https://github.com/OCA/ddmrp) | 20 | 5aee0a9 2026-12-03 OCA-git-bot [BOT] post-merge updates |
 | [delivery-carrier](https://github.com/OCA/delivery-carrier) | 64 | 3d8bc65 2026-12-23 Weblate Update translation files |
@@ -71,11 +71,11 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 147s)
 | [l10n-belgium](https://github.com/OCA/l10n-belgium) | 7 | fd19eb6 2026-11-11 Carlos Dauden Translated using Weblate (Spanish) |
 | [l10n-brazil](https://github.com/OCA/l10n-brazil) | 75 | 81704d8 2026-12-23 OCA-git-bot Merge PR #5921 into 18.0 |
 | [l10n-bulgaria](https://github.com/OCA/l10n-bulgaria) | 10 | 8feac49 2026-07-13 OCA-git-bot [BOT] add or update setup/_metapackage |
-| [l10n-chile](https://github.com/OCA/l10n-chile) | 2 | 62e97e1 2026-12-23 OCA-git-bot [BOT] post-merge updates |
+| [l10n-chile](https://github.com/OCA/l10n-chile) | 2 | d8403db 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [l10n-colombia](https://github.com/OCA/l10n-colombia) | 8 | fbaf04a 2026-09-04 OCA-git-bot [BOT] add or update setup/_metapackage |
 | [l10n-ecuador](https://github.com/OCA/l10n-ecuador) | 1 | 3315e32 2025-10-24 OCA-git-bot [BOT] post-merge updates |
 | [l10n-finland](https://github.com/OCA/l10n-finland) | 9 | d874904 2026-08-21 Jarmo Kortetjärvi Merge pull request #111 from goodahead/18.0-connector_apix-response-status-text |
-| [l10n-france](https://github.com/OCA/l10n-france) | 33 | 457b62e 2026-12-14 Guillaume Masson Translated using Weblate (French) |
+| [l10n-france](https://github.com/OCA/l10n-france) | 33 | a39b59b 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [l10n-germany](https://github.com/OCA/l10n-germany) | 15 | 6894b8c 2026-12-21 OCA-git-bot [BOT] post-merge updates |
 | [l10n-iran](https://github.com/OCA/l10n-iran) | 1 | 46e51b7 2025-04-15 OCA-git-bot Merge PR #44 into 18.0 |
 | [l10n-italy](https://github.com/OCA/l10n-italy) | 42 | 7337dbb 2026-12-11 mymage Translated using Weblate (Italian) |
@@ -85,7 +85,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 147s)
 | [l10n-paraguay](https://github.com/OCA/l10n-paraguay) | 11 | e4aa2d1 2026-12-16 Luis Felipe Miléo [DOC] README: link to the community WhatsApp group (#179) |
 | [l10n-portugal](https://github.com/OCA/l10n-portugal) | 7 | f2aa401 2026-08-24 Weblate Update translation files |
 | [l10n-romania](https://github.com/OCA/l10n-romania) | 35 | c3bf567 2026-11-25 mymage Translated using Weblate (Italian) |
-| [l10n-spain](https://github.com/OCA/l10n-spain) | 68 | 755eea1 2026-12-22 OCA-git-bot [BOT] post-merge updates |
+| [l10n-spain](https://github.com/OCA/l10n-spain) | 69 | 162a920 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [l10n-switzerland](https://github.com/OCA/l10n-switzerland) | 9 | f3f39f8 2026-09-07 OCA-git-bot [BOT] post-merge updates |
 | [l10n-thailand](https://github.com/OCA/l10n-thailand) | 15 | 92c0034 2026-11-23 OCA-git-bot [BOT] post-merge updates |
 | [l10n-ukraine](https://github.com/OCA/l10n-ukraine) | 3 | 07ff539 2026-12-09 OCA-git-bot [BOT] post-merge updates |
@@ -100,7 +100,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 147s)
 | [mass-mailing](https://github.com/OCA/mass-mailing) | 6 | 2e297b6 2026-12-12 Matjaz Mozetic Translated using Weblate (Slovenian) |
 | [mis-builder](https://github.com/OCA/mis-builder) | 3 | 5feb7d4 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
 | [module-composition-analysis](https://github.com/OCA/module-composition-analysis) | 5 | 844e87f 2026-11-23 mymage Translated using Weblate (Italian) |
-| [multi-company](https://github.com/OCA/multi-company) | 32 | 3aebb2e 2026-12-12 Matjaz Mozetic Translated using Weblate (Slovenian) |
+| [multi-company](https://github.com/OCA/multi-company) | 32 | daf7bd2 2026-12-24 Guillaume Masson Translated using Weblate (French) |
 | [oca-custom](https://github.com/OCA/oca-custom) | 10 | 940c1f5 2026-12-21 OCA-git-bot [UPD] README.rst |
 | [oca-demo](https://github.com/OCA/oca-demo) | 1 | 0fd1c9e 2026-11-14 OCA-git-bot [BOT] post-merge updates |
 | [odoo-pim](https://github.com/OCA/odoo-pim) | 4 | d08680c 2026-12-14 OCA-git-bot [BOT] post-merge updates |
@@ -132,7 +132,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 147s)
 | [sale-reporting](https://github.com/OCA/sale-reporting) | 19 | 5b2e96f 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
 | [sale-workflow](https://github.com/OCA/sale-workflow) | 183 | 6bf61c5 2026-12-23 Weblate Update translation files |
 | [search-engine](https://github.com/OCA/search-engine) | 7 | 9fef6a3 2026-12-08 mymage Translated using Weblate (Italian) |
-| [server-auth](https://github.com/OCA/server-auth) | 27 | 337dcd6 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
+| [server-auth](https://github.com/OCA/server-auth) | 27 | d1a6d5b 2026-12-24 Guillaume Masson Translated using Weblate (French) |
 | [server-backend](https://github.com/OCA/server-backend) | 19 | b80c0e6 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
 | [server-brand](https://github.com/OCA/server-brand) | 3 | c735afc 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
 | [server-env](https://github.com/OCA/server-env) | 7 | 40350d9 2026-12-21 mymage Translated using Weblate (Italian) |
@@ -140,7 +140,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 147s)
 | [server-ux](https://github.com/OCA/server-ux) | 36 | 2c17d71 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
 | [shift-planning](https://github.com/OCA/shift-planning) | 2 | 6c44585 2026-11-02 mymage Translated using Weblate (Italian) |
 | [shopfloor-app](https://github.com/OCA/shopfloor-app) | 8 | 64bb67b 2026-12-08 mymage Translated using Weblate (Italian) |
-| [sign](https://github.com/OCA/sign) | 5 | d951923 2026-12-09 mymage Translated using Weblate (Italian) |
+| [sign](https://github.com/OCA/sign) | 5 | 3d060e2 2026-12-24 Weblate Update translation files |
 | [social](https://github.com/OCA/social) | 29 | 08319dc 2026-12-23 OCA-git-bot [BOT] post-merge updates |
 | [spreadsheet](https://github.com/OCA/spreadsheet) | 5 | 0fc9648 2026-10-30 mymage Translated using Weblate (Italian) |
 | [stock-logistics-availability](https://github.com/OCA/stock-logistics-availability) | 8 | 54e3f13 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
@@ -155,7 +155,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 147s)
 | [stock-logistics-shopfloor](https://github.com/OCA/stock-logistics-shopfloor) | 25 | b2f5211 2026-12-02 mymage Translated using Weblate (Italian) |
 | [stock-logistics-tracking](https://github.com/OCA/stock-logistics-tracking) | 4 | 0392600 2026-08-11 Matjaz Mozetic Translated using Weblate (Slovenian) |
 | [stock-logistics-transport](https://github.com/OCA/stock-logistics-transport) | 8 | a2cbdc7 2026-12-15 Pablo Castelo Translated using Weblate (Galician) |
-| [stock-logistics-warehouse](https://github.com/OCA/stock-logistics-warehouse) | 87 | c22372f 2026-12-21 mymage Translated using Weblate (Italian) |
+| [stock-logistics-warehouse](https://github.com/OCA/stock-logistics-warehouse) | 87 | 4544851 2026-12-24 Guillaume Masson Translated using Weblate (French) |
 | [stock-logistics-workflow](https://github.com/OCA/stock-logistics-workflow) | 120 | d198f0f 2026-12-18 Matjaz Mozetic Translated using Weblate (Slovenian) |
 | [stock-weighing](https://github.com/OCA/stock-weighing) | 15 | 6dca281 2026-11-27 mymage Translated using Weblate (Italian) |
 | [storage](https://github.com/OCA/storage) | 36 | f1390ad 2026-12-23 OCA-git-bot [BOT] post-merge updates |
