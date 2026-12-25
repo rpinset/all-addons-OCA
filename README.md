@@ -1,9 +1,9 @@
 # all-addons-OCA — branch `16.0`
 
-Last build: **2026-12-24 01:27 UTC** (elapsed 121s)
+Last build: **2026-12-25 10:50 UTC** (elapsed 154s)
 
 - Repos integrated: **144**
-- Canonical modules: **3195**
+- Canonical modules: **3196**
 - Duplicate module names: **0**
 - Skipped repos (no branch / no module): **126**
 
@@ -67,9 +67,9 @@ Last build: **2026-12-24 01:27 UTC** (elapsed 121s)
 | [knowledge](https://github.com/OCA/knowledge) | 14 | 16350dc 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
 | [l10n-argentina](https://github.com/OCA/l10n-argentina) | 3 | f84edfa 2026-10-03 OCA-git-bot Merge PR #104 into 16.0 |
 | [l10n-belgium](https://github.com/OCA/l10n-belgium) | 13 | 7d743d8 2026-04-09 Weblate Update translation files |
-| [l10n-brazil](https://github.com/OCA/l10n-brazil) | 79 | 90eb67e 2026-12-23 OCA-git-bot [BOT] post-merge updates |
+| [l10n-brazil](https://github.com/OCA/l10n-brazil) | 80 | c27f822 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [l10n-croatia](https://github.com/OCA/l10n-croatia) | 5 | a3e16a7 2025-02-02 oca-git-bot [IMP] update dotfiles |
-| [l10n-france](https://github.com/OCA/l10n-france) | 31 | b861aac 2026-12-14 OCA-git-bot [BOT] post-merge updates |
+| [l10n-france](https://github.com/OCA/l10n-france) | 31 | e817bab 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [l10n-germany](https://github.com/OCA/l10n-germany) | 4 | eb4bfc9 2026-12-01 OCA-git-bot Merge PR #282 into 16.0 |
 | [l10n-indonesia](https://github.com/OCA/l10n-indonesia) | 1 | 4f5e087 2026-04-16 OCA-git-bot [BOT] post-merge updates |
 | [l10n-iran](https://github.com/OCA/l10n-iran) | 3 | eec4387 2025-02-02 oca-git-bot [IMP] update dotfiles |
@@ -81,7 +81,7 @@ Last build: **2026-12-24 01:27 UTC** (elapsed 121s)
 | [l10n-poland](https://github.com/OCA/l10n-poland) | 1 | f30f132 2025-02-02 oca-git-bot [IMP] update dotfiles |
 | [l10n-portugal](https://github.com/OCA/l10n-portugal) | 4 | 2bc0e57 2026-04-28 Daniel Duque Translated using Weblate (Spanish) |
 | [l10n-romania](https://github.com/OCA/l10n-romania) | 40 | 4ce2996 2026-03-15 OCA-git-bot [UPD] README.rst |
-| [l10n-spain](https://github.com/OCA/l10n-spain) | 77 | 0df9952 2026-12-21 OCA-git-bot [BOT] post-merge updates |
+| [l10n-spain](https://github.com/OCA/l10n-spain) | 77 | cd21d69 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [l10n-switzerland](https://github.com/OCA/l10n-switzerland) | 9 | f6a33fd 2026-07-01 Weblate Update translation files |
 | [l10n-thailand](https://github.com/OCA/l10n-thailand) | 19 | 0b7b078 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [l10n-usa](https://github.com/OCA/l10n-usa) | 8 | 39100d5 2025-11-18 OCA-git-bot [BOT] post-merge updates |
@@ -120,7 +120,7 @@ Last build: **2026-12-24 01:27 UTC** (elapsed 121s)
 | [sale-prebook](https://github.com/OCA/sale-prebook) | 4 | cd3ee8d 2026-12-10 mymage Translated using Weblate (Italian) |
 | [sale-promotion](https://github.com/OCA/sale-promotion) | 25 | 73b5d53 2026-12-14 OCA-git-bot [BOT] post-merge updates |
 | [sale-reporting](https://github.com/OCA/sale-reporting) | 22 | d686e69 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
-| [sale-workflow](https://github.com/OCA/sale-workflow) | 157 | 547d167 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
+| [sale-workflow](https://github.com/OCA/sale-workflow) | 157 | d81acb5 2026-12-24 Sylvain LE GAL Translated using Weblate (French) |
 | [search-engine](https://github.com/OCA/search-engine) | 7 | 488112c 2026-12-08 mymage Translated using Weblate (Italian) |
 | [server-auth](https://github.com/OCA/server-auth) | 29 | 0ffd908 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
 | [server-backend](https://github.com/OCA/server-backend) | 18 | 0e979f2 2026-12-14 Pablo Castelo Translated using Weblate (Galician) |
