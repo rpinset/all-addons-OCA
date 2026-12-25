@@ -1,9 +1,9 @@
 # all-addons-OCA — branch `19.0`
 
-Last build: **2026-12-24 01:30 UTC** (elapsed 72s)
+Last build: **2026-12-25 10:54 UTC** (elapsed 100s)
 
 - Repos integrated: **136**
-- Canonical modules: **1765**
+- Canonical modules: **1767**
 - Duplicate module names: **0**
 - Skipped repos (no branch / no module): **134**
 
@@ -19,7 +19,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 72s)
 | [account-financial-tools](https://github.com/OCA/account-financial-tools) | 25 | 82487e5 2026-12-21 Weblate Update translation files |
 | [account-fiscal-rule](https://github.com/OCA/account-fiscal-rule) | 5 | c4f702b 2026-12-02 OCA-git-bot [BOT] post-merge updates |
 | [account-invoice-reporting](https://github.com/OCA/account-invoice-reporting) | 8 | fea7e27 2026-12-21 mymage Translated using Weblate (Italian) |
-| [account-invoicing](https://github.com/OCA/account-invoicing) | 42 | 0f42eba 2026-12-22 OCA-git-bot [BOT] post-merge updates |
+| [account-invoicing](https://github.com/OCA/account-invoicing) | 43 | 793ccb2 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [account-payment](https://github.com/OCA/account-payment) | 10 | 12a3d1d 2026-12-06 Pedro M. Baeza Merge pull request #1022 from OCA/renovate/19.0-git+https-github.com-oca-oca-addons-repo-template-1.x |
 | [account-reconcile](https://github.com/OCA/account-reconcile) | 4 | 3878aff 2026-12-11 OCA-git-bot [BOT] post-merge updates |
 | [agreement](https://github.com/OCA/agreement) | 5 | 24867fb 2026-11-24 OCA-git-bot [BOT] post-merge updates |
@@ -69,7 +69,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 72s)
 | [l10n-colombia](https://github.com/OCA/l10n-colombia) | 3 | 00cf6ed 2026-04-03 oca-ci [UPD] Update l10n_co_electronic_invoice_self.pot |
 | [l10n-ecuador](https://github.com/OCA/l10n-ecuador) | 3 | fcafa7d 2026-11-14 OCA-git-bot [BOT] post-merge updates |
 | [l10n-finland](https://github.com/OCA/l10n-finland) | 5 | b83a1cc 2026-12-23 Jarmo Kortetjärvi Merge pull request #136 from tawasta/19.0-account_edi_finvoice_order_source |
-| [l10n-france](https://github.com/OCA/l10n-france) | 14 | 5647885 2026-11-11 Carlos Dauden Translated using Weblate (Spanish) |
+| [l10n-france](https://github.com/OCA/l10n-france) | 14 | 57004a3 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [l10n-germany](https://github.com/OCA/l10n-germany) | 7 | cca41d8 2026-11-25 OCA-git-bot Merge PR #270 into 19.0 |
 | [l10n-iran](https://github.com/OCA/l10n-iran) | 2 | 12ef5af 2026-05-09 OCA-git-bot [BOT] post-merge updates |
 | [l10n-italy](https://github.com/OCA/l10n-italy) | 18 | 4a80cd5 2026-12-14 OCA-git-bot [BOT] post-merge updates |
@@ -84,7 +84,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 72s)
 | [l10n-switzerland](https://github.com/OCA/l10n-switzerland) | 3 | cbb0b53 2026-12-07 OCA-git-bot [BOT] post-merge updates |
 | [l10n-thailand](https://github.com/OCA/l10n-thailand) | 5 | a5cc1dc 2026-11-14 OCA-git-bot [BOT] post-merge updates |
 | [l10n-ukraine](https://github.com/OCA/l10n-ukraine) | 3 | 987ae79 2026-12-20 OCA-git-bot [BOT] post-merge updates |
-| [mail](https://github.com/OCA/mail) | 32 | 35e2240 2026-12-23 OCA-git-bot [BOT] post-merge updates |
+| [mail](https://github.com/OCA/mail) | 32 | 16e7e80 2026-12-25 OCA-git-bot [BOT] post-merge updates |
 | [maintenance](https://github.com/OCA/maintenance) | 25 | 14a5a6b 2026-12-04 OCA-git-bot [BOT] post-merge updates |
 | [management-system](https://github.com/OCA/management-system) | 26 | f99470a 2026-11-25 mymage Translated using Weblate (Italian) |
 | [manufacture](https://github.com/OCA/manufacture) | 34 | 6d35f74 2026-12-21 OCA-git-bot [BOT] post-merge updates |
@@ -143,7 +143,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 72s)
 | [timesheet](https://github.com/OCA/timesheet) | 20 | 24ded29 2026-12-16 OCA-git-bot [BOT] post-merge updates |
 | [vertical-association](https://github.com/OCA/vertical-association) | 7 | a36cce3 2026-11-15 mymage Translated using Weblate (Italian) |
 | [vertical-hotel](https://github.com/OCA/vertical-hotel) | 6 | 5094008 2026-11-15 mymage Translated using Weblate (Italian) |
-| [web](https://github.com/OCA/web) | 42 | 85b003b 2026-12-23 OCA-git-bot [BOT] post-merge updates |
+| [web](https://github.com/OCA/web) | 43 | 76e8b59 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [web-api](https://github.com/OCA/web-api) | 6 | b2426bf 2026-12-14 Weblate Update translation files |
 | [website](https://github.com/OCA/website) | 9 | 49a7253 2026-12-16 Bosd Translated using Weblate (Dutch) |
 | [website-cms](https://github.com/OCA/website-cms) | 4 | 96c9d49 2026-10-20 Simone Orsi Update copier config |
