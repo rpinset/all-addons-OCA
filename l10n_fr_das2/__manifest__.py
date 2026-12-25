@@ -4,7 +4,7 @@
 
 {
     "name": "DAS2",
-    "version": "17.0.3.0.0",
+    "version": "17.0.3.1.0",
     "category": "Invoicing Management",
     "license": "AGPL-3",
     "summary": "DAS2 (France)",
@@ -16,7 +16,7 @@
         "l10n_fr_cog",
     ],
     "external_dependencies": {
-        "python": ["stdnum", "pyfrdas2>=0.10"],
+        "python": ["stdnum", "pyfrdas2>=0.11"],
     },
     "data": [
         "security/das2_security.xml",
