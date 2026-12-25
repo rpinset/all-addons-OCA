@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `20.0`
 
-Last build: **2026-12-24 01:30 UTC** (elapsed 69s)
+Last build: **2026-12-25 10:58 UTC** (elapsed 127s)
 
 - Repos integrated: **77**
 - Canonical modules: **423**
@@ -43,7 +43,7 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 69s)
 | [l10n-brazil](https://github.com/OCA/l10n-brazil) | 7 | d7ca9c7 2026-12-19 Weblate Update translation files |
 | [l10n-colombia](https://github.com/OCA/l10n-colombia) | 2 | 5a987f8 2026-12-20 oca-ci [UPD] Update l10n_co_electronic_invoice_self.pot |
 | [l10n-finland](https://github.com/OCA/l10n-finland) | 2 | e70abc4 2026-12-10 Jarmo Kortetjärvi Merge pull request #134 from ahkio/20.0-fw-l10n_fi_edicode-import-operator |
-| [l10n-france](https://github.com/OCA/l10n-france) | 10 | 5ef3789 2026-12-23 oca-ci [UPD] Update l10n_fr_das2.pot |
+| [l10n-france](https://github.com/OCA/l10n-france) | 10 | 226a7e2 2026-12-24 oca-ci [UPD] Update l10n_fr_das2.pot |
 | [l10n-iran](https://github.com/OCA/l10n-iran) | 2 | dc41479 2026-10-16 OCA-git-bot [BOT] post-merge updates |
 | [l10n-japan](https://github.com/OCA/l10n-japan) | 7 | b49a796 2026-12-12 oca-ci [UPD] Update l10n_jp_kana_hr_employee_name.pot |
 | [l10n-macedonia](https://github.com/OCA/l10n-macedonia) | 1 | 874b4f1 2026-12-12 oca-ci [UPD] Update l10n_mk_currency_rate_update.pot |
@@ -87,5 +87,5 @@ Last build: **2026-12-24 01:30 UTC** (elapsed 69s)
 | [storage](https://github.com/OCA/storage) | 25 | 2d7e37b 2026-12-02 mymage chore(l10n): update Italian translation |
 | [tier-validation](https://github.com/OCA/tier-validation) | 5 | 6818b2d 2026-12-19 oca-ci [UPD] Update base_tier_validation_board.pot |
 | [timesheet](https://github.com/OCA/timesheet) | 8 | ac985a0 2026-12-17 oca-ci [UPD] Update hr_timesheet_time_control.pot |
-| [web](https://github.com/OCA/web) | 19 | 0f357fb 2026-12-21 mymage Translated using Weblate (Italian) |
+| [web](https://github.com/OCA/web) | 19 | 5d0f62b 2026-12-24 Weblate Update translation files |
 
