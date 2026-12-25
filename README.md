@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `14.0`
 
-Last build: **2026-12-24 01:24 UTC** (elapsed 137s)
+Last build: **2026-12-25 10:45 UTC** (elapsed 171s)
 
 - Repos integrated: **140**
 - Canonical modules: **2918**
@@ -71,7 +71,7 @@ Last build: **2026-12-24 01:24 UTC** (elapsed 137s)
 | [l10n-estonia](https://github.com/OCA/l10n-estonia) | 2 | 3c47a80 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [l10n-ethiopia](https://github.com/OCA/l10n-ethiopia) | 13 | 3e6d71b 2026-06-19 OCA-git-bot [ADD] setup.py |
 | [l10n-finland](https://github.com/OCA/l10n-finland) | 5 | 4fc25e3 2025-02-02 oca-git-bot [IMP] update dotfiles |
-| [l10n-france](https://github.com/OCA/l10n-france) | 31 | 062e536 2026-11-18 OCA-git-bot [BOT] post-merge updates |
+| [l10n-france](https://github.com/OCA/l10n-france) | 31 | 8bae1a1 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [l10n-germany](https://github.com/OCA/l10n-germany) | 11 | d64b515 2025-07-30 OCA-git-bot [BOT] post-merge updates |
 | [l10n-iran](https://github.com/OCA/l10n-iran) | 4 | b3d811c 2025-02-02 oca-git-bot [IMP] update dotfiles |
 | [l10n-italy](https://github.com/OCA/l10n-italy) | 89 | 1f4b362 2026-12-02 mymage Translated using Weblate (Italian) |
