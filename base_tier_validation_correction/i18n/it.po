@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-11-18 12:46+0000\n"
+"PO-Revision-Date: 2026-12-26 16:21+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -26,6 +26,12 @@ msgid ""
 "dates\n"
 "                you schedule."
 msgstr ""
+"Una correzione trova i documenti con revisioni in attesa o in sospeso,\n"
+"                ad esempio quelli di un collega che ha lasciato, e assegna "
+"loro nuovi\n"
+"                revisori. Può essere applicata e annullata manualmente "
+"oppure alle date\n"
+"                pianificate."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_needaction
@@ -168,7 +174,7 @@ msgstr "Dettagli correzioni"
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__correction_state
 msgid "Correction Status"
-msgstr ""
+msgstr "Stato correzione"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__correction_type
@@ -205,7 +211,7 @@ msgstr "Creato il"
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "Current Reviewer(s)"
-msgstr ""
+msgstr "Revisore(i) attuale(i)"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__name
@@ -224,7 +230,7 @@ msgstr "Nome visualizzato"
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_item_view_form
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "Document"
-msgstr ""
+msgstr "Documento"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__document_domain
@@ -241,7 +247,7 @@ msgstr "Bozza"
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "Find documents with open reviews"
-msgstr ""
+msgstr "Trova documenti con revisioni aperte"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__old_reviewer_ids
@@ -271,6 +277,9 @@ msgid ""
 "                <em>Change Reviewer</em>\n"
 "                button starts a correction for that document."
 msgstr ""
+"Da un documento in revisione, il pulsante\n"
+"                <em>Modifica revisore</em>\n"
+"                avvia una correzione per quel documento."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__has_message
@@ -332,7 +341,7 @@ msgstr "Ultimo aggiornamento il"
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "Make Correction"
-msgstr ""
+msgstr "Effettua correzione"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_has_error
@@ -358,12 +367,12 @@ msgstr "Scadenza mia attività"
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_search
 msgid "My Corrections"
-msgstr ""
+msgstr "Le mie correzioni"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "New Reviewer(s)"
-msgstr ""
+msgstr "Nuovo(i) revisore(i)"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__new_reviewer_ids
@@ -393,7 +402,7 @@ msgstr "Numero di azioni"
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__document_count
 msgid "Number of Documents"
-msgstr ""
+msgstr "Numero di documenti"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__message_has_error_counter
@@ -428,7 +437,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_item_view_form
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "Open Document"
-msgstr ""
+msgstr "Apri documento"
 
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
@@ -436,6 +445,8 @@ msgid ""
 "Optional. Leave empty to include every document of this model\n"
 "                            with a review that is waiting or pending."
 msgstr ""
+"Opzionale. Lasciare vuoto per includere ogni documento di questo modello\n"
+"                            con una revisione in attesa o in sospeso."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction__old_reviewer_ids
@@ -462,7 +473,7 @@ msgstr "Riassegna revisore(i)"
 #. module: base_tier_validation_correction
 #: model_terms:ir.actions.act_window,help:base_tier_validation_correction.tier_correction_action
 msgid "Reassign the reviewers of open tier reviews"
-msgstr ""
+msgstr "Riassegna i revisori delle revisioni livello aperte"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction__new_reviewer_ids
@@ -472,7 +483,7 @@ msgstr "Riassegna questi revisori alle revisioni livello del documento trovato"
 #. module: base_tier_validation_correction
 #: model_terms:ir.ui.view,arch_db:base_tier_validation_correction.tier_correction_view_form
 msgid "Reassign to"
-msgstr ""
+msgstr "Riassegna a"
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,field_description:base_tier_validation_correction.field_tier_correction_item__reference
@@ -611,6 +622,8 @@ msgid ""
 "The new reviewers for the documents found. You can still change\n"
 "                            them per document under Correction Details."
 msgstr ""
+"I nuovi revisori per i documenti trovati. È comunque possibile modificarli\n"
+"                            per singolo documento in Dettagli correzioni."
 
 #. module: base_tier_validation_correction
 #: model:ir.model.fields,help:base_tier_validation_correction.field_tier_correction_item__new_reviewer_ids

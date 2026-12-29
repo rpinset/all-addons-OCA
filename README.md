@@ -1,9 +1,9 @@
 # all-addons-OCA — branch `19.0`
 
-Last build: **2026-12-25 10:54 UTC** (elapsed 100s)
+Last build: **2026-12-29 00:06 UTC** (elapsed 75s)
 
 - Repos integrated: **136**
-- Canonical modules: **1767**
+- Canonical modules: **1769**
 - Duplicate module names: **0**
 - Skipped repos (no branch / no module): **134**
 
@@ -15,16 +15,16 @@ Last build: **2026-12-25 10:54 UTC** (elapsed 100s)
 | [account-analytic](https://github.com/OCA/account-analytic) | 20 | a6414c0 2026-11-30 OCA-git-bot [BOT] post-merge updates |
 | [account-budgeting](https://github.com/OCA/account-budgeting) | 1 | 1b8dc8c 2026-12-07 Matjaz Mozetic Translated using Weblate (Slovenian) |
 | [account-closing](https://github.com/OCA/account-closing) | 2 | bfdc7b0 2026-11-20 OCA-git-bot [BOT] post-merge updates |
-| [account-financial-reporting](https://github.com/OCA/account-financial-reporting) | 5 | d3a9a99 2026-12-21 OCA-git-bot [BOT] post-merge updates |
-| [account-financial-tools](https://github.com/OCA/account-financial-tools) | 25 | 82487e5 2026-12-21 Weblate Update translation files |
+| [account-financial-reporting](https://github.com/OCA/account-financial-reporting) | 5 | ffcffbb 2026-12-28 Luis Felipe Miléo Translated using Weblate (Portuguese (Brazil)) |
+| [account-financial-tools](https://github.com/OCA/account-financial-tools) | 25 | a97a42e 2026-12-28 Valaeys Stéphane Translated using Weblate (French) |
 | [account-fiscal-rule](https://github.com/OCA/account-fiscal-rule) | 5 | c4f702b 2026-12-02 OCA-git-bot [BOT] post-merge updates |
-| [account-invoice-reporting](https://github.com/OCA/account-invoice-reporting) | 8 | fea7e27 2026-12-21 mymage Translated using Weblate (Italian) |
-| [account-invoicing](https://github.com/OCA/account-invoicing) | 43 | 793ccb2 2026-12-24 OCA-git-bot [BOT] post-merge updates |
+| [account-invoice-reporting](https://github.com/OCA/account-invoice-reporting) | 8 | aa0f4ec 2026-12-28 Joel Michaud Translated using Weblate (German) |
+| [account-invoicing](https://github.com/OCA/account-invoicing) | 44 | 00d448a 2026-12-28 OCA-git-bot [BOT] post-merge updates |
 | [account-payment](https://github.com/OCA/account-payment) | 10 | 12a3d1d 2026-12-06 Pedro M. Baeza Merge pull request #1022 from OCA/renovate/19.0-git+https-github.com-oca-oca-addons-repo-template-1.x |
 | [account-reconcile](https://github.com/OCA/account-reconcile) | 4 | 3878aff 2026-12-11 OCA-git-bot [BOT] post-merge updates |
-| [agreement](https://github.com/OCA/agreement) | 5 | 24867fb 2026-11-24 OCA-git-bot [BOT] post-merge updates |
-| [ai](https://github.com/OCA/ai) | 6 | 1611c9a 2026-12-14 OCA-git-bot [BOT] post-merge updates |
-| [bank-payment](https://github.com/OCA/bank-payment) | 14 | e146e01 2026-12-23 Weblate Update translation files |
+| [agreement](https://github.com/OCA/agreement) | 5 | 7b0af3a 2026-12-28 Weblate Update translation files |
+| [ai](https://github.com/OCA/ai) | 6 | 48d5a89 2026-12-26 mymage Translated using Weblate (Italian) |
+| [bank-payment](https://github.com/OCA/bank-payment) | 14 | 24e6143 2026-12-26 mymage Translated using Weblate (Italian) |
 | [bank-payment-alternative](https://github.com/OCA/bank-payment-alternative) | 10 | add93d0 2026-12-01 OCA-git-bot Merge PR #94 into 19.0 |
 | [bank-statement-import](https://github.com/OCA/bank-statement-import) | 17 | 07eb946 2026-12-17 OCA-git-bot [BOT] post-merge updates |
 | [brand](https://github.com/OCA/brand) | 13 | 539439c 2026-12-03 OCA-git-bot [BOT] post-merge updates |
@@ -38,27 +38,27 @@ Last build: **2026-12-25 10:54 UTC** (elapsed 100s)
 | [connector-mercadolibre](https://github.com/OCA/connector-mercadolibre) | 3 | 5733be3 2026-12-02 mymage Translated using Weblate (Italian) |
 | [connector-shopify](https://github.com/OCA/connector-shopify) | 4 | a03121d 2026-12-02 mymage Translated using Weblate (Italian) |
 | [connector-telephony](https://github.com/OCA/connector-telephony) | 1 | d2d8f25 2026-10-09 OCA-git-bot [BOT] post-merge updates |
-| [contract](https://github.com/OCA/contract) | 17 | 9f1711c 2026-12-22 Weblate Update translation files |
+| [contract](https://github.com/OCA/contract) | 17 | e42aebe 2026-12-26 mymage Translated using Weblate (Italian) |
 | [credit-control](https://github.com/OCA/credit-control) | 7 | c78edd9 2026-12-21 Pedro M. Baeza Merge pull request #638 from OCA/renovate/19.0-git+https-github.com-oca-oca-addons-repo-template-1.x |
-| [crm](https://github.com/OCA/crm) | 19 | 3dde3fa 2026-12-11 mymage Translated using Weblate (Italian) |
+| [crm](https://github.com/OCA/crm) | 19 | f3394be 2026-12-28 Luis Felipe Miléo Translated using Weblate (Portuguese (Brazil)) |
 | [currency](https://github.com/OCA/currency) | 1 | ec7e095 2026-11-11 leszekszczepkowski Translated using Weblate (Polish) |
 | [data-protection](https://github.com/OCA/data-protection) | 1 | f2b35d1 2026-11-27 Pedro M. Baeza Merge pull request #100 from Tecnativa/19.0-imp-update-dotfiles-v1.48 |
 | [ddmrp](https://github.com/OCA/ddmrp) | 17 | c1556c2 2026-12-03 OCA-git-bot [BOT] post-merge updates |
-| [delivery-carrier](https://github.com/OCA/delivery-carrier) | 27 | bbe2260 2026-12-16 Weblate Update translation files |
+| [delivery-carrier](https://github.com/OCA/delivery-carrier) | 27 | 53ad42f 2026-12-28 mymage Translated using Weblate (Italian) |
 | [dms](https://github.com/OCA/dms) | 1 | d693679 2026-12-15 OCA-git-bot [BOT] post-merge updates |
-| [e-commerce](https://github.com/OCA/e-commerce) | 56 | 8aa8327 2026-12-21 mymage Translated using Weblate (Italian) |
+| [e-commerce](https://github.com/OCA/e-commerce) | 56 | 8bd8626 2026-12-26 mymage Translated using Weblate (Italian) |
 | [e-learning](https://github.com/OCA/e-learning) | 4 | 76efd98 2026-12-07 OCA-git-bot [BOT] post-merge updates |
 | [edi](https://github.com/OCA/edi) | 16 | b05c3a5 2026-12-09 OCA-git-bot [BOT] post-merge updates |
-| [edi-framework](https://github.com/OCA/edi-framework) | 24 | 4438b59 2026-12-21 Weblate Update translation files |
+| [edi-framework](https://github.com/OCA/edi-framework) | 24 | c9afde7 2026-12-26 mymage Translated using Weblate (Italian) |
 | [edi-framework-wms](https://github.com/OCA/edi-framework-wms) | 3 | 2282607 2026-12-18 OCA-git-bot [BOT] post-merge updates |
 | [event](https://github.com/OCA/event) | 20 | 506981d 2026-11-23 OCA-git-bot [BOT] post-merge updates |
 | [field-service](https://github.com/OCA/field-service) | 34 | a24a071 2026-12-09 mymage Translated using Weblate (Italian) |
 | [fleet](https://github.com/OCA/fleet) | 15 | c61073c 2026-11-27 Weblate Update translation files |
 | [geospatial](https://github.com/OCA/geospatial) | 4 | 01b860b 2026-12-08 OCA-git-bot [BOT] post-merge updates |
-| [helpdesk](https://github.com/OCA/helpdesk) | 20 | 89f79b5 2026-12-16 Weblate Update translation files |
-| [hr](https://github.com/OCA/hr) | 14 | 745dbf2 2026-12-16 OCA-git-bot [BOT] post-merge updates |
+| [helpdesk](https://github.com/OCA/helpdesk) | 20 | 8f86e2e 2026-12-26 mymage Translated using Weblate (Italian) |
+| [hr](https://github.com/OCA/hr) | 14 | b81b13b 2026-12-26 OCA-git-bot [BOT] post-merge updates |
 | [hr-attendance](https://github.com/OCA/hr-attendance) | 3 | e2ac93b 2026-12-11 OCA-git-bot [BOT] post-merge updates |
-| [hr-expense](https://github.com/OCA/hr-expense) | 3 | e83f06d 2026-12-22 Weblate Update translation files |
+| [hr-expense](https://github.com/OCA/hr-expense) | 3 | 03f4294 2026-12-26 mymage Translated using Weblate (Italian) |
 | [hr-holidays](https://github.com/OCA/hr-holidays) | 5 | 4eff4c0 2026-12-04 OCA-git-bot [BOT] post-merge updates |
 | [intrastat-extrastat](https://github.com/OCA/intrastat-extrastat) | 7 | caaf18f 2026-11-09 mymage Translated using Weblate (Italian) |
 | [knowledge](https://github.com/OCA/knowledge) | 12 | ac36841 2026-12-06 Pedro M. Baeza Merge pull request #694 from OCA/renovate/19.0-git+https-github.com-oca-oca-addons-repo-template-1.x |
@@ -80,7 +80,7 @@ Last build: **2026-12-25 10:54 UTC** (elapsed 100s)
 | [l10n-poland](https://github.com/OCA/l10n-poland) | 1 | 60418f1 2026-11-11 leszekszczepkowski Translated using Weblate (Polish) |
 | [l10n-portugal](https://github.com/OCA/l10n-portugal) | 4 | 40c3abb 2026-11-21 OCA-git-bot [BOT] post-merge updates |
 | [l10n-romania](https://github.com/OCA/l10n-romania) | 46 | 56e280d 2026-12-08 Weblate Update translation files |
-| [l10n-spain](https://github.com/OCA/l10n-spain) | 37 | 0b79e33 2026-12-23 OCA-git-bot [BOT] post-merge updates |
+| [l10n-spain](https://github.com/OCA/l10n-spain) | 37 | 15396d5 2026-12-28 Pedro M. Baeza Merge pull request #5526 from OCA/renovate/19.0-git+https-github.com-oca-oca-addons-repo-template-1.x |
 | [l10n-switzerland](https://github.com/OCA/l10n-switzerland) | 3 | cbb0b53 2026-12-07 OCA-git-bot [BOT] post-merge updates |
 | [l10n-thailand](https://github.com/OCA/l10n-thailand) | 5 | a5cc1dc 2026-11-14 OCA-git-bot [BOT] post-merge updates |
 | [l10n-ukraine](https://github.com/OCA/l10n-ukraine) | 3 | 987ae79 2026-12-20 OCA-git-bot [BOT] post-merge updates |
@@ -92,22 +92,22 @@ Last build: **2026-12-25 10:54 UTC** (elapsed 100s)
 | [margin-analysis](https://github.com/OCA/margin-analysis) | 5 | b4baa18 2026-12-07 Pedro M. Baeza Merge pull request #292 from Tecnativa/19.0-imp-update-dotfiles-v1.48 |
 | [mass-mailing](https://github.com/OCA/mass-mailing) | 4 | 0dfef78 2026-11-11 leszekszczepkowski Translated using Weblate (Polish) |
 | [mis-builder](https://github.com/OCA/mis-builder) | 3 | ed6414a 2026-12-21 Stéphane Bidoul Merge pull request #825 from acsone/19.0-cla-test |
-| [multi-company](https://github.com/OCA/multi-company) | 16 | 7b80d85 2026-12-17 mymage Added translation using Weblate (Italian) |
+| [multi-company](https://github.com/OCA/multi-company) | 16 | 3617774 2026-12-26 mymage Translated using Weblate (Italian) |
 | [odoo-pim](https://github.com/OCA/odoo-pim) | 5 | a97f140 2026-12-22 OCA-git-bot [BOT] post-merge updates |
 | [operating-unit](https://github.com/OCA/operating-unit) | 9 | c057b23 2026-11-19 OCA-git-bot [BOT] post-merge updates |
 | [partner-contact](https://github.com/OCA/partner-contact) | 70 | f581d8c 2026-12-15 OCA-git-bot [BOT] post-merge updates |
 | [payroll](https://github.com/OCA/payroll) | 2 | 29747b3 2026-11-25 mymage Translated using Weblate (Italian) |
 | [pms](https://github.com/OCA/pms) | 11 | 01746c0 2026-11-25 OCA-git-bot [BOT] post-merge updates |
 | [pos](https://github.com/OCA/pos) | 7 | 6269e85 2026-12-15 OCA-git-bot [BOT] post-merge updates |
-| [product-attribute](https://github.com/OCA/product-attribute) | 53 | 8769c8d 2026-12-23 OCA-git-bot [BOT] post-merge updates |
+| [product-attribute](https://github.com/OCA/product-attribute) | 53 | c12f3ae 2026-12-26 mymage Translated using Weblate (Italian) |
 | [product-pack](https://github.com/OCA/product-pack) | 5 | 3d3af23 2026-11-05 OCA-git-bot [BOT] post-merge updates |
 | [product-variant](https://github.com/OCA/product-variant) | 9 | 1e5ca79 2026-11-27 OCA-git-bot [BOT] post-merge updates |
 | [project](https://github.com/OCA/project) | 48 | 952aef7 2026-12-18 OCA-git-bot [BOT] post-merge updates |
-| [purchase-reporting](https://github.com/OCA/purchase-reporting) | 5 | b44cf8b 2026-11-04 mymage Translated using Weblate (Italian) |
+| [purchase-reporting](https://github.com/OCA/purchase-reporting) | 5 | d417fd3 2026-12-28 Sander Lienaerts Translated using Weblate (Dutch) |
 | [purchase-workflow](https://github.com/OCA/purchase-workflow) | 54 | 7f0c3ca 2026-12-23 OCA-git-bot [BOT] post-merge updates |
 | [queue](https://github.com/OCA/queue) | 8 | 6d4d61c 2026-12-08 mymage Translated using Weblate (Italian) |
 | [repair](https://github.com/OCA/repair) | 9 | 7449852 2026-12-17 OCA-git-bot [BOT] post-merge updates |
-| [report-print-send](https://github.com/OCA/report-print-send) | 6 | cca0746 2026-12-01 OCA-git-bot [BOT] post-merge updates |
+| [report-print-send](https://github.com/OCA/report-print-send) | 7 | 62c2cad 2026-12-28 OCA-git-bot [BOT] post-merge updates |
 | [reporting-engine](https://github.com/OCA/reporting-engine) | 22 | 8f62a3d 2026-12-09 Dante5657 Translated using Weblate (Turkish) |
 | [rest-framework](https://github.com/OCA/rest-framework) | 7 | 7176400 2026-11-09 OCA-git-bot Merge PR #646 into 19.0 |
 | [rma](https://github.com/OCA/rma) | 5 | 1de57e9 2026-12-17 OCA-git-bot [BOT] post-merge updates |
@@ -116,35 +116,35 @@ Last build: **2026-12-25 10:54 UTC** (elapsed 100s)
 | [sale-prebook](https://github.com/OCA/sale-prebook) | 1 | b7aa629 2026-11-13 mymage Translated using Weblate (Italian) |
 | [sale-promotion](https://github.com/OCA/sale-promotion) | 5 | e7953b9 2026-12-14 OCA-git-bot [BOT] post-merge updates |
 | [sale-reporting](https://github.com/OCA/sale-reporting) | 8 | b113056 2026-11-12 Denis Roussel (ACSONE) Merge pull request #414 from Tecnativa/19.0-imp-update-dotfiles-v1.48 |
-| [sale-workflow](https://github.com/OCA/sale-workflow) | 114 | f46fde4 2026-12-21 mymage Translated using Weblate (Italian) |
-| [server-auth](https://github.com/OCA/server-auth) | 12 | 357c210 2026-11-26 OCA-git-bot [BOT] post-merge updates |
+| [sale-workflow](https://github.com/OCA/sale-workflow) | 114 | 2038b23 2026-12-26 mymage Translated using Weblate (Italian) |
+| [server-auth](https://github.com/OCA/server-auth) | 12 | 2c02176 2026-12-26 OCA-git-bot [BOT] post-merge updates |
 | [server-backend](https://github.com/OCA/server-backend) | 7 | e5cfe99 2026-11-26 OCA-git-bot [BOT] post-merge updates |
 | [server-brand](https://github.com/OCA/server-brand) | 6 | fe0b0f4 2026-12-09 Dante5657 Added translation using Weblate (Turkish) |
 | [server-env](https://github.com/OCA/server-env) | 3 | ad1dd86 2026-12-18 OCA-git-bot [BOT] post-merge updates |
-| [server-tools](https://github.com/OCA/server-tools) | 32 | a55c127 2026-12-17 mymage Added translation using Weblate (Italian) |
-| [server-ux](https://github.com/OCA/server-ux) | 22 | c3fa728 2026-12-21 Weblate Update translation files |
-| [sign](https://github.com/OCA/sign) | 1 | 325159b 2026-12-23 Weblate Update translation files |
+| [server-tools](https://github.com/OCA/server-tools) | 32 | c302c1b 2026-12-26 mymage Translated using Weblate (Italian) |
+| [server-ux](https://github.com/OCA/server-ux) | 22 | 4415501 2026-12-26 mymage Translated using Weblate (Italian) |
+| [sign](https://github.com/OCA/sign) | 1 | 924cb20 2026-12-26 mymage Translated using Weblate (Italian) |
 | [social](https://github.com/OCA/social) | 3 | 6b83090 2026-12-05 OCA-git-bot [BOT] post-merge updates |
 | [spreadsheet](https://github.com/OCA/spreadsheet) | 4 | e9206c9 2026-11-11 leszekszczepkowski Translated using Weblate (Polish) |
 | [stock-logistics-availability](https://github.com/OCA/stock-logistics-availability) | 4 | 52b197a 2026-12-09 OCA-git-bot [BOT] post-merge updates |
 | [stock-logistics-barcode](https://github.com/OCA/stock-logistics-barcode) | 3 | e57881b 2026-11-11 leszekszczepkowski Translated using Weblate (Polish) |
 | [stock-logistics-orderpoint](https://github.com/OCA/stock-logistics-orderpoint) | 2 | 4f5e5c4 2026-11-11 leszekszczepkowski Translated using Weblate (Polish) |
-| [stock-logistics-reporting](https://github.com/OCA/stock-logistics-reporting) | 8 | eabd5be 2026-12-17 mymage Added translation using Weblate (Italian) |
-| [stock-logistics-request](https://github.com/OCA/stock-logistics-request) | 3 | f3a7a59 2026-12-16 OCA-git-bot [BOT] post-merge updates |
+| [stock-logistics-reporting](https://github.com/OCA/stock-logistics-reporting) | 8 | 97a1202 2026-12-26 mymage Translated using Weblate (Italian) |
+| [stock-logistics-request](https://github.com/OCA/stock-logistics-request) | 3 | c7fa5e3 2026-12-28 OCA-git-bot [BOT] post-merge updates |
 | [stock-logistics-reservation](https://github.com/OCA/stock-logistics-reservation) | 3 | 692253f 2026-12-09 OCA-git-bot [BOT] post-merge updates |
 | [stock-logistics-tracking](https://github.com/OCA/stock-logistics-tracking) | 1 | aae1e6f 2026-11-17 OCA-git-bot [BOT] post-merge updates |
 | [stock-logistics-transport](https://github.com/OCA/stock-logistics-transport) | 9 | 937a548 2026-12-12 mymage Translated using Weblate (Italian) |
-| [stock-logistics-warehouse](https://github.com/OCA/stock-logistics-warehouse) | 32 | 5a0ab87 2026-12-21 mymage Added translation using Weblate (Italian) |
+| [stock-logistics-warehouse](https://github.com/OCA/stock-logistics-warehouse) | 32 | fb037e5 2026-12-28 mymage Translated using Weblate (Italian) |
 | [stock-logistics-workflow](https://github.com/OCA/stock-logistics-workflow) | 51 | e3cab00 2026-12-12 mymage Translated using Weblate (Italian) |
 | [storage](https://github.com/OCA/storage) | 25 | 8f734d7 2026-12-16 OCA-git-bot [BOT] post-merge updates |
 | [survey](https://github.com/OCA/survey) | 19 | 781a4a8 2026-11-18 OCA-git-bot [BOT] post-merge updates |
 | [sustainability](https://github.com/OCA/sustainability) | 3 | b5c7008 2026-11-09 mymage Translated using Weblate (Italian) |
-| [tier-validation](https://github.com/OCA/tier-validation) | 17 | 01c4487 2026-12-21 mymage Added translation using Weblate (Italian) |
+| [tier-validation](https://github.com/OCA/tier-validation) | 17 | 197f80c 2026-12-26 mymage Translated using Weblate (Italian) |
 | [timesheet](https://github.com/OCA/timesheet) | 20 | 24ded29 2026-12-16 OCA-git-bot [BOT] post-merge updates |
 | [vertical-association](https://github.com/OCA/vertical-association) | 7 | a36cce3 2026-11-15 mymage Translated using Weblate (Italian) |
 | [vertical-hotel](https://github.com/OCA/vertical-hotel) | 6 | 5094008 2026-11-15 mymage Translated using Weblate (Italian) |
 | [web](https://github.com/OCA/web) | 43 | 76e8b59 2026-12-24 OCA-git-bot [BOT] post-merge updates |
-| [web-api](https://github.com/OCA/web-api) | 6 | b2426bf 2026-12-14 Weblate Update translation files |
+| [web-api](https://github.com/OCA/web-api) | 6 | 0c204a1 2026-12-26 mymage Translated using Weblate (Italian) |
 | [website](https://github.com/OCA/website) | 9 | 49a7253 2026-12-16 Bosd Translated using Weblate (Dutch) |
 | [website-cms](https://github.com/OCA/website-cms) | 4 | 96c9d49 2026-10-20 Simone Orsi Update copier config |
 
