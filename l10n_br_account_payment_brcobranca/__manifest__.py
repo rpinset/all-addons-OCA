@@ -5,7 +5,7 @@
 {
     "name": "Boletos e CNAB de cobrança",
     "summary": "receivable Boletos and CNAB using the BRCobranca lib",
-    "version": "16.0.6.5.0",
+    "version": "16.0.6.5.1",
     "license": "AGPL-3",
     "author": "Akretion, Odoo Community Association (OCA)",
     "maintainers": ["rvalyi", "mbcosta"],
@@ -24,7 +24,6 @@
     ],
     "demo": [
         "demo/account_journal_demo.xml",
-        "demo/account_move_demo.xml",
         "demo/account_payment_mode.xml",
     ],
     "external_dependencies": {
