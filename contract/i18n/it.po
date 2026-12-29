@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 11.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-04-27 01:12+0000\n"
-"PO-Revision-Date: 2026-11-23 11:46+0000\n"
+"PO-Revision-Date: 2026-12-26 16:21+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: Italian (https://www.transifex.com/oca/teams/23907/it/)\n"
 "Language: it\n"
@@ -971,7 +971,7 @@ msgstr "Modello Email Contratto"
 #. odoo-python
 #: code:addons/contract/models/contract_line.py:0
 msgid "End date"
-msgstr ""
+msgstr "Data fine"
 
 #. module: contract
 #. odoo-python
@@ -1132,7 +1132,7 @@ msgstr "Fatturare ogni (giorno/settimana/mese/anno)"
 #. odoo-python
 #: code:addons/contract/models/contract_line.py:0
 msgid "Invoice month"
-msgstr ""
+msgstr "Mese fattura"
 
 #. module: contract
 #. odoo-python
@@ -1735,7 +1735,7 @@ msgstr "Specificare l'intervallo per la generazione automatica delle fatture."
 #. odoo-python
 #: code:addons/contract/models/contract_line.py:0
 msgid "Start date"
-msgstr ""
+msgstr "Data inizio"
 
 #. module: contract
 #: model:ir.model.fields,help:contract.field_contract_contract__activity_state
