@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `15.0`
 
-Last build: **2026-12-24 01:26 UTC** (elapsed 76s)
+Last build: **2026-12-29 00:03 UTC** (elapsed 77s)
 
 - Repos integrated: **117**
 - Canonical modules: **2101**
@@ -61,7 +61,7 @@ Last build: **2026-12-24 01:26 UTC** (elapsed 76s)
 | [l10n-ecuador](https://github.com/OCA/l10n-ecuador) | 4 | f2c808b 2025-02-02 oca-git-bot [IMP] update dotfiles |
 | [l10n-estonia](https://github.com/OCA/l10n-estonia) | 2 | 97256e8 2025-06-05 OCA-git-bot [UPD] addons table in README.md |
 | [l10n-finland](https://github.com/OCA/l10n-finland) | 3 | e6b142a 2025-02-02 oca-git-bot [IMP] update dotfiles |
-| [l10n-france](https://github.com/OCA/l10n-france) | 18 | a419b15 2026-11-17 Weblate Update translation files |
+| [l10n-france](https://github.com/OCA/l10n-france) | 18 | 7c2f355 2026-12-24 OCA-git-bot [BOT] post-merge updates |
 | [l10n-germany](https://github.com/OCA/l10n-germany) | 5 | 95c5cc9 2025-10-07 Weblate Update translation files |
 | [l10n-iran](https://github.com/OCA/l10n-iran) | 1 | dfdea67 2025-02-02 oca-git-bot [IMP] update dotfiles |
 | [l10n-japan](https://github.com/OCA/l10n-japan) | 3 | fbb9ae9 2025-02-02 oca-git-bot [IMP] update dotfiles |
