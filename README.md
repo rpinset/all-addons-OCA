@@ -1,6 +1,6 @@
 # all-addons-OCA — branch `12.0`
 
-Last build: **2026-12-25 10:44 UTC** (elapsed 123s)
+Last build: **2026-12-29 00:00 UTC** (elapsed 132s)
 
 - Repos integrated: **116**
 - Canonical modules: **2222**
@@ -111,7 +111,7 @@ Last build: **2026-12-25 10:44 UTC** (elapsed 123s)
 | [server-tools](https://github.com/OCA/server-tools) | 57 | 308ded4 2025-11-28 mymage Translated using Weblate (Italian) |
 | [server-ux](https://github.com/OCA/server-ux) | 23 | 07aa127 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [social](https://github.com/OCA/social) | 45 | 3445196 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
-| [stock-logistics-barcode](https://github.com/OCA/stock-logistics-barcode) | 15 | 69cefbd 2026-11-06 mymage Translated using Weblate (Italian) |
+| [stock-logistics-barcode](https://github.com/OCA/stock-logistics-barcode) | 15 | 439f03a 2026-12-28 mymage Translated using Weblate (Italian) |
 | [stock-logistics-reporting](https://github.com/OCA/stock-logistics-reporting) | 19 | 682e5e6 2025-06-04 OCA-git-bot [UPD] addons table in README.md |
 | [stock-logistics-transport](https://github.com/OCA/stock-logistics-transport) | 2 | 3fe4f6e 2023-10-09 Weblate Update translation files |
 | [stock-logistics-warehouse](https://github.com/OCA/stock-logistics-warehouse) | 74 | 5e02497 2026-11-25 mymage Translated using Weblate (Italian) |
