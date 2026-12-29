@@ -1,6 +1,6 @@
 # Build report — `20.0`
 
-Generated 2026-12-25 10:58 UTC
+Generated 2026-12-29 00:06 UTC
 
 ## Skipped repos
 
@@ -59,7 +59,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [edi-voxel](https://github.com/OCA/edi-voxel) | `no_module` | No directory with __manifest__.py at repo root |
 | [field-service](https://github.com/OCA/field-service) | `no_module` | No directory with __manifest__.py at repo root |
 | [geospatial](https://github.com/OCA/geospatial) | `no_module` | No directory with __manifest__.py at repo root |
-| [hr](https://github.com/OCA/hr) | `no_module` | No directory with __manifest__.py at repo root |
 | [hr-expense](https://github.com/OCA/hr-expense) | `no_module` | No directory with __manifest__.py at repo root |
 | [hr-holidays](https://github.com/OCA/hr-holidays) | `no_module` | No directory with __manifest__.py at repo root |
 | [infrastructure](https://github.com/OCA/infrastructure) | `no_module` | No directory with __manifest__.py at repo root |
@@ -77,7 +76,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [l10n-croatia](https://github.com/OCA/l10n-croatia) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-ecuador](https://github.com/OCA/l10n-ecuador) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-estonia](https://github.com/OCA/l10n-estonia) | `no_module` | No directory with __manifest__.py at repo root |
-| [l10n-ethiopia](https://github.com/OCA/l10n-ethiopia) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-germany](https://github.com/OCA/l10n-germany) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-greece](https://github.com/OCA/l10n-greece) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-india](https://github.com/OCA/l10n-india) | `no_module` | No directory with __manifest__.py at repo root |

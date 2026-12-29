@@ -1,8 +1,8 @@
 # Skipped repos — branch `20.0`
 
-Generated 2026-12-25 10:58 UTC
+Generated 2026-12-29 00:06 UTC
 
-Total skipped: **193**
+Total skipped: **191**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
@@ -41,7 +41,7 @@ Count: **28**
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
-Count: **165**
+Count: **163**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -93,7 +93,6 @@ Count: **165**
 | [edi-voxel](https://github.com/OCA/edi-voxel) | [20.0](https://github.com/OCA/edi-voxel/tree/20.0) | No directory with __manifest__.py at repo root |
 | [field-service](https://github.com/OCA/field-service) | [20.0](https://github.com/OCA/field-service/tree/20.0) | No directory with __manifest__.py at repo root |
 | [geospatial](https://github.com/OCA/geospatial) | [20.0](https://github.com/OCA/geospatial/tree/20.0) | No directory with __manifest__.py at repo root |
-| [hr](https://github.com/OCA/hr) | [20.0](https://github.com/OCA/hr/tree/20.0) | No directory with __manifest__.py at repo root |
 | [hr-expense](https://github.com/OCA/hr-expense) | [20.0](https://github.com/OCA/hr-expense/tree/20.0) | No directory with __manifest__.py at repo root |
 | [hr-holidays](https://github.com/OCA/hr-holidays) | [20.0](https://github.com/OCA/hr-holidays/tree/20.0) | No directory with __manifest__.py at repo root |
 | [infrastructure](https://github.com/OCA/infrastructure) | [20.0](https://github.com/OCA/infrastructure/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -111,7 +110,6 @@ Count: **165**
 | [l10n-croatia](https://github.com/OCA/l10n-croatia) | [20.0](https://github.com/OCA/l10n-croatia/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-ecuador](https://github.com/OCA/l10n-ecuador) | [20.0](https://github.com/OCA/l10n-ecuador/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-estonia](https://github.com/OCA/l10n-estonia) | [20.0](https://github.com/OCA/l10n-estonia/tree/20.0) | No directory with __manifest__.py at repo root |
-| [l10n-ethiopia](https://github.com/OCA/l10n-ethiopia) | [20.0](https://github.com/OCA/l10n-ethiopia/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-germany](https://github.com/OCA/l10n-germany) | [20.0](https://github.com/OCA/l10n-germany/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-greece](https://github.com/OCA/l10n-greece) | [20.0](https://github.com/OCA/l10n-greece/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-india](https://github.com/OCA/l10n-india) | [20.0](https://github.com/OCA/l10n-india/tree/20.0) | No directory with __manifest__.py at repo root |
