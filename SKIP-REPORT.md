@@ -1,12 +1,12 @@
 # Skipped repos — branch `12.0`
 
-Generated 2026-12-29 00:00 UTC
+Generated 2027-01-01 11:17 UTC
 
-Total skipped: **154**
+Total skipped: **155**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **93**
+Count: **94**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -38,6 +38,7 @@ Count: **93**
 | [l10n-paraguay](https://github.com/OCA/l10n-paraguay) | [12.0](https://github.com/OCA/l10n-paraguay/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
 | [l10n-russia](https://github.com/OCA/l10n-russia) | [12.0](https://github.com/OCA/l10n-russia/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
 | [l10n-slovenia](https://github.com/OCA/l10n-slovenia) | [12.0](https://github.com/OCA/l10n-slovenia/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
+| [l10n-united-arab-emirates](https://github.com/OCA/l10n-united-arab-emirates) | [12.0](https://github.com/OCA/l10n-united-arab-emirates/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
 | [mail](https://github.com/OCA/mail) | [12.0](https://github.com/OCA/mail/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
 | [maintainer-tools](https://github.com/OCA/maintainer-tools) | [12.0](https://github.com/OCA/maintainer-tools/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
 | [mass-mailing](https://github.com/OCA/mass-mailing) | [12.0](https://github.com/OCA/mass-mailing/tree/12.0) | fatal: Remote branch 12.0 not found in upstream origin |
