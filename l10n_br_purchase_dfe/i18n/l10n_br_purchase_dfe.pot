@@ -38,6 +38,11 @@ msgid "A purchase order can only be imported for an incoming document."
 msgstr ""
 
 #. module: l10n_br_purchase_dfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.l10n_br_fiscal_dfe_document_purchase_candidate_list
+msgid "Amount"
+msgstr ""
+
+#. module: l10n_br_purchase_dfe
 #: model:ir.model.fields,help:l10n_br_purchase_dfe.field_l10n_br_fiscal_dfe_document__utilization
 msgid ""
 "Available while the document is still authorized at the source and no "
@@ -60,6 +65,12 @@ msgstr ""
 #. odoo-python
 #: code:addons/l10n_br_purchase_dfe/models/purchase_order.py:0
 msgid "Choose a DF-e document to import the vendor bill."
+msgstr ""
+
+#. module: l10n_br_purchase_dfe
+#. odoo-python
+#: code:addons/l10n_br_purchase_dfe/models/purchase_order.py:0
+msgid "Choose a DF-e document to open the PDF."
 msgstr ""
 
 #. module: l10n_br_purchase_dfe
@@ -139,8 +150,18 @@ msgid "DF-e Number"
 msgstr ""
 
 #. module: l10n_br_purchase_dfe
+#: model:ir.model.fields,field_description:l10n_br_purchase_dfe.field_purchase_order__dfe_preselected_serie
+msgid "DF-e Series"
+msgstr ""
+
+#. module: l10n_br_purchase_dfe
 #: model:ir.model.fields,field_description:l10n_br_purchase_dfe.field_purchase_order__dfe_preselected_type
 msgid "DF-e Type"
+msgstr ""
+
+#. module: l10n_br_purchase_dfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.l10n_br_fiscal_dfe_document_purchase_candidate_list
+msgid "Date"
 msgstr ""
 
 #. module: l10n_br_purchase_dfe
@@ -219,6 +240,12 @@ msgid "ID"
 msgstr ""
 
 #. module: l10n_br_purchase_dfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.l10n_br_fiscal_dfe_document_purchase_candidate_list
+#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.purchase_order_form_dfe
+msgid "Import DF-e"
+msgstr ""
+
+#. module: l10n_br_purchase_dfe
 #: model:ir.model,name:l10n_br_purchase_dfe.model_l10n_br_fiscal_document_import_wizard
 msgid "Import Document Wizard"
 msgstr ""
@@ -226,12 +253,6 @@ msgstr ""
 #. module: l10n_br_purchase_dfe
 #: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.document_import_wizard_form_purchase
 msgid "Import Purchase Order"
-msgstr ""
-
-#. module: l10n_br_purchase_dfe
-#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.l10n_br_fiscal_dfe_document_purchase_candidate_list
-#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.purchase_order_form_dfe
-msgid "Import Vendor Bill"
 msgstr ""
 
 #. module: l10n_br_purchase_dfe
@@ -284,6 +305,7 @@ msgstr ""
 
 #. module: l10n_br_purchase_dfe
 #: model:ir.model.fields.selection,name:l10n_br_purchase_dfe.selection__l10n_br_fiscal_dfe_document__utilization__linked
+#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.l10n_br_fiscal_dfe_document_search_purchase
 msgid "Linked"
 msgstr ""
 
@@ -309,6 +331,11 @@ msgstr ""
 #. odoo-python
 #: code:addons/l10n_br_purchase_dfe/models/dfe_document.py:0
 msgid "None"
+msgstr ""
+
+#. module: l10n_br_purchase_dfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.l10n_br_fiscal_dfe_document_purchase_candidate_list
+msgid "Number"
 msgstr ""
 
 #. module: l10n_br_purchase_dfe
@@ -340,6 +367,12 @@ msgstr ""
 #. odoo-python
 #: code:addons/l10n_br_purchase_dfe/models/dfe_document.py:0
 msgid "Open the purchase order to import this vendor bill."
+msgstr ""
+
+#. module: l10n_br_purchase_dfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.l10n_br_fiscal_dfe_document_purchase_candidate_list
+#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.purchase_order_form_dfe
+msgid "PDF"
 msgstr ""
 
 #. module: l10n_br_purchase_dfe
@@ -402,6 +435,11 @@ msgstr ""
 #. module: l10n_br_purchase_dfe
 #: model:ir.model.fields,field_description:l10n_br_purchase_dfe.field_l10n_br_fiscal_dfe_purchase_wizard_line__quantity
 msgid "Quantity"
+msgstr ""
+
+#. module: l10n_br_purchase_dfe
+#: model_terms:ir.ui.view,arch_db:l10n_br_purchase_dfe.l10n_br_fiscal_dfe_document_purchase_candidate_list
+msgid "Reason"
 msgstr ""
 
 #. module: l10n_br_purchase_dfe
