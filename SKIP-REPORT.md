@@ -1,12 +1,12 @@
 # Skipped repos — branch `16.0`
 
-Generated 2026-12-29 00:03 UTC
+Generated 2027-01-01 11:20 UTC
 
-Total skipped: **126**
+Total skipped: **127**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **51**
+Count: **52**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -23,6 +23,7 @@ Count: **51**
 | [edi-framework-wms](https://github.com/OCA/edi-framework-wms) | [16.0](https://github.com/OCA/edi-framework-wms/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
 | [edi-voxel](https://github.com/OCA/edi-voxel) | [16.0](https://github.com/OCA/edi-voxel/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
 | [l10n-australia](https://github.com/OCA/l10n-australia) | [16.0](https://github.com/OCA/l10n-australia/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
+| [l10n-united-arab-emirates](https://github.com/OCA/l10n-united-arab-emirates) | [16.0](https://github.com/OCA/l10n-united-arab-emirates/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
 | [maintainer-tools](https://github.com/OCA/maintainer-tools) | [16.0](https://github.com/OCA/maintainer-tools/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
 | [mass-mailing](https://github.com/OCA/mass-mailing) | [16.0](https://github.com/OCA/mass-mailing/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
 | [mirrors-flake8](https://github.com/OCA/mirrors-flake8) | [16.0](https://github.com/OCA/mirrors-flake8/tree/16.0) | fatal: Remote branch 16.0 not found in upstream origin |
