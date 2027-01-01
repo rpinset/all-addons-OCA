@@ -1,6 +1,6 @@
 # Build report — `14.0`
 
-Generated 2026-12-29 00:00 UTC
+Generated 2027-01-01 11:16 UTC
 
 ## Skipped repos
 
@@ -64,6 +64,7 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [l10n-taiwan](https://github.com/OCA/l10n-taiwan) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-turkey](https://github.com/OCA/l10n-turkey) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-ukraine](https://github.com/OCA/l10n-ukraine) | `no_module` | No directory with __manifest__.py at repo root |
+| [l10n-united-arab-emirates](https://github.com/OCA/l10n-united-arab-emirates) | `no_branch` | fatal: Remote branch 14.0 not found in upstream origin |
 | [l10n-united-kingdom](https://github.com/OCA/l10n-united-kingdom) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-uruguay](https://github.com/OCA/l10n-uruguay) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-venezuela](https://github.com/OCA/l10n-venezuela) | `no_module` | No directory with __manifest__.py at repo root |
