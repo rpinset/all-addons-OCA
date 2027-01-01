@@ -331,7 +331,6 @@ addon | version | maintainers | summary
 [account_invoice_subscription_per_contact](account_invoice_subscription_per_contact/) | 20.0.1.0.0 | <a href='https://github.com/victoralmau'><img src='https://github.com/victoralmau.png' width='32' height='32' style='border-radius:50%;' alt='victoralmau'/></a> | Account Invoice Subscription per contact
 [account_invoice_tax_required](account_invoice_tax_required/) | 20.0.1.0.1 |  | Force the user to set taxes on invoice lines
 [account_invoice_tree_currency](account_invoice_tree_currency/) | 20.0.1.0.1 |  | Show currencies in the invoice list view
-[account_invoice_triple_discount](account_invoice_triple_discount/) | 20.0.1.0.0 |  | Manage triple discount on invoice lines
 [account_move_auto_post_ref](account_move_auto_post_ref/) | 20.0.1.0.1 | <a href='https://github.com/rafaelbn'><img src='https://github.com/rafaelbn.png' width='32' height='32' style='border-radius:50%;' alt='rafaelbn'/></a> <a href='https://github.com/yajo'><img src='https://github.com/yajo.png' width='32' height='32' style='border-radius:50%;' alt='yajo'/></a> | Propagate customer ref when auto-generating next recurring invoice
 [portal_account_personal_data_only](portal_account_personal_data_only/) | 20.0.1.0.0 |  | Portal Accounting Personal Data Only
 [sale_credit_note_reversal](sale_credit_note_reversal/) | 20.0.1.0.0 |  | Allow to revert a credit note
@@ -434,6 +433,54 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [account_statement_base](account_statement_base/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Base module for Bank Statements
+
+[//]: # (end addons)
+
+<!-- prettier-ignore-end -->
+
+## Licenses
+
+This repository is licensed under [AGPL-3.0](LICENSE).
+
+However, each module can have a totally different license, as long as they adhere to Odoo Community Association (OCA)
+policy. Consult each module's `__manifest__.py` file, which contains a `license` key
+that explains its license.
+
+----
+OCA, or the [Odoo Community Association](http://odoo-community.org/), is a nonprofit
+organization whose mission is to support the collaborative development of Odoo features
+and promote its widespread use.
+
+
+---
+
+## From OCA/bank-payment
+
+
+[![Support the OCA](https://odoo-community.org/readme-banner-image)](https://odoo-community.org/get-involved?utm_source=repo-readme)
+
+# bank-payment
+[![Runboat](https://img.shields.io/badge/runboat-Try%20me-875A7B.png)](https://runboat.odoo-community.org/builds?repo=OCA/bank-payment&target_branch=20.0)
+[![Pre-commit Status](https://github.com/OCA/bank-payment/actions/workflows/pre-commit.yml/badge.svg?branch=20.0)](https://github.com/OCA/bank-payment/actions/workflows/pre-commit.yml?query=branch%3A20.0)
+[![Build Status](https://github.com/OCA/bank-payment/actions/workflows/test.yml/badge.svg?branch=20.0)](https://github.com/OCA/bank-payment/actions/workflows/test.yml?query=branch%3A20.0)
+[![codecov](https://codecov.io/gh/OCA/bank-payment/branch/20.0/graph/badge.svg)](https://codecov.io/gh/OCA/bank-payment)
+[![Translation Status](https://translation.odoo-community.org/widgets/bank-payment-20-0/-/svg-badge.svg)](https://translation.odoo-community.org/engage/bank-payment-20-0/?utm_source=widget)
+
+<!-- /!\ do not modify above this line -->
+
+bank-payment
+
+<!-- /!\ do not modify below this line -->
+
+<!-- prettier-ignore-start -->
+
+[//]: # (addons)
+
+Available addons
+----------------
+addon | version | maintainers | summary
+--- | --- | --- | ---
+[account_payment_mode](account_payment_mode/) | 20.0.1.0.0 |  | Adds payment mode on partners and invoices
 
 [//]: # (end addons)
 
@@ -1203,6 +1250,7 @@ addon | version | maintainers | summary
 --- | --- | --- | ---
 [helpdesk_mgmt](helpdesk_mgmt/) | 20.0.1.0.0 |  | Helpdesk
 [helpdesk_mgmt_project](helpdesk_mgmt_project/) | 20.0.1.0.0 |  | Add the option to select project in the tickets.
+[helpdesk_mgmt_rating](helpdesk_mgmt_rating/) | 20.0.1.0.0 |  | This module allows customer to rate the assistance received on a ticket.
 
 [//]: # (end addons)
 
@@ -1557,7 +1605,12 @@ addon | version | maintainers | summary
 [l10n_br_fiscal_certificate](l10n_br_fiscal_certificate/) | 20.0.1.1.0 | <a href='https://github.com/renatonlima'><img src='https://github.com/renatonlima.png' width='32' height='32' style='border-radius:50%;' alt='renatonlima'/></a> | A1 fiscal certificate management for Brazil
 [l10n_br_fiscal_edi](l10n_br_fiscal_edi/) | 20.0.1.0.0 | <a href='https://github.com/renatonlima'><img src='https://github.com/renatonlima.png' width='32' height='32' style='border-radius:50%;' alt='renatonlima'/></a> <a href='https://github.com/rvalyi'><img src='https://github.com/rvalyi.png' width='32' height='32' style='border-radius:50%;' alt='rvalyi'/></a> <a href='https://github.com/mileo'><img src='https://github.com/mileo.png' width='32' height='32' style='border-radius:50%;' alt='mileo'/></a> | Common EDI fiscal features
 [l10n_br_nfe_spec](l10n_br_nfe_spec/) | 20.0.1.0.0 | <a href='https://github.com/rvalyi'><img src='https://github.com/rvalyi.png' width='32' height='32' style='border-radius:50%;' alt='rvalyi'/></a> | NF-e abstract models generated by xsdata-odoo from the official xsd
+[l10n_br_purchase](l10n_br_purchase/) | 20.0.1.0.0 | <a href='https://github.com/renatonlima'><img src='https://github.com/renatonlima.png' width='32' height='32' style='border-radius:50%;' alt='renatonlima'/></a> <a href='https://github.com/rvalyi'><img src='https://github.com/rvalyi.png' width='32' height='32' style='border-radius:50%;' alt='rvalyi'/></a> | Brazilian Localization Purchase
+[l10n_br_qr_code_emv](l10n_br_qr_code_emv/) | 20.0.1.0.0 | <a href='https://github.com/ygcarvalh'><img src='https://github.com/ygcarvalh.png' width='32' height='32' style='border-radius:50%;' alt='ygcarvalh'/></a> | Pix BR Code on invoices, over the EMV merchant-presented QR standard.
+[l10n_br_sale](l10n_br_sale/) | 20.0.1.0.0 | <a href='https://github.com/renatonlima'><img src='https://github.com/renatonlima.png' width='32' height='32' style='border-radius:50%;' alt='renatonlima'/></a> <a href='https://github.com/rvalyi'><img src='https://github.com/rvalyi.png' width='32' height='32' style='border-radius:50%;' alt='rvalyi'/></a> | Brazilian Localization Sale
+[l10n_br_stock](l10n_br_stock/) | 20.0.1.0.0 |  | Brazilian Localization Warehouse
 [l10n_br_zip](l10n_br_zip/) | 20.0.1.3.0 | <a href='https://github.com/renatonlima'><img src='https://github.com/renatonlima.png' width='32' height='32' style='border-radius:50%;' alt='renatonlima'/></a> | Brazilian Localisation ZIP Codes
+[spec_driven_model](spec_driven_model/) | 20.0.1.0.0 | <a href='https://github.com/rvalyi'><img src='https://github.com/rvalyi.png' width='32' height='32' style='border-radius:50%;' alt='rvalyi'/></a> | XML binding for Odoo: XML to Odoo models and models to XML.
 
 [//]: # (end addons)
 
@@ -1607,6 +1660,7 @@ addon | version | maintainers | summary
 --- | --- | --- | ---
 [l10n_co_electronic_invoice](l10n_co_electronic_invoice/) | 20.0.1.0.0 |  | Campos y datos de pre-configuración para la Factura Electrónica en Colombia
 [l10n_co_electronic_invoice_self](l10n_co_electronic_invoice_self/) | 20.0.1.0.0 |  | Integración con la DIAN Colombia para la emisión de Facturas Electrónicas en modo de operación software propio
+[l10n_co_withholding_advance](l10n_co_withholding_advance/) | 20.0.1.0.0 |  | Soporte para retenciones anticipadas en la contabilidad colombiana.
 
 [//]: # (end addons)
 
@@ -2673,7 +2727,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [attribute_set](attribute_set/) | 20.0.1.0.2 |  | Attribute Set
-[pim](pim/) | 20.0.1.0.1 |  | Product Information Management
+[pim](pim/) | 20.0.1.0.2 |  | Product Information Management
 [product_attribute_set](product_attribute_set/) | 20.0.1.0.1 |  | Product Attribute Set
 
 [//]: # (end addons)
@@ -2733,6 +2787,7 @@ addon | version | maintainers | summary
 [partner_firstname](partner_firstname/) | 20.0.1.0.1 | <a href='https://github.com/legalsylvain'><img src='https://github.com/legalsylvain.png' width='32' height='32' style='border-radius:50%;' alt='legalsylvain'/></a> | Split first name and last name for non company partners
 [partner_industry_secondary](partner_industry_secondary/) | 20.0.1.0.1 |  | Add secondary partner industries
 [partner_title](partner_title/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Add title field on partner
+[partner_title_contacts](partner_title_contacts/) | 20.0.1.0.0 | <a href='https://github.com/alexis-via'><img src='https://github.com/alexis-via.png' width='32' height='32' style='border-radius:50%;' alt='alexis-via'/></a> | Glue module between contacts and partner_title
 
 [//]: # (end addons)
 
@@ -3110,7 +3165,9 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
+[base_report_to_label_printer](base_report_to_label_printer/) | 20.0.1.0.0 |  | Report to label printer
 [base_report_to_printer](base_report_to_printer/) | 20.0.1.0.0 |  | Report to printer
+[base_report_to_printer_cups](base_report_to_printer_cups/) | 20.0.1.0.0 |  | Report to printer CUPS
 
 [//]: # (end addons)
 
@@ -3323,6 +3380,7 @@ addon | version | maintainers | summary
 [sale_order_type](sale_order_type/) | 20.0.1.0.0 |  | Sale Order Type
 [sale_partner_delay](sale_partner_delay/) | 20.0.1.0.0 |  | Add customer-specific delivery lead time
 [sale_partner_incoterm](sale_partner_incoterm/) | 20.0.1.0.0 |  | Set the customer preferred incoterm address on each sales order
+[sale_partner_selectable_option](sale_partner_selectable_option/) | 20.0.1.0.0 | <a href='https://github.com/victoralmau'><img src='https://github.com/victoralmau.png' width='32' height='32' style='border-radius:50%;' alt='victoralmau'/></a> | Sale Partner Selectable Option
 [sales_team_security](sales_team_security/) | 20.0.1.0.0 | <a href='https://github.com/pedrobaeza'><img src='https://github.com/pedrobaeza.png' width='32' height='32' style='border-radius:50%;' alt='pedrobaeza'/></a> <a href='https://github.com/ivantodorovich'><img src='https://github.com/ivantodorovich.png' width='32' height='32' style='border-radius:50%;' alt='ivantodorovich'/></a> | New group for seeing only sales channel's documents
 
 [//]: # (end addons)
@@ -4075,6 +4133,54 @@ addon | version | maintainers | summary
 [hr_timesheet_task_domain](hr_timesheet_task_domain/) | 20.0.1.0.0 |  | Limit task selection to tasks on currently-selected project
 [hr_timesheet_time_control](hr_timesheet_time_control/) | 20.0.1.0.0 | <a href='https://github.com/victoralmau'><img src='https://github.com/victoralmau.png' width='32' height='32' style='border-radius:50%;' alt='victoralmau'/></a> | Project timesheet time control
 [sale_timesheet_invoice_link](sale_timesheet_invoice_link/) | 20.0.1.0.0 | <a href='https://github.com/rafaelbn'><img src='https://github.com/rafaelbn.png' width='32' height='32' style='border-radius:50%;' alt='rafaelbn'/></a> <a href='https://github.com/yajo'><img src='https://github.com/yajo.png' width='32' height='32' style='border-radius:50%;' alt='yajo'/></a> | Link invoices with timesheet lines
+
+[//]: # (end addons)
+
+<!-- prettier-ignore-end -->
+
+## Licenses
+
+This repository is licensed under [AGPL-3.0](LICENSE).
+
+However, each module can have a totally different license, as long as they adhere to Odoo Community Association (OCA)
+policy. Consult each module's `__manifest__.py` file, which contains a `license` key
+that explains its license.
+
+----
+OCA, or the [Odoo Community Association](http://odoo-community.org/), is a nonprofit
+organization whose mission is to support the collaborative development of Odoo features
+and promote its widespread use.
+
+
+---
+
+## From OCA/triple-discount
+
+
+[![Support the OCA](https://odoo-community.org/readme-banner-image)](https://odoo-community.org/get-involved?utm_source=repo-readme)
+
+# triple-discount
+[![Runboat](https://img.shields.io/badge/runboat-Try%20me-875A7B.png)](https://runboat.odoo-community.org/builds?repo=OCA/triple-discount&target_branch=20.0)
+[![Pre-commit Status](https://github.com/OCA/triple-discount/actions/workflows/pre-commit.yml/badge.svg?branch=20.0)](https://github.com/OCA/triple-discount/actions/workflows/pre-commit.yml?query=branch%3A20.0)
+[![Build Status](https://github.com/OCA/triple-discount/actions/workflows/test.yml/badge.svg?branch=20.0)](https://github.com/OCA/triple-discount/actions/workflows/test.yml?query=branch%3A20.0)
+[![codecov](https://codecov.io/gh/OCA/triple-discount/branch/20.0/graph/badge.svg)](https://codecov.io/gh/OCA/triple-discount)
+[![Translation Status](https://translation.odoo-community.org/widgets/triple-discount-20-0/-/svg-badge.svg)](https://translation.odoo-community.org/engage/triple-discount-20-0/?utm_source=widget)
+
+<!-- /!\ do not modify above this line -->
+
+triple-discount
+
+<!-- /!\ do not modify below this line -->
+
+<!-- prettier-ignore-start -->
+
+[//]: # (addons)
+
+Available addons
+----------------
+addon | version | maintainers | summary
+--- | --- | --- | ---
+[account_invoice_triple_discount](account_invoice_triple_discount/) | 20.0.1.0.0 |  | Manage triple discount on invoice lines
 
 [//]: # (end addons)
 

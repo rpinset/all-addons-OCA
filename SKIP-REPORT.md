@@ -1,8 +1,8 @@
 # Skipped repos — branch `20.0`
 
-Generated 2026-12-29 00:06 UTC
+Generated 2027-01-01 11:23 UTC
 
-Total skipped: **191**
+Total skipped: **190**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
@@ -41,7 +41,7 @@ Count: **28**
 
 ## `no_module` — Repo cloned but contains no Odoo module at root (no __manifest__.py)
 
-Count: **163**
+Count: **162**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -52,7 +52,6 @@ Count: **163**
 | [ai](https://github.com/OCA/ai) | [20.0](https://github.com/OCA/ai/tree/20.0) | No directory with __manifest__.py at repo root |
 | [apps-store](https://github.com/OCA/apps-store) | [20.0](https://github.com/OCA/apps-store/tree/20.0) | No directory with __manifest__.py at repo root |
 | [automation](https://github.com/OCA/automation) | [20.0](https://github.com/OCA/automation/tree/20.0) | No directory with __manifest__.py at repo root |
-| [bank-payment](https://github.com/OCA/bank-payment) | [20.0](https://github.com/OCA/bank-payment/tree/20.0) | No directory with __manifest__.py at repo root |
 | [barcode-interface](https://github.com/OCA/barcode-interface) | [20.0](https://github.com/OCA/barcode-interface/tree/20.0) | No directory with __manifest__.py at repo root |
 | [business-requirement](https://github.com/OCA/business-requirement) | [20.0](https://github.com/OCA/business-requirement/tree/20.0) | No directory with __manifest__.py at repo root |
 | [calendar](https://github.com/OCA/calendar) | [20.0](https://github.com/OCA/calendar/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -129,6 +128,7 @@ Count: **163**
 | [l10n-taiwan](https://github.com/OCA/l10n-taiwan) | [20.0](https://github.com/OCA/l10n-taiwan/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-turkey](https://github.com/OCA/l10n-turkey) | [20.0](https://github.com/OCA/l10n-turkey/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-ukraine](https://github.com/OCA/l10n-ukraine) | [20.0](https://github.com/OCA/l10n-ukraine/tree/20.0) | No directory with __manifest__.py at repo root |
+| [l10n-united-arab-emirates](https://github.com/OCA/l10n-united-arab-emirates) | [20.0](https://github.com/OCA/l10n-united-arab-emirates/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-united-kingdom](https://github.com/OCA/l10n-united-kingdom) | [20.0](https://github.com/OCA/l10n-united-kingdom/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-uruguay](https://github.com/OCA/l10n-uruguay) | [20.0](https://github.com/OCA/l10n-uruguay/tree/20.0) | No directory with __manifest__.py at repo root |
 | [l10n-usa](https://github.com/OCA/l10n-usa) | [20.0](https://github.com/OCA/l10n-usa/tree/20.0) | No directory with __manifest__.py at repo root |
@@ -181,7 +181,6 @@ Count: **163**
 | [stock-weighing](https://github.com/OCA/stock-weighing) | [20.0](https://github.com/OCA/stock-weighing/tree/20.0) | No directory with __manifest__.py at repo root |
 | [survey](https://github.com/OCA/survey) | [20.0](https://github.com/OCA/survey/tree/20.0) | No directory with __manifest__.py at repo root |
 | [sustainability](https://github.com/OCA/sustainability) | [20.0](https://github.com/OCA/sustainability/tree/20.0) | No directory with __manifest__.py at repo root |
-| [triple-discount](https://github.com/OCA/triple-discount) | [20.0](https://github.com/OCA/triple-discount/tree/20.0) | No directory with __manifest__.py at repo root |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | [20.0](https://github.com/OCA/version-control-platform/tree/20.0) | No directory with __manifest__.py at repo root |
 | [vertical-abbey](https://github.com/OCA/vertical-abbey) | [20.0](https://github.com/OCA/vertical-abbey/tree/20.0) | No directory with __manifest__.py at repo root |
 | [vertical-agriculture](https://github.com/OCA/vertical-agriculture) | [20.0](https://github.com/OCA/vertical-agriculture/tree/20.0) | No directory with __manifest__.py at repo root |

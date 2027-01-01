@@ -1,6 +1,6 @@
 # Build report — `20.0`
 
-Generated 2026-12-29 00:06 UTC
+Generated 2027-01-01 11:23 UTC
 
 ## Skipped repos
 
@@ -17,7 +17,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [ansible-odoo](https://github.com/OCA/ansible-odoo) | `no_branch` | fatal: Remote branch 20.0 not found in upstream origin |
 | [apps-store](https://github.com/OCA/apps-store) | `no_module` | No directory with __manifest__.py at repo root |
 | [automation](https://github.com/OCA/automation) | `no_module` | No directory with __manifest__.py at repo root |
-| [bank-payment](https://github.com/OCA/bank-payment) | `no_module` | No directory with __manifest__.py at repo root |
 | [barcode-interface](https://github.com/OCA/barcode-interface) | `no_module` | No directory with __manifest__.py at repo root |
 | [business-requirement](https://github.com/OCA/business-requirement) | `no_module` | No directory with __manifest__.py at repo root |
 | [calendar](https://github.com/OCA/calendar) | `no_module` | No directory with __manifest__.py at repo root |
@@ -95,6 +94,7 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [l10n-taiwan](https://github.com/OCA/l10n-taiwan) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-turkey](https://github.com/OCA/l10n-turkey) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-ukraine](https://github.com/OCA/l10n-ukraine) | `no_module` | No directory with __manifest__.py at repo root |
+| [l10n-united-arab-emirates](https://github.com/OCA/l10n-united-arab-emirates) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-united-kingdom](https://github.com/OCA/l10n-united-kingdom) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-uruguay](https://github.com/OCA/l10n-uruguay) | `no_module` | No directory with __manifest__.py at repo root |
 | [l10n-usa](https://github.com/OCA/l10n-usa) | `no_module` | No directory with __manifest__.py at repo root |
@@ -172,7 +172,6 @@ See [`SKIP-REPORT.md`](SKIP-REPORT.md) for the full list with clickable URLs.
 | [stock-weighing](https://github.com/OCA/stock-weighing) | `no_module` | No directory with __manifest__.py at repo root |
 | [survey](https://github.com/OCA/survey) | `no_module` | No directory with __manifest__.py at repo root |
 | [sustainability](https://github.com/OCA/sustainability) | `no_module` | No directory with __manifest__.py at repo root |
-| [triple-discount](https://github.com/OCA/triple-discount) | `no_module` | No directory with __manifest__.py at repo root |
 | [version-control-platform](https://github.com/OCA/version-control-platform) | `no_module` | No directory with __manifest__.py at repo root |
 | [vertical-abbey](https://github.com/OCA/vertical-abbey) | `no_module` | No directory with __manifest__.py at repo root |
 | [vertical-agriculture](https://github.com/OCA/vertical-agriculture) | `no_module` | No directory with __manifest__.py at repo root |
