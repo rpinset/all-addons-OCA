@@ -1,18 +1,19 @@
 # Skipped repos — branch `19.0`
 
-Generated 2026-12-29 00:06 UTC
+Generated 2027-01-01 11:23 UTC
 
-Total skipped: **134**
+Total skipped: **135**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **33**
+Count: **34**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
 | [.github](https://github.com/OCA/.github) | [19.0](https://github.com/OCA/.github/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [ansible-odoo](https://github.com/OCA/ansible-odoo) | [19.0](https://github.com/OCA/ansible-odoo/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [connector-magento-php-extension](https://github.com/OCA/connector-magento-php-extension) | [19.0](https://github.com/OCA/connector-magento-php-extension/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
+| [l10n-united-arab-emirates](https://github.com/OCA/l10n-united-arab-emirates) | [19.0](https://github.com/OCA/l10n-united-arab-emirates/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [maintainer-tools](https://github.com/OCA/maintainer-tools) | [19.0](https://github.com/OCA/maintainer-tools/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [mirrors-flake8](https://github.com/OCA/mirrors-flake8) | [19.0](https://github.com/OCA/mirrors-flake8/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
 | [oca-addons-repo-template](https://github.com/OCA/oca-addons-repo-template) | [19.0](https://github.com/OCA/oca-addons-repo-template/tree/19.0) | fatal: Remote branch 19.0 not found in upstream origin |
