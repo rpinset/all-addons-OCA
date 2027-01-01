@@ -1908,7 +1908,7 @@ Available addons
 ----------------
 addon | version | maintainers | summary
 --- | --- | --- | ---
-[website_sale_acquirer_confirm_order](website_sale_acquirer_confirm_order/) | 17.0.1.0.0 | <a href='https://github.com/pilarvargas-tecnativa'><img src='https://github.com/pilarvargas-tecnativa.png' width='32' height='32' style='border-radius:50%;' alt='pilarvargas-tecnativa'/></a> | eCommerce Confirm Order By Payment Provider
+[website_sale_acquirer_confirm_order](website_sale_acquirer_confirm_order/) | 17.0.1.0.1 | <a href='https://github.com/pilarvargas-tecnativa'><img src='https://github.com/pilarvargas-tecnativa.png' width='32' height='32' style='border-radius:50%;' alt='pilarvargas-tecnativa'/></a> | eCommerce Confirm Order By Payment Provider
 [website_sale_affiliate](website_sale_affiliate/) | 17.0.1.0.0 |  | Create an e-commerce affiliate program for the tracking of referrals and conversions.
 [website_sale_b2x_alt_price](website_sale_b2x_alt_price/) | 17.0.1.0.0 | <a href='https://github.com/Yajo'><img src='https://github.com/Yajo.png' width='32' height='32' style='border-radius:50%;' alt='Yajo'/></a> | Display prices with(out) taxes in eCommerce, complementing normal mode
 [website_sale_barcode_search](website_sale_barcode_search/) | 17.0.1.0.0 |  | It improve website product search adding search by barcode
@@ -2547,6 +2547,7 @@ addon | version | maintainers | summary
 [helpdesk_timesheet_time_type](helpdesk_timesheet_time_type/) | 17.0.1.0.0 | <a href='https://github.com/lbarry-apsl'><img src='https://github.com/lbarry-apsl.png' width='32' height='32' style='border-radius:50%;' alt='lbarry-apsl'/></a> | Helpdesk Timesheet Time Type
 [helpdesk_timesheet_time_type_non_billable](helpdesk_timesheet_time_type_non_billable/) | 17.0.1.0.0 | <a href='https://github.com/mpascuall'><img src='https://github.com/mpascuall.png' width='32' height='32' style='border-radius:50%;' alt='mpascuall'/></a> | Helpdesk Timesheet Time Type Non Billable
 [helpdesk_type](helpdesk_type/) | 17.0.1.1.1 | <a href='https://github.com/nelsonramirezs'><img src='https://github.com/nelsonramirezs.png' width='32' height='32' style='border-radius:50%;' alt='nelsonramirezs'/></a> <a href='https://github.com/max3903'><img src='https://github.com/max3903.png' width='32' height='32' style='border-radius:50%;' alt='max3903'/></a> | Add a type to your tickets
+[helpdesk_type_sla](helpdesk_type_sla/) | 17.0.1.0.0 |  | Helpdesk Type SLA
 
 [//]: # (end addons)
 
@@ -3867,7 +3868,7 @@ addon | version | maintainers | summary
 [l10n_es_vat_book_pos](l10n_es_vat_book_pos/) | 17.0.1.0.0 | <a href='https://github.com/peluko00'><img src='https://github.com/peluko00.png' width='32' height='32' style='border-radius:50%;' alt='peluko00'/></a> | Libro de IVA Adaptado al Punto de Venta
 [l10n_es_vat_prorate](l10n_es_vat_prorate/) | 17.0.3.3.1 |  | Prorrata de IVA para la localización española
 [l10n_es_verifactu_oca](l10n_es_verifactu_oca/) | 17.0.1.4.5 |  | Comunicación VERI*FACTU
-[payment_redsys](payment_redsys/) | 17.0.1.1.0 |  | Payment Acquirer: Redsys Implementation
+[payment_redsys](payment_redsys/) | 17.0.1.1.1 |  | Payment Acquirer: Redsys Implementation
 
 [//]: # (end addons)
 
@@ -4930,7 +4931,7 @@ addon | version | maintainers | summary
 [pos_product_template](pos_product_template/) | 17.0.1.0.0 |  | Manage Product Template in Front End Point Of Sale
 [pos_receipt_gift_card](pos_receipt_gift_card/) | 17.0.1.0.0 |  | Attach the generated gift card code to the sales ticket
 [pos_receipt_hide_price](pos_receipt_hide_price/) | 17.0.1.0.0 |  | Add button to remove price from receipt.
-[pos_rma](pos_rma/) | 17.0.1.0.0 | <a href='https://github.com/peluko00'><img src='https://github.com/peluko00.png' width='32' height='32' style='border-radius:50%;' alt='peluko00'/></a> | Point of Sale RMA Management
+[pos_rma](pos_rma/) | 17.0.1.0.1 | <a href='https://github.com/peluko00'><img src='https://github.com/peluko00.png' width='32' height='32' style='border-radius:50%;' alt='peluko00'/></a> | Point of Sale RMA Management
 [pos_sale_order_print](pos_sale_order_print/) | 17.0.1.0.0 |  | Print multiple sale orders in POS
 [pos_screen_element_custom_size](pos_screen_element_custom_size/) | 17.0.1.0.0 |  | Set custom size for POS screen elements
 [pos_session_sequence](pos_session_sequence/) | 17.0.1.0.0 | <a href='https://github.com/peluko00'><img src='https://github.com/peluko00.png' width='32' height='32' style='border-radius:50%;' alt='peluko00'/></a> | Generates a sequence of POS sessions
@@ -5625,7 +5626,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [base_report_to_printer](base_report_to_printer/) | 17.0.1.2.6 |  | Report to printer
-[base_report_to_printer_qztray](base_report_to_printer_qztray/) | 17.0.1.0.1 | <a href='https://github.com/miquelalzanillas'><img src='https://github.com/miquelalzanillas.png' width='32' height='32' style='border-radius:50%;' alt='miquelalzanillas'/></a> | Report to QZ Tray
+[base_report_to_printer_qztray](base_report_to_printer_qztray/) | 17.0.1.0.2 | <a href='https://github.com/miquelalzanillas'><img src='https://github.com/miquelalzanillas.png' width='32' height='32' style='border-radius:50%;' alt='miquelalzanillas'/></a> | Report to QZ Tray
 [printer_zpl2](printer_zpl2/) | 17.0.1.1.1 |  | Add a ZPL II label printing feature
 
 [//]: # (end addons)

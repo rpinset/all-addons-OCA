@@ -1,12 +1,12 @@
 # Skipped repos — branch `17.0`
 
-Generated 2026-12-29 00:03 UTC
+Generated 2027-01-01 11:20 UTC
 
-Total skipped: **140**
+Total skipped: **141**
 
 ## `no_branch` — Branch missing on OCA repo (not yet ported to this version)
 
-Count: **44**
+Count: **45**
 
 | Repo | Branch URL | Detail |
 | ---- | ---------- | ------ |
@@ -18,6 +18,7 @@ Count: **44**
 | [connector-shopify](https://github.com/OCA/connector-shopify) | [17.0](https://github.com/OCA/connector-shopify/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [edi-framework-wms](https://github.com/OCA/edi-framework-wms) | [17.0](https://github.com/OCA/edi-framework-wms/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [l10n-australia](https://github.com/OCA/l10n-australia) | [17.0](https://github.com/OCA/l10n-australia/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
+| [l10n-united-arab-emirates](https://github.com/OCA/l10n-united-arab-emirates) | [17.0](https://github.com/OCA/l10n-united-arab-emirates/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [maintainer-tools](https://github.com/OCA/maintainer-tools) | [17.0](https://github.com/OCA/maintainer-tools/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [mass-mailing](https://github.com/OCA/mass-mailing) | [17.0](https://github.com/OCA/mass-mailing/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
 | [mirrors-flake8](https://github.com/OCA/mirrors-flake8) | [17.0](https://github.com/OCA/mirrors-flake8/tree/17.0) | fatal: Remote branch 17.0 not found in upstream origin |
