@@ -1,11 +1,11 @@
 # all-addons-OCA — branch `13.0`
 
-Last build: **2026-12-29 00:00 UTC** (elapsed 122s)
+Last build: **2027-01-01 11:16 UTC** (elapsed 87s)
 
 - Repos integrated: **117**
 - Canonical modules: **1995**
 - Duplicate module names: **0**
-- Skipped repos (no branch / no module): **153**
+- Skipped repos (no branch / no module): **154**
 
 ## Integrated repos
 
